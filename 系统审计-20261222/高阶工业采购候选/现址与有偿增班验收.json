@@ -1,0 +1,349 @@
+{
+  "world_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "addon_sha256": "1bec4740a5a99c86f45ac7fc4e302858187325743fd02dc490a465d682d1bab9",
+  "script_manifest_sha256": "a851936ea84dfb26e6b7170838c89ee413b1ab85d8a57d19d79407497deb9bfa",
+  "core": {
+    "industry16.js": "0da0e49faa45775aeb4b738869574008fe97b32aac3dc7bb5be85eb6a12d21c9",
+    "facilities16.js": "7191c51bf6108bfc0ee0aca2214f9a60586a57b56fb2a8b9272987a6aaec375f",
+    "commerce16.js": "23fe402c07c87928ad30646f9cbe65093e83febbf81b5777a45e3b718adedabc",
+    "urbanUtilities10.js": "5de6b0a146a61649284da1a5d9750550d06e47ef38e822c0eb8b840b9f23ccb4",
+    "gridDistrict16.js": "62c6cf9423211878705531517b65933063319f0c5603ffdc5532d4b8129c8be8"
+  },
+  "limits": "One fixed world restored per case. Old sites are not moved. Land, payroll, a working electric allocation and bought inputs of production fixture are controlled; no natural growth claim.",
+  "baseline": {
+    "siting": [
+      {
+        "town": 1,
+        "alternativeOrigins": [],
+        "old": 109,
+        "plan": [
+          83,
+          44
+        ],
+        "station": null,
+        "newProject": 236,
+        "verifiedRoute": null,
+        "materialAfter": [
+          0,
+          0,
+          0
+        ],
+        "reason": null,
+        "oldStayed": true
+      },
+      {
+        "town": 2,
+        "alternativeOrigins": [
+          {
+            "origin": 225,
+            "plot": [
+              133,
+              61
+            ],
+            "poweredRoad": null
+          },
+          {
+            "origin": 166,
+            "plot": [
+              130,
+              54
+            ],
+            "poweredRoad": null
+          },
+          {
+            "origin": 231,
+            "plot": [
+              133,
+              61
+            ],
+            "poweredRoad": null
+          },
+          {
+            "origin": 158,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          }
+        ],
+        "old": 225,
+        "plan": [
+          127,
+          45
+        ],
+        "station": null,
+        "newProject": 237,
+        "verifiedRoute": 15,
+        "materialAfter": [
+          0,
+          0,
+          0
+        ],
+        "reason": null,
+        "oldStayed": true
+      }
+    ],
+    "paidShifts": {
+      "receipts": [
+        {
+          "n": 2,
+          "price": 16.31,
+          "id": 1
+        },
+        {
+          "n": 2,
+          "price": 17.64,
+          "id": 2
+        }
+      ],
+      "paidSales": 33.95,
+      "sellerCashBefore": 7,
+      "sellerCashAfter": 39.550000000000004,
+      "shifts": 1,
+      "wages": 1.4,
+      "workers": [
+        3
+      ],
+      "serverMade": 2,
+      "sellerServerAfter": 4,
+      "chipsUsed": 2,
+      "partsUsed": 1,
+      "powerUsed": 1.2,
+      "wear": 1,
+      "negativeGuards": {}
+    },
+    "pageErrors": []
+  },
+  "candidate": {
+    "siting": [
+      {
+        "town": 1,
+        "alternativeOrigins": [],
+        "old": 109,
+        "plan": null,
+        "station": null,
+        "newProject": null,
+        "verifiedRoute": null,
+        "materialAfter": [
+          1,
+          2,
+          1
+        ],
+        "reason": "缺合规工业用地或现有电源→配电站→厂址的可达线路",
+        "oldStayed": true
+      },
+      {
+        "town": 2,
+        "alternativeOrigins": [
+          {
+            "origin": 225,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          },
+          {
+            "origin": 166,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          },
+          {
+            "origin": 231,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          },
+          {
+            "origin": 158,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          }
+        ],
+        "old": 225,
+        "plan": [
+          127,
+          45
+        ],
+        "station": 223,
+        "newProject": 236,
+        "verifiedRoute": 15,
+        "materialAfter": [
+          0,
+          0,
+          0
+        ],
+        "reason": null,
+        "oldStayed": true
+      }
+    ],
+    "paidShifts": {
+      "receipts": [
+        {
+          "n": 2,
+          "price": 16.31,
+          "id": 1
+        },
+        {
+          "n": 2,
+          "price": 17.64,
+          "id": 2
+        }
+      ],
+      "paidSales": 33.95,
+      "sellerCashBefore": 7,
+      "sellerCashAfter": 38.150000000000006,
+      "shifts": 2,
+      "wages": 2.8,
+      "workers": [
+        3,
+        7
+      ],
+      "serverMade": 4,
+      "sellerServerAfter": 6,
+      "chipsUsed": 4,
+      "partsUsed": 2,
+      "powerUsed": 2.4,
+      "wear": 2,
+      "negativeGuards": {
+        "noPower": true,
+        "noInputs": true,
+        "noCash": true,
+        "fullStock": true,
+        "noDemand": true,
+        "noFeeder": true,
+        "broken": true,
+        "smallFloor": true,
+        "sameWorker": true,
+        "noCooling": true,
+        "staleSalesExpire": true
+      }
+    },
+    "pageErrors": []
+  },
+  "paired_offers_sha256": "501e47899f8a81691b4b8ea70ebb5ac2611f5599a2a99d8120eba881c3c4c49f",
+  "paired": {
+    "siting": [
+      {
+        "town": 1,
+        "alternativeOrigins": [],
+        "old": 109,
+        "plan": null,
+        "station": null,
+        "newProject": null,
+        "verifiedRoute": null,
+        "materialAfter": [
+          1,
+          2,
+          1
+        ],
+        "reason": "缺合规工业用地或现有电源→配电站→厂址的可达线路",
+        "oldStayed": true
+      },
+      {
+        "town": 2,
+        "alternativeOrigins": [
+          {
+            "origin": 225,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          },
+          {
+            "origin": 166,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          },
+          {
+            "origin": 231,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          },
+          {
+            "origin": 158,
+            "plot": [
+              132,
+              49
+            ],
+            "poweredRoad": 11
+          }
+        ],
+        "old": 225,
+        "plan": [
+          127,
+          45
+        ],
+        "station": 223,
+        "newProject": 236,
+        "verifiedRoute": 15,
+        "materialAfter": [
+          0,
+          0,
+          0
+        ],
+        "reason": null,
+        "oldStayed": true
+      }
+    ],
+    "paidShifts": {
+      "receipts": [
+        {
+          "n": 2,
+          "price": 16.31,
+          "id": 1
+        },
+        {
+          "n": 2,
+          "price": 17.64,
+          "id": 2
+        }
+      ],
+      "paidSales": 33.95,
+      "sellerCashBefore": 7,
+      "sellerCashAfter": 38.150000000000006,
+      "shifts": 2,
+      "wages": 2.8,
+      "workers": [
+        3,
+        7
+      ],
+      "serverMade": 4,
+      "sellerServerAfter": 6,
+      "chipsUsed": 4,
+      "partsUsed": 2,
+      "powerUsed": 2.4,
+      "wear": 2,
+      "negativeGuards": {
+        "noPower": true,
+        "noInputs": true,
+        "noCash": true,
+        "fullStock": true,
+        "noDemand": true,
+        "noFeeder": true,
+        "broken": true,
+        "smallFloor": true,
+        "sameWorker": true,
+        "noCooling": true,
+        "staleSalesExpire": true
+      }
+    },
+    "pageErrors": []
+  }
+}

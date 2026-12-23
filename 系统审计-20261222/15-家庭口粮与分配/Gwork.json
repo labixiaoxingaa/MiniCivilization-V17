@@ -1,0 +1,6102 @@
+{
+ "parent": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+ "index": "e007afabd67e6b059a7bb331e442bb910dcf76c4f082afa2b9b516f30d271871",
+ "world": "dd06d6539afa6f9326eb7254e9d24bef955eb6e8fa6907e3a9ed4cea2eebcdb3",
+ "seed": 2026,
+ "target": 4650,
+ "rows": [
+  {
+   "day": 4590,
+   "population": 650,
+   "births": 351,
+   "deaths": 61,
+   "newcomers": 240,
+   "towns": [
+    {
+     "id": 1,
+     "name": "青川国",
+     "capital": 1,
+     "kind": "nation",
+     "residents": 90,
+     "housed": 77,
+     "govCash": 1.6539248011315688,
+     "floor": 15,
+     "reserveDays": 5.7374394530211195,
+     "coverage": 0.9918819188191882,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "turbine",
+      "machine",
+      "depot",
+      "distribution",
+      "industrialPark",
+      "electronics",
+      "converter",
+      "refinery",
+      "recovery",
+      "cells",
+      "treatment",
+      "computer",
+      "coach",
+      "auto",
+      "garage",
+      "airport"
+     ],
+     "feeders": [
+      {
+       "key": "turbine",
+       "live": true
+      },
+      {
+       "key": "depot",
+       "live": true
+      },
+      {
+       "key": "distribution",
+       "live": true
+      },
+      {
+       "key": "electronics",
+       "live": true
+      },
+      {
+       "key": "converter",
+       "live": true
+      },
+      {
+       "key": "refinery",
+       "live": true
+      },
+      {
+       "key": "computer",
+       "live": true
+      },
+      {
+       "key": "auto",
+       "live": true
+      }
+     ],
+     "gdp30": 2230.630464939521
+    },
+    {
+     "id": 2,
+     "name": "松峰国",
+     "capital": 2,
+     "kind": "nation",
+     "residents": 219,
+     "housed": 190,
+     "govCash": 1.3573483414750136,
+     "floor": 10,
+     "reserveDays": 7.716191726255904,
+     "coverage": 0.996189268859881,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "depot",
+      "wind",
+      "fuelStop",
+      "mill",
+      "charge",
+      "refinery",
+      "converter",
+      "turbine",
+      "repairWorks",
+      "distribution",
+      "machine"
+     ],
+     "feeders": [],
+     "gdp30": 4670.659221627838
+    },
+    {
+     "id": 3,
+     "name": "云原国",
+     "capital": 3,
+     "kind": "nation",
+     "residents": 237,
+     "housed": 199,
+     "govCash": 3.8753626310036986,
+     "floor": 15,
+     "reserveDays": 6.862019998464543,
+     "coverage": 0.9997241206226622,
+     "era": 7,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "mill",
+      "refinery",
+      "turbine",
+      "wind",
+      "machine",
+      "converter",
+      "recovery",
+      "auto",
+      "depot",
+      "chemical",
+      "cells",
+      "garage",
+      "treatment",
+      "coach",
+      "airport",
+      "repairWorks",
+      "distribution",
+      "industrialPark",
+      "electronics",
+      "computer",
+      "wafer",
+      "battery",
+      "charge",
+      "cold",
+      "solar",
+      "control",
+      "radio",
+      "robot"
+     ],
+     "feeders": [],
+     "gdp30": 5686.894932664662
+    },
+    {
+     "id": 4,
+     "name": "松禾国",
+     "capital": 4,
+     "kind": "nation",
+     "residents": 46,
+     "housed": 46,
+     "govCash": 0.6781856625790117,
+     "floor": 7,
+     "reserveDays": 7.132625930253598,
+     "coverage": 0.9778277744418867,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "mill",
+      "depot",
+      "repairWorks",
+      "distribution",
+      "electronics",
+      "industrialPark",
+      "refinery",
+      "computer",
+      "auto",
+      "wind",
+      "turbine",
+      "converter",
+      "machine",
+      "recovery",
+      "charge",
+      "chemical",
+      "cells"
+     ],
+     "feeders": [],
+     "gdp30": 1057.3125707517524
+    },
+    {
+     "id": 5,
+     "name": "野泽部落",
+     "capital": 5,
+     "kind": "tribe",
+     "residents": 18,
+     "housed": 18,
+     "govCash": 2,
+     "floor": 2.45,
+     "reserveDays": 8.159314979202168,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [
+      "furnace"
+     ],
+     "feeders": [],
+     "gdp30": 537.1996846291431
+    },
+    {
+     "id": 6,
+     "name": "玄丘部落",
+     "capital": 6,
+     "kind": "settlement",
+     "residents": 7,
+     "housed": 1,
+     "govCash": 1.586054491441869,
+     "floor": 8,
+     "reserveDays": 5.616295273761684,
+     "coverage": 1,
+     "era": 5,
+     "tech": 52,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 156.83910437062835
+    },
+    {
+     "id": 7,
+     "name": "白谷部落",
+     "capital": 7,
+     "kind": "settlement",
+     "residents": 8,
+     "housed": 8,
+     "govCash": 2,
+     "floor": 2.2,
+     "reserveDays": 5.347695957244,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 140.55674889417352
+    },
+    {
+     "id": 8,
+     "name": "玄峰部落",
+     "capital": 8,
+     "kind": "tribe",
+     "residents": 11,
+     "housed": 11,
+     "govCash": 1.0309926313052302,
+     "floor": 8,
+     "reserveDays": 18.950899676552574,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 289.8140878921103
+    },
+    {
+     "id": 9,
+     "name": "云峰部落",
+     "capital": 9,
+     "kind": "tribe",
+     "residents": 14,
+     "housed": 14,
+     "govCash": 1.7560550792828673,
+     "floor": 2.35,
+     "reserveDays": 18.961714763901508,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 295.2155696385867
+    }
+   ],
+   "missed": 0,
+   "residentDays": 0,
+   "first": null,
+   "best": null,
+   "rng": 241531089,
+   "realCash": 15.93792363821926,
+   "techDiscoveries": 216,
+   "preorders": {
+    "orders": 762,
+    "units": 1724,
+    "paid": 3709.120000000006
+   },
+   "causes": {
+    "health": 61
+   },
+   "industry": {
+    "food": {
+     "count": 5,
+     "stock": 651.6818690736417,
+     "money": 828.1139881103283,
+     "profit": -7.082642165351182,
+     "worked": 14
+    },
+    "wood": {
+     "count": 4,
+     "stock": 0.7327323716483369,
+     "money": 41.9876507238708,
+     "profit": 0,
+     "worked": 0
+    },
+    "tools": {
+     "count": 3,
+     "stock": 0,
+     "money": 21.27,
+     "profit": -2.35,
+     "worked": 1
+    }
+   },
+   "houses": 56,
+   "rails": 0,
+   "realPassenger": [
+    {
+     "id": "pt1",
+     "t": 2,
+     "mode": "coach",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt2",
+     "t": 4,
+     "mode": "coach",
+     "boarded": 1,
+     "completed": 1
+    },
+    {
+     "id": "pt3",
+     "t": 1,
+     "mode": "coach",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt4",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt5",
+     "t": 1,
+     "mode": "bus",
+     "boarded": 16,
+     "completed": 16
+    },
+    {
+     "id": "pt6",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 7,
+     "completed": 5
+    },
+    {
+     "id": "pt7",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 32
+    },
+    {
+     "id": "pt8",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 85,
+     "completed": 83
+    },
+    {
+     "id": "pt9",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 30,
+     "completed": 28
+    },
+    {
+     "id": "pt10",
+     "t": 1,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt11",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 30
+    },
+    {
+     "id": "pt12",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 45,
+     "completed": 45
+    },
+    {
+     "id": "pt13",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 21,
+     "completed": 20
+    },
+    {
+     "id": "pt14",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 30
+    },
+    {
+     "id": "pt15",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 1
+    },
+    {
+     "id": "pt16",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 56,
+     "completed": 47
+    },
+    {
+     "id": "pt17",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt18",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 20,
+     "completed": 18
+    },
+    {
+     "id": "pt19",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 6,
+     "completed": 6
+    },
+    {
+     "id": "pt20",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 9,
+     "completed": 9
+    },
+    {
+     "id": "pt21",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 13,
+     "completed": 13
+    },
+    {
+     "id": "pt22",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt23",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 2
+    },
+    {
+     "id": "pt24",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 4,
+     "completed": 4
+    },
+    {
+     "id": "pt25",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt26",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 7,
+     "completed": 7
+    },
+    {
+     "id": "pt27",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt28",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 1,
+     "completed": 1
+    },
+    {
+     "id": "pt29",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt30",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 2
+    },
+    {
+     "id": "pt31",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt32",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 0
+    },
+    {
+     "id": "pt33",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt34",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 5,
+     "completed": 0
+    },
+    {
+     "id": "pt35",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 0
+    },
+    {
+     "id": "pt36",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 5,
+     "completed": 2
+    },
+    {
+     "id": "pt37",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    }
+   ],
+   "freight": {
+    "cart": 58618.933027470805,
+    "train": 0,
+    "trainTrips": 0
+   },
+   "power": 29344.807909226154,
+   "grain": {
+    "householdGrain": 1535.0125531440774,
+    "pantryGrain": 696.9942444347535,
+    "sellerGrain": 651.6818690736417,
+    "hungryToday": 5,
+    "missedThisYear": 512,
+    "seasonalGrain": 5881,
+    "talentShifts": 1527,
+    "forwarded": 85,
+    "relayReceipts": 85,
+    "relayGrain": 196
+   },
+   "agTools": 7971,
+   "educationSeats": 80237,
+   "foreignModelRequests": 0,
+   "development": {
+    "largestSovereign": 237,
+    "largestBuilt": 143,
+    "largestProvenMetro": 0,
+    "polities": {
+     "1": 90,
+     "2": 219,
+     "3": 237,
+     "4": 46,
+     "5": 18,
+     "6": 7,
+     "7": 8,
+     "8": 11,
+     "9": 14
+    },
+    "townFinance": [
+     {
+      "town": 1,
+      "polity": 1,
+      "residents": 90,
+      "cash": 1.6539248011315688,
+      "floor": 15,
+      "taxPersonal30": 9.555461846298924,
+      "taxFirm30": 18.774266461885816,
+      "cashStart": 2.204196492946837,
+      "cashClose": 1.6539248011315688,
+      "workingDays30": 21,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 858.5563733333335,
+      "gdp30": 2230.630464939521,
+      "firmCount": 3,
+      "industrialPhysical": {
+       "gathered": 189026.3346244236,
+       "lessons17": 11578,
+       "sharing": 1063.6912834847876,
+       "waterFees17": 98.49999999999976,
+       "iron": 66,
+       "shifts": 289,
+       "carbon": 84,
+       "metal": 1,
+       "grants": 2.5609344030666965,
+       "rides17": 22,
+       "crops": 9329,
+       "grainPay": 123.60000000000001,
+       "grainLabor": 123.60000000000001,
+       "industrialSupply": 205.5,
+       "processEmissions": 29.400000000000006,
+       "steel": 84,
+       "industrialValue": 294,
+       "copper": 12,
+       "wire": 33,
+       "privateGridPay": 772.6000000000073,
+       "exports": 55.04000000000001,
+       "rare": 32,
+       "manualMachineShifts1604": 61,
+       "part": 30,
+       "rigOrders1604": 25,
+       "rigSales": 24,
+       "rigShifts": 453,
+       "births": 46,
+       "displaced": 77,
+       "reemployed": 74,
+       "oil": 3,
+       "imports": 1.89,
+       "windKwh": 5083.34099941838,
+       "rigCancel1604": 1,
+       "scrap": 40,
+       "lithium": 3,
+       "launches": 1,
+       "deaths": 12,
+       "turbineKwh": 480
+      },
+      "builtPlantUses": [
+       [
+        "turbine",
+        69,
+        4590,
+        20
+       ],
+       [
+        "machine",
+        71,
+        3970,
+        30
+       ],
+       [
+        "depot",
+        64,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        79,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        76,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        111,
+        -1,
+        60
+       ],
+       [
+        "converter",
+        128,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        125,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        186,
+        3968,
+        46
+       ],
+       [
+        "cells",
+        193,
+        -1,
+        60
+       ],
+       [
+        "treatment",
+        198,
+        -1,
+        60
+       ],
+       [
+        "computer",
+        220,
+        -1,
+        60
+       ],
+       [
+        "coach",
+        197,
+        -1,
+        60
+       ],
+       [
+        "auto",
+        253,
+        -1,
+        60
+       ],
+       [
+        "garage",
+        279,
+        -1,
+        60
+       ],
+       [
+        "airport",
+        282,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 2,
+      "polity": 2,
+      "residents": 219,
+      "cash": 1.3573483414750136,
+      "floor": 10,
+      "taxPersonal30": 17.925550737424203,
+      "taxFirm30": 5.023348928661498,
+      "cashStart": 2.3001786004553724,
+      "cashClose": 1.3573483414750136,
+      "workingDays30": 100,
+      "jobsBlocked30": 7,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 283.89367657712546,
+      "gdp30": 4670.659221627838,
+      "firmCount": 4,
+      "industrialPhysical": {
+       "gathered": 364936.2381669965,
+       "sharing": 2402.3972212990907,
+       "lessons17": 18888,
+       "carbon": 374,
+       "shifts": 504,
+       "iron": 44,
+       "metal": 1,
+       "waterFees17": 617.7050000000096,
+       "industrialSupply": 436.5307048970479,
+       "crops": 20412,
+       "rides17": 125,
+       "processEmissions": 42.60000000000002,
+       "steel": 79,
+       "industrialValue": 466,
+       "births": 129,
+       "grants": 5.227157246079761,
+       "imports": 45.779999999999994,
+       "guests17": 47,
+       "tickets17": 61.57000000000001,
+       "copper": 12,
+       "wire": 37,
+       "privateGridPay": 484.60000000000264,
+       "oil": 10,
+       "windKwh": 3974.4203495701404,
+       "rare": 28,
+       "manualMachineShifts1604": 22,
+       "part": 60,
+       "rigOrders1604": 51,
+       "rigSales": 51,
+       "rigShifts": 1176,
+       "scrap": 37,
+       "launches": 1,
+       "grainPay": 121.8999999999998,
+       "grainLabor": 121.8999999999998,
+       "lithium": 4,
+       "turbineKwh": 4320,
+       "displaced": 21,
+       "reemployed": 22,
+       "sand": 2,
+       "cell": 6,
+       "motor": 2,
+       "exports": 6.44,
+       "fuel": 30,
+       "resin": 15,
+       "plastic": 4
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        51,
+        4573,
+        37
+       ],
+       [
+        "depot",
+        67,
+        4041,
+        57
+       ],
+       [
+        "wind",
+        172,
+        4590,
+        0
+       ],
+       [
+        "fuelStop",
+        219,
+        4037,
+        58
+       ],
+       [
+        "mill",
+        299,
+        4588,
+        59
+       ],
+       [
+        "charge",
+        336,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        340,
+        -1,
+        60
+       ],
+       [
+        "converter",
+        345,
+        -1,
+        60
+       ],
+       [
+        "turbine",
+        341,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        348,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        352,
+        -1,
+        60
+       ],
+       [
+        "machine",
+        351,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 3,
+      "polity": 3,
+      "residents": 237,
+      "cash": 3.8753626310036986,
+      "floor": 15,
+      "taxPersonal30": 22.99119444244218,
+      "taxFirm30": 15.748314565849864,
+      "cashStart": 4.065285333656703,
+      "cashClose": 3.8753626310036986,
+      "workingDays30": 79,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 5686.894932664662,
+      "firmCount": 2,
+      "industrialPhysical": {
+       "gathered": 302034.62392523343,
+       "sharing": 2689.806929068998,
+       "waterFees17": 893.1000000000074,
+       "lessons17": 34391,
+       "industrialSupply": 903.4500000000004,
+       "crops": 19962,
+       "imports": 23.580000000000005,
+       "exports": 23.29,
+       "births": 125,
+       "grants": 7.064600319716488,
+       "launches": 1,
+       "reemployed": 29,
+       "rides17": 309,
+       "shifts": 518,
+       "guests17": 1,
+       "tickets17": 1.31,
+       "grainPay": 201.29999999999987,
+       "grainLabor": 201.29999999999987,
+       "iron": 56,
+       "carbon": 571,
+       "processEmissions": 41.400000000000034,
+       "steel": 85,
+       "industrialValue": 418,
+       "copper": 21,
+       "wire": 49,
+       "oil": 3,
+       "privateGridPay": 468.60000000000207,
+       "windKwh": 3103.462956294118,
+       "rare": 36,
+       "manualMachineShifts1604": 40,
+       "part": 52,
+       "rigOrders1604": 39,
+       "rigSales": 39,
+       "rigShifts": 909,
+       "scrap": 43,
+       "lithium": 6,
+       "turbineKwh": 6480,
+       "displaced": 28,
+       "sand": 6,
+       "cell": 8,
+       "motor": 4,
+       "silicon": 4,
+       "chip": 5,
+       "panel": 2,
+       "solarKwh": 286.51126035387625,
+       "importsKwh": 27.224410868955022
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        238,
+        4590,
+        32
+       ],
+       [
+        "mill",
+        245,
+        4231,
+        44
+       ],
+       [
+        "refinery",
+        246,
+        -1,
+        60
+       ],
+       [
+        "turbine",
+        247,
+        4482,
+        0
+       ],
+       [
+        "wind",
+        248,
+        4462,
+        0
+       ],
+       [
+        "machine",
+        249,
+        4407,
+        30
+       ],
+       [
+        "converter",
+        251,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        250,
+        4403,
+        43
+       ],
+       [
+        "auto",
+        254,
+        3809,
+        58
+       ],
+       [
+        "depot",
+        252,
+        -1,
+        60
+       ],
+       [
+        "chemical",
+        256,
+        -1,
+        60
+       ],
+       [
+        "cells",
+        260,
+        3811,
+        56
+       ],
+       [
+        "garage",
+        262,
+        -1,
+        60
+       ],
+       [
+        "treatment",
+        264,
+        -1,
+        60
+       ],
+       [
+        "coach",
+        263,
+        -1,
+        60
+       ],
+       [
+        "airport",
+        266,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        268,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        270,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        269,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        273,
+        3851,
+        59
+       ],
+       [
+        "computer",
+        280,
+        -1,
+        60
+       ],
+       [
+        "wafer",
+        281,
+        3858,
+        56
+       ],
+       [
+        "battery",
+        283,
+        -1,
+        60
+       ],
+       [
+        "charge",
+        284,
+        -1,
+        60
+       ],
+       [
+        "cold",
+        285,
+        -1,
+        60
+       ],
+       [
+        "solar",
+        295,
+        3927,
+        0
+       ],
+       [
+        "control",
+        294,
+        -1,
+        60
+       ],
+       [
+        "radio",
+        296,
+        -1,
+        60
+       ],
+       [
+        "robot",
+        297,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 4,
+      "polity": 4,
+      "residents": 46,
+      "cash": 0.6781856625790117,
+      "floor": 7,
+      "taxPersonal30": 1.9879108950485038,
+      "taxFirm30": 8.481560634775969,
+      "cashStart": 2.4799256414662354,
+      "cashClose": 0.6781856625790117,
+      "workingDays30": 22,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 218.34004317460327,
+      "gdp30": 1057.3125707517524,
+      "firmCount": 2,
+      "industrialPhysical": {
+       "gathered": 122851.21060509299,
+       "sharing": 1149.27635359889,
+       "lessons17": 11877,
+       "waterFees17": 429.7100000000037,
+       "grants": 4.599197564739502,
+       "crops": 12552,
+       "grainPay": 73.39999999999996,
+       "grainLabor": 73.39999999999996,
+       "shifts": 315,
+       "industrialSupply": 69.35,
+       "rides17": 12,
+       "carbon": 310,
+       "iron": 30,
+       "processEmissions": 18,
+       "steel": 48,
+       "industrialValue": 192,
+       "copper": 8,
+       "imports": 21.330000000000002,
+       "wire": 24,
+       "privateGridPay": 680.000000000007,
+       "exports": 5.41,
+       "rare": 15,
+       "births": 42,
+       "manualMachineShifts1604": 21,
+       "part": 24,
+       "rigOrders1604": 20,
+       "rigSales": 20,
+       "turbineKwh": 3576,
+       "rigShifts": 467,
+       "scrap": 19,
+       "launches": 1,
+       "guests17": 22,
+       "tickets17": 28.820000000000004,
+       "reemployed": 4,
+       "displaced": 5,
+       "oil": 3,
+       "windKwh": 712.9987582894564,
+       "deaths": 40,
+       "exportsKwh": 33.42709666567219
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        62,
+        4405,
+        45
+       ],
+       [
+        "mill",
+        70,
+        3135,
+        53
+       ],
+       [
+        "depot",
+        72,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        75,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        109,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        110,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        103,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        189,
+        -1,
+        60
+       ],
+       [
+        "computer",
+        228,
+        -1,
+        60
+       ],
+       [
+        "auto",
+        229,
+        -1,
+        60
+       ],
+       [
+        "wind",
+        326,
+        4454,
+        0
+       ],
+       [
+        "turbine",
+        325,
+        4574,
+        19
+       ],
+       [
+        "converter",
+        328,
+        -1,
+        60
+       ],
+       [
+        "machine",
+        330,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        331,
+        4590,
+        49
+       ],
+       [
+        "charge",
+        343,
+        -1,
+        60
+       ],
+       [
+        "chemical",
+        332,
+        -1,
+        60
+       ],
+       [
+        "cells",
+        350,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 5,
+      "polity": 5,
+      "residents": 18,
+      "cash": 2,
+      "floor": 2.45,
+      "taxPersonal30": 7.125860705377214,
+      "taxFirm30": 17.493079200000004,
+      "cashStart": 1.2020676153861487,
+      "cashClose": 2,
+      "workingDays30": 10,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 537.1996846291431,
+      "firmCount": 1,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 27244.699618362618,
+       "lessons17": 1332,
+       "births": 6,
+       "sharing": 29.38205934426249,
+       "crops": 708,
+       "shifts": 14,
+       "grainPay": 6.000000000000001,
+       "grainLabor": 6.000000000000001,
+       "carbon": 4,
+       "iron": 9,
+       "processEmissions": 1.2000000000000002,
+       "steel": 6,
+       "industrialValue": 12,
+       "exports": 5.62,
+       "deaths": 1
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        224,
+        4150,
+        58
+       ]
+      ]
+     },
+     {
+      "town": 6,
+      "polity": 6,
+      "residents": 7,
+      "cash": 1.586054491441869,
+      "floor": 8,
+      "taxPersonal30": 0.21457796215528327,
+      "taxFirm30": 0,
+      "cashStart": 2,
+      "cashClose": 1.586054491441869,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 156.83910437062835,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 12036.04232193129,
+       "lessons17": 1665,
+       "births": 3,
+       "crops": 122,
+       "imports": 3.2199999999999998,
+       "sharing": 7.34958923076923,
+       "rigShifts": 10,
+       "deaths": 6
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 7,
+      "polity": 7,
+      "residents": 8,
+      "cash": 2,
+      "floor": 2.2,
+      "taxPersonal30": 1.020855328945222,
+      "taxFirm30": 0,
+      "cashStart": 2.1556044367178426,
+      "cashClose": 2,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 140.55674889417352,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 6258.411479156842,
+       "lessons17": 506,
+       "sharing": 5.154311999999998,
+       "deaths": 2
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 8,
+      "polity": 8,
+      "residents": 11,
+      "cash": 1.0309926313052302,
+      "floor": 8,
+      "taxPersonal30": 0.6306027725462559,
+      "taxFirm30": 0,
+      "cashStart": 0.40038985875897415,
+      "cashClose": 1.0309926313052302,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 289.8140878921103,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 2007.6412200182933
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 9,
+      "polity": 9,
+      "residents": 14,
+      "cash": 1.7560550792828673,
+      "floor": 2.35,
+      "taxPersonal30": 0.5585115774407565,
+      "taxFirm30": 0,
+      "cashStart": 1.1975435018421106,
+      "cashClose": 1.7560550792828673,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0.7142857142857143,
+      "gdp30": 295.2155696385867,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 1986.9770669972788
+      },
+      "builtPlantUses": []
+     }
+    ],
+    "farmExtension": {
+     "plots": 0,
+     "complete": 0,
+     "clears": 0,
+     "wood": 0,
+     "tools": 0,
+     "seeds": 0,
+     "work": 0,
+     "harvest": 0,
+     "keptSeed": 0,
+     "grainLevy": 0,
+     "collected": 0,
+     "remitted": 0,
+     "wildStocksCleared": 0,
+     "lostCrop": 0
+    },
+    "metros": [],
+    "trackedManufacturingPlants": 76
+   },
+   "diet": {
+    "meals": 0,
+    "short": 0,
+    "loss": 0,
+    "by": {},
+    "actors": {},
+    "examples": [],
+    "actions": {},
+    "multiple": 0,
+    "work": {
+     "rosters": 0,
+     "posted": 0,
+     "hired": 0,
+     "staffed": 0,
+     "inReach": 0,
+     "able": 0,
+     "events": {},
+     "production": 0,
+     "output": 0,
+     "paid": 0,
+     "maintenance": 0,
+     "choices": {}
+    }
+   }
+  },
+  {
+   "day": 4620,
+   "population": 654,
+   "births": 355,
+   "deaths": 61,
+   "newcomers": 240,
+   "towns": [
+    {
+     "id": 1,
+     "name": "青川国",
+     "capital": 1,
+     "kind": "nation",
+     "residents": 90,
+     "housed": 77,
+     "govCash": 1.6674386711185372,
+     "floor": 6,
+     "reserveDays": 3.2918086108257225,
+     "coverage": 1,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "turbine",
+      "machine",
+      "depot",
+      "distribution",
+      "industrialPark",
+      "electronics",
+      "converter",
+      "refinery",
+      "recovery",
+      "cells",
+      "treatment",
+      "computer",
+      "coach",
+      "auto",
+      "garage",
+      "airport"
+     ],
+     "feeders": [
+      {
+       "key": "turbine",
+       "live": true
+      },
+      {
+       "key": "depot",
+       "live": true
+      },
+      {
+       "key": "distribution",
+       "live": true
+      },
+      {
+       "key": "electronics",
+       "live": true
+      },
+      {
+       "key": "converter",
+       "live": true
+      },
+      {
+       "key": "refinery",
+       "live": true
+      },
+      {
+       "key": "computer",
+       "live": true
+      },
+      {
+       "key": "auto",
+       "live": true
+      }
+     ],
+     "gdp30": 1893.6541548934515
+    },
+    {
+     "id": 2,
+     "name": "松峰国",
+     "capital": 2,
+     "kind": "nation",
+     "residents": 220,
+     "housed": 191,
+     "govCash": 4.587794311740613,
+     "floor": 7,
+     "reserveDays": 5.611896299235432,
+     "coverage": 0.9983305164585027,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "depot",
+      "wind",
+      "fuelStop",
+      "mill",
+      "charge",
+      "refinery",
+      "converter",
+      "turbine",
+      "repairWorks",
+      "distribution",
+      "machine"
+     ],
+     "feeders": [],
+     "gdp30": 4587.616225774989
+    },
+    {
+     "id": 3,
+     "name": "云原国",
+     "capital": 3,
+     "kind": "nation",
+     "residents": 240,
+     "housed": 202,
+     "govCash": 4.325539965817864,
+     "floor": 7,
+     "reserveDays": 3.86162245865429,
+     "coverage": 1,
+     "era": 7,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "mill",
+      "refinery",
+      "turbine",
+      "wind",
+      "machine",
+      "converter",
+      "recovery",
+      "auto",
+      "depot",
+      "chemical",
+      "cells",
+      "garage",
+      "treatment",
+      "coach",
+      "airport",
+      "repairWorks",
+      "distribution",
+      "industrialPark",
+      "electronics",
+      "computer",
+      "wafer",
+      "battery",
+      "charge",
+      "cold",
+      "solar",
+      "control",
+      "radio",
+      "robot"
+     ],
+     "feeders": [
+      {
+       "key": "furnace",
+       "live": true
+      },
+      {
+       "key": "mill",
+       "live": true
+      },
+      {
+       "key": "turbine",
+       "live": true
+      },
+      {
+       "key": "machine",
+       "live": true
+      },
+      {
+       "key": "recovery",
+       "live": true
+      },
+      {
+       "key": "auto",
+       "live": true
+      },
+      {
+       "key": "cells",
+       "live": true
+      },
+      {
+       "key": "garage",
+       "live": true
+      },
+      {
+       "key": "repairWorks",
+       "live": true
+      },
+      {
+       "key": "distribution",
+       "live": true
+      },
+      {
+       "key": "electronics",
+       "live": true
+      },
+      {
+       "key": "computer",
+       "live": true
+      },
+      {
+       "key": "wafer",
+       "live": true
+      },
+      {
+       "key": "battery",
+       "live": true
+      },
+      {
+       "key": "charge",
+       "live": true
+      },
+      {
+       "key": "radio",
+       "live": true
+      }
+     ],
+     "gdp30": 4715.332363966575
+    },
+    {
+     "id": 4,
+     "name": "松禾国",
+     "capital": 4,
+     "kind": "nation",
+     "residents": 46,
+     "housed": 46,
+     "govCash": 1.85527236938425,
+     "floor": 7,
+     "reserveDays": 4.45624410031487,
+     "coverage": 0.99901032115019,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "mill",
+      "depot",
+      "repairWorks",
+      "distribution",
+      "electronics",
+      "industrialPark",
+      "refinery",
+      "computer",
+      "auto",
+      "wind",
+      "turbine",
+      "converter",
+      "machine",
+      "recovery",
+      "charge",
+      "chemical",
+      "cells"
+     ],
+     "feeders": [
+      {
+       "key": "furnace",
+       "live": true
+      },
+      {
+       "key": "mill",
+       "live": true
+      },
+      {
+       "key": "repairWorks",
+       "live": true
+      },
+      {
+       "key": "distribution",
+       "live": true
+      },
+      {
+       "key": "electronics",
+       "live": true
+      },
+      {
+       "key": "industrialPark",
+       "live": true
+      },
+      {
+       "key": "computer",
+       "live": true
+      },
+      {
+       "key": "auto",
+       "live": true
+      },
+      {
+       "key": "wind",
+       "live": true
+      },
+      {
+       "key": "turbine",
+       "live": true
+      },
+      {
+       "key": "converter",
+       "live": true
+      },
+      {
+       "key": "machine",
+       "live": true
+      },
+      {
+       "key": "recovery",
+       "live": true
+      },
+      {
+       "key": "chemical",
+       "live": true
+      },
+      {
+       "key": "cells",
+       "live": true
+      }
+     ],
+     "gdp30": 969.2953073661594
+    },
+    {
+     "id": 5,
+     "name": "野泽部落",
+     "capital": 5,
+     "kind": "tribe",
+     "residents": 18,
+     "housed": 18,
+     "govCash": 2.4067545933104575,
+     "floor": 2.45,
+     "reserveDays": 4.9567369142542725,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [
+      "furnace"
+     ],
+     "feeders": [],
+     "gdp30": 374.84291656332465
+    },
+    {
+     "id": 6,
+     "name": "玄丘部落",
+     "capital": 6,
+     "kind": "settlement",
+     "residents": 7,
+     "housed": 1,
+     "govCash": 2,
+     "floor": 8,
+     "reserveDays": 4.564459283925358,
+     "coverage": 1,
+     "era": 5,
+     "tech": 52,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 172.067854889768
+    },
+    {
+     "id": 7,
+     "name": "白谷部落",
+     "capital": 7,
+     "kind": "settlement",
+     "residents": 8,
+     "housed": 8,
+     "govCash": 2,
+     "floor": 2.2,
+     "reserveDays": 3.194991134440365,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 125.30991981781695
+    },
+    {
+     "id": 8,
+     "name": "玄峰部落",
+     "capital": 8,
+     "kind": "tribe",
+     "residents": 11,
+     "housed": 11,
+     "govCash": 1.3342846035999185,
+     "floor": 8,
+     "reserveDays": 3.839229583904029,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 130.99724899912687
+    },
+    {
+     "id": 9,
+     "name": "云峰部落",
+     "capital": 9,
+     "kind": "tribe",
+     "residents": 14,
+     "housed": 14,
+     "govCash": 2,
+     "floor": 2.35,
+     "reserveDays": 4.9775352548996565,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 179.6308004555087
+    }
+   ],
+   "missed": 470,
+   "residentDays": 19571,
+   "first": null,
+   "best": null,
+   "rng": 2888743007,
+   "realCash": 22.17708451497164,
+   "techDiscoveries": 216,
+   "preorders": {
+    "orders": 780,
+    "units": 1765,
+    "paid": 3798.330000000006
+   },
+   "causes": {
+    "health": 61
+   },
+   "industry": {
+    "food": {
+     "count": 7,
+     "stock": 113.46058012634036,
+     "money": 1541.5109235117527,
+     "profit": 22.796000995186887,
+     "worked": 1
+    },
+    "tools": {
+     "count": 5,
+     "stock": 0,
+     "money": 42.09513965511984,
+     "profit": 0,
+     "worked": 0
+    },
+    "wood": {
+     "count": 4,
+     "stock": 0,
+     "money": 38.81266006724118,
+     "profit": 0,
+     "worked": 0
+    }
+   },
+   "houses": 56,
+   "rails": 0,
+   "realPassenger": [
+    {
+     "id": "pt1",
+     "t": 2,
+     "mode": "coach",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt2",
+     "t": 4,
+     "mode": "coach",
+     "boarded": 1,
+     "completed": 1
+    },
+    {
+     "id": "pt3",
+     "t": 1,
+     "mode": "coach",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt4",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt5",
+     "t": 1,
+     "mode": "bus",
+     "boarded": 16,
+     "completed": 16
+    },
+    {
+     "id": "pt6",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 7,
+     "completed": 5
+    },
+    {
+     "id": "pt7",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 32
+    },
+    {
+     "id": "pt8",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 85,
+     "completed": 83
+    },
+    {
+     "id": "pt9",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 30,
+     "completed": 28
+    },
+    {
+     "id": "pt10",
+     "t": 1,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt11",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 30
+    },
+    {
+     "id": "pt12",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 45,
+     "completed": 45
+    },
+    {
+     "id": "pt13",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 22,
+     "completed": 21
+    },
+    {
+     "id": "pt14",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 30
+    },
+    {
+     "id": "pt15",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 1
+    },
+    {
+     "id": "pt16",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 56,
+     "completed": 47
+    },
+    {
+     "id": "pt17",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt18",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 20,
+     "completed": 18
+    },
+    {
+     "id": "pt19",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 6,
+     "completed": 6
+    },
+    {
+     "id": "pt20",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 9,
+     "completed": 9
+    },
+    {
+     "id": "pt21",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 13,
+     "completed": 13
+    },
+    {
+     "id": "pt22",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt23",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 2
+    },
+    {
+     "id": "pt24",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 4,
+     "completed": 4
+    },
+    {
+     "id": "pt25",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt26",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 7,
+     "completed": 7
+    },
+    {
+     "id": "pt27",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt28",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 1,
+     "completed": 1
+    },
+    {
+     "id": "pt29",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt30",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 2
+    },
+    {
+     "id": "pt31",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt32",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 0
+    },
+    {
+     "id": "pt33",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt34",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 5,
+     "completed": 0
+    },
+    {
+     "id": "pt35",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 1
+    },
+    {
+     "id": "pt36",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 6,
+     "completed": 3
+    },
+    {
+     "id": "pt37",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    }
+   ],
+   "freight": {
+    "cart": 58726.933027470805,
+    "train": 0,
+    "trainTrips": 0
+   },
+   "power": 29987.333909226203,
+   "grain": {
+    "householdGrain": 1395.8605927961257,
+    "pantryGrain": 282.7082742729038,
+    "sellerGrain": 113.46058012634036,
+    "hungryToday": 3,
+    "missedThisYear": 982,
+    "seasonalGrain": 5881,
+    "talentShifts": 1527,
+    "forwarded": 87,
+    "relayReceipts": 87,
+    "relayGrain": 202
+   },
+   "agTools": 7971,
+   "educationSeats": 80291,
+   "foreignModelRequests": 0,
+   "development": {
+    "largestSovereign": 240,
+    "largestBuilt": 144,
+    "largestProvenMetro": 0,
+    "polities": {
+     "1": 90,
+     "2": 220,
+     "3": 240,
+     "4": 46,
+     "5": 18,
+     "6": 7,
+     "7": 8,
+     "8": 11,
+     "9": 14
+    },
+    "townFinance": [
+     {
+      "town": 1,
+      "polity": 1,
+      "residents": 90,
+      "cash": 1.6674386711185372,
+      "floor": 6,
+      "taxPersonal30": 14.835929218435789,
+      "taxFirm30": 29.319669939944834,
+      "cashStart": 1.6539248011315688,
+      "cashClose": 1.6674386711185372,
+      "workingDays30": 8,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 788.2120421052637,
+      "gdp30": 1893.6541548934515,
+      "firmCount": 4,
+      "industrialPhysical": {
+       "gathered": 190839.3708273835,
+       "lessons17": 11578,
+       "sharing": 1067.7116813167775,
+       "waterFees17": 98.49999999999976,
+       "iron": 66,
+       "shifts": 289,
+       "carbon": 84,
+       "metal": 1,
+       "grants": 2.5609344030666965,
+       "rides17": 22,
+       "crops": 9329,
+       "grainPay": 123.60000000000001,
+       "grainLabor": 123.60000000000001,
+       "industrialSupply": 220.5,
+       "processEmissions": 29.400000000000006,
+       "steel": 84,
+       "industrialValue": 294,
+       "copper": 12,
+       "wire": 33,
+       "privateGridPay": 788.0000000000076,
+       "exports": 55.04000000000001,
+       "rare": 32,
+       "manualMachineShifts1604": 61,
+       "part": 30,
+       "rigOrders1604": 25,
+       "rigSales": 24,
+       "rigShifts": 453,
+       "births": 46,
+       "displaced": 77,
+       "reemployed": 74,
+       "oil": 3,
+       "imports": 1.89,
+       "windKwh": 5083.34099941838,
+       "rigCancel1604": 1,
+       "scrap": 40,
+       "lithium": 3,
+       "launches": 1,
+       "deaths": 12,
+       "turbineKwh": 480
+      },
+      "builtPlantUses": [
+       [
+        "turbine",
+        69,
+        4590,
+        20
+       ],
+       [
+        "machine",
+        71,
+        3970,
+        30
+       ],
+       [
+        "depot",
+        64,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        79,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        76,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        111,
+        -1,
+        60
+       ],
+       [
+        "converter",
+        128,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        125,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        186,
+        3968,
+        46
+       ],
+       [
+        "cells",
+        193,
+        -1,
+        60
+       ],
+       [
+        "treatment",
+        198,
+        -1,
+        60
+       ],
+       [
+        "computer",
+        220,
+        -1,
+        60
+       ],
+       [
+        "coach",
+        197,
+        -1,
+        60
+       ],
+       [
+        "auto",
+        253,
+        -1,
+        60
+       ],
+       [
+        "garage",
+        279,
+        -1,
+        60
+       ],
+       [
+        "airport",
+        282,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 2,
+      "polity": 2,
+      "residents": 220,
+      "cash": 4.587794311740613,
+      "floor": 7,
+      "taxPersonal30": 9.705524854386695,
+      "taxFirm30": 65.29414896590468,
+      "cashStart": 1.3573483414750136,
+      "cashClose": 4.587794311740613,
+      "workingDays30": 27,
+      "jobsBlocked30": 18,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 799.8681600000001,
+      "gdp30": 4587.616225774989,
+      "firmCount": 4,
+      "industrialPhysical": {
+       "gathered": 369235.6718819898,
+       "sharing": 2410.630445421643,
+       "lessons17": 18891,
+       "carbon": 376,
+       "shifts": 505,
+       "iron": 44,
+       "metal": 1,
+       "waterFees17": 617.7050000000096,
+       "industrialSupply": 436.5307048970479,
+       "crops": 20412,
+       "rides17": 125,
+       "processEmissions": 42.60000000000002,
+       "steel": 79,
+       "industrialValue": 466,
+       "births": 130,
+       "grants": 5.227157246079761,
+       "imports": 45.779999999999994,
+       "guests17": 47,
+       "tickets17": 61.57000000000001,
+       "copper": 12,
+       "wire": 37,
+       "privateGridPay": 492.2000000000028,
+       "oil": 10,
+       "windKwh": 3974.4203495701404,
+       "rare": 28,
+       "manualMachineShifts1604": 22,
+       "part": 60,
+       "rigOrders1604": 51,
+       "rigSales": 51,
+       "rigShifts": 1176,
+       "scrap": 37,
+       "launches": 1,
+       "grainPay": 121.8999999999998,
+       "grainLabor": 121.8999999999998,
+       "lithium": 4,
+       "turbineKwh": 4320,
+       "displaced": 21,
+       "reemployed": 22,
+       "sand": 2,
+       "cell": 6,
+       "motor": 2,
+       "exports": 9.71,
+       "fuel": 30,
+       "resin": 15,
+       "plastic": 4
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        51,
+        4573,
+        37
+       ],
+       [
+        "depot",
+        67,
+        4041,
+        57
+       ],
+       [
+        "wind",
+        172,
+        4590,
+        0
+       ],
+       [
+        "fuelStop",
+        219,
+        4037,
+        58
+       ],
+       [
+        "mill",
+        299,
+        4588,
+        59
+       ],
+       [
+        "charge",
+        336,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        340,
+        -1,
+        60
+       ],
+       [
+        "converter",
+        345,
+        -1,
+        60
+       ],
+       [
+        "turbine",
+        341,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        348,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        352,
+        -1,
+        60
+       ],
+       [
+        "machine",
+        351,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 3,
+      "polity": 3,
+      "residents": 240,
+      "cash": 4.325539965817864,
+      "floor": 7,
+      "taxPersonal30": 17.237203611953277,
+      "taxFirm30": 71.98600159941395,
+      "cashStart": 3.8753626310036986,
+      "cashClose": 4.325539965817864,
+      "workingDays30": 18,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 297.6,
+      "gdp30": 4715.332363966575,
+      "firmCount": 3,
+      "industrialPhysical": {
+       "gathered": 306567.9436854221,
+       "sharing": 2699.444981142134,
+       "waterFees17": 893.1000000000074,
+       "lessons17": 34397,
+       "industrialSupply": 915.0500000000004,
+       "crops": 19962,
+       "imports": 23.580000000000005,
+       "exports": 23.29,
+       "births": 128,
+       "grants": 7.064600319716488,
+       "launches": 1,
+       "reemployed": 29,
+       "rides17": 312,
+       "shifts": 527,
+       "guests17": 1,
+       "tickets17": 1.31,
+       "grainPay": 202.09999999999988,
+       "grainLabor": 202.09999999999988,
+       "iron": 56,
+       "carbon": 583,
+       "processEmissions": 42.000000000000036,
+       "steel": 85,
+       "industrialValue": 424,
+       "copper": 21,
+       "wire": 49,
+       "oil": 3,
+       "privateGridPay": 481.8000000000021,
+       "windKwh": 3232.7352134371367,
+       "rare": 36,
+       "manualMachineShifts1604": 40,
+       "part": 55,
+       "rigOrders1604": 40,
+       "rigSales": 40,
+       "rigShifts": 927,
+       "scrap": 43,
+       "lithium": 6,
+       "turbineKwh": 6624,
+       "displaced": 28,
+       "sand": 6,
+       "cell": 8,
+       "motor": 4,
+       "silicon": 4,
+       "chip": 5,
+       "panel": 2,
+       "solarKwh": 286.51126035387625,
+       "importsKwh": 27.224410868955022
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        238,
+        4590,
+        32
+       ],
+       [
+        "mill",
+        245,
+        4231,
+        44
+       ],
+       [
+        "refinery",
+        246,
+        -1,
+        60
+       ],
+       [
+        "turbine",
+        247,
+        4620,
+        48
+       ],
+       [
+        "wind",
+        248,
+        4620,
+        30
+       ],
+       [
+        "machine",
+        249,
+        4592,
+        29
+       ],
+       [
+        "converter",
+        251,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        250,
+        4403,
+        43
+       ],
+       [
+        "auto",
+        254,
+        3809,
+        58
+       ],
+       [
+        "depot",
+        252,
+        -1,
+        60
+       ],
+       [
+        "chemical",
+        256,
+        -1,
+        60
+       ],
+       [
+        "cells",
+        260,
+        3811,
+        56
+       ],
+       [
+        "garage",
+        262,
+        -1,
+        60
+       ],
+       [
+        "treatment",
+        264,
+        -1,
+        60
+       ],
+       [
+        "coach",
+        263,
+        -1,
+        60
+       ],
+       [
+        "airport",
+        266,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        268,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        270,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        269,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        273,
+        3851,
+        59
+       ],
+       [
+        "computer",
+        280,
+        -1,
+        60
+       ],
+       [
+        "wafer",
+        281,
+        3858,
+        56
+       ],
+       [
+        "battery",
+        283,
+        -1,
+        60
+       ],
+       [
+        "charge",
+        284,
+        -1,
+        60
+       ],
+       [
+        "cold",
+        285,
+        -1,
+        60
+       ],
+       [
+        "solar",
+        295,
+        3927,
+        0
+       ],
+       [
+        "control",
+        294,
+        -1,
+        60
+       ],
+       [
+        "radio",
+        296,
+        -1,
+        60
+       ],
+       [
+        "robot",
+        297,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 4,
+      "polity": 4,
+      "residents": 46,
+      "cash": 1.85527236938425,
+      "floor": 7,
+      "taxPersonal30": 1.5987078327694313,
+      "taxFirm30": 20.154104035236397,
+      "cashStart": 0.6781856625790117,
+      "cashClose": 1.85527236938425,
+      "workingDays30": 6,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 299.70951218045104,
+      "gdp30": 969.2953073661594,
+      "firmCount": 3,
+      "industrialPhysical": {
+       "gathered": 123653.18079348985,
+       "sharing": 1153.8796351976462,
+       "lessons17": 11919,
+       "waterFees17": 429.7100000000037,
+       "grants": 4.599197564739502,
+       "crops": 12552,
+       "grainPay": 74.99999999999996,
+       "grainLabor": 74.99999999999996,
+       "shifts": 319,
+       "industrialSupply": 79.85,
+       "rides17": 12,
+       "carbon": 314,
+       "iron": 30,
+       "processEmissions": 18,
+       "steel": 48,
+       "industrialValue": 192,
+       "copper": 8,
+       "imports": 21.330000000000002,
+       "wire": 24,
+       "privateGridPay": 684.2000000000071,
+       "exports": 5.41,
+       "rare": 15,
+       "births": 42,
+       "manualMachineShifts1604": 22,
+       "part": 24,
+       "rigOrders1604": 20,
+       "rigSales": 20,
+       "turbineKwh": 3624,
+       "rigShifts": 467,
+       "scrap": 19,
+       "launches": 1,
+       "guests17": 22,
+       "tickets17": 28.820000000000004,
+       "reemployed": 4,
+       "displaced": 5,
+       "oil": 3,
+       "windKwh": 712.9987582894564,
+       "deaths": 40,
+       "exportsKwh": 33.42709666567219
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        62,
+        4405,
+        45
+       ],
+       [
+        "mill",
+        70,
+        3135,
+        53
+       ],
+       [
+        "depot",
+        72,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        75,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        109,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        110,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        103,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        189,
+        -1,
+        60
+       ],
+       [
+        "computer",
+        228,
+        -1,
+        60
+       ],
+       [
+        "auto",
+        229,
+        -1,
+        60
+       ],
+       [
+        "wind",
+        326,
+        4454,
+        0
+       ],
+       [
+        "turbine",
+        325,
+        4616,
+        15
+       ],
+       [
+        "converter",
+        328,
+        -1,
+        60
+       ],
+       [
+        "machine",
+        330,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        331,
+        4590,
+        49
+       ],
+       [
+        "charge",
+        343,
+        -1,
+        60
+       ],
+       [
+        "chemical",
+        332,
+        -1,
+        60
+       ],
+       [
+        "cells",
+        350,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 5,
+      "polity": 5,
+      "residents": 18,
+      "cash": 2.4067545933104575,
+      "floor": 2.45,
+      "taxPersonal30": 4.764389619751039,
+      "taxFirm30": 24.682922400000002,
+      "cashStart": 2,
+      "cashClose": 2.4067545933104575,
+      "workingDays30": 7,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 374.84291656332465,
+      "firmCount": 1,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 27471.762653815167,
+       "lessons17": 1332,
+       "births": 6,
+       "sharing": 32.61921267759583,
+       "crops": 708,
+       "shifts": 18,
+       "grainPay": 6.000000000000001,
+       "grainLabor": 6.000000000000001,
+       "carbon": 4,
+       "iron": 9,
+       "processEmissions": 1.2000000000000002,
+       "steel": 6,
+       "industrialValue": 12,
+       "exports": 5.62,
+       "deaths": 1,
+       "imports": 3.27
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        224,
+        4150,
+        58
+       ]
+      ]
+     },
+     {
+      "town": 6,
+      "polity": 6,
+      "residents": 7,
+      "cash": 2,
+      "floor": 8,
+      "taxPersonal30": 0.15243539621424393,
+      "taxFirm30": 0,
+      "cashStart": 1.586054491441869,
+      "cashClose": 2,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 172.067854889768,
+      "firmCount": 1,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 12208.110176821061,
+       "lessons17": 1665,
+       "births": 3,
+       "crops": 122,
+       "imports": 3.2199999999999998,
+       "sharing": 7.34958923076923,
+       "rigShifts": 10,
+       "deaths": 6
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 7,
+      "polity": 7,
+      "residents": 8,
+      "cash": 2,
+      "floor": 2.2,
+      "taxPersonal30": 0.1256705934501043,
+      "taxFirm30": 0,
+      "cashStart": 2,
+      "cashClose": 2,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 125.30991981781695,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 6381.471398974654,
+       "lessons17": 509,
+       "sharing": 5.154311999999998,
+       "deaths": 2
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 8,
+      "polity": 8,
+      "residents": 11,
+      "cash": 1.3342846035999185,
+      "floor": 8,
+      "taxPersonal30": 0.30329197229468885,
+      "taxFirm30": 0,
+      "cashStart": 1.0309926313052302,
+      "cashClose": 1.3342846035999185,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 130.99724899912687,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 2138.6384690174227
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 9,
+      "polity": 9,
+      "residents": 14,
+      "cash": 2,
+      "floor": 2.35,
+      "taxPersonal30": 0.434080762585589,
+      "taxFirm30": 0,
+      "cashStart": 1.7560550792828673,
+      "cashClose": 2,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0.7142857142857143,
+      "gdp30": 179.6308004555087,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 2166.6078674527885
+      },
+      "builtPlantUses": []
+     }
+    ],
+    "farmExtension": {
+     "plots": 0,
+     "complete": 0,
+     "clears": 0,
+     "wood": 0,
+     "tools": 0,
+     "seeds": 0,
+     "work": 0,
+     "harvest": 0,
+     "keptSeed": 0,
+     "grainLevy": 0,
+     "collected": 0,
+     "remitted": 0,
+     "wildStocksCleared": 0,
+     "lostCrop": 0
+    },
+    "metros": [],
+    "trackedManufacturingPlants": 76
+   },
+   "diet": {
+    "meals": 19567,
+    "short": 470,
+    "loss": 218.27143827511017,
+    "by": {
+     "p1": 62,
+     "adult": 345,
+     "first": 470,
+     "local": 470,
+     "觅食": 464,
+     "寻找粮食 · ": 458,
+     "role6": 26,
+     "pantry": 101,
+     "away": 101,
+     "donor": 377,
+     "far": 357,
+     "stock": 445,
+     "farShop": 445,
+     "poor": 428,
+     "p2": 110,
+     "role0": 153,
+     "role5": 154,
+     "p3": 276,
+     "child": 104,
+     "role1": 53,
+     "role4": 8,
+     "role7": 15,
+     "close": 20,
+     "role2": 55,
+     "canPay": 17,
+     "role8": 4,
+     "infant": 21,
+     "采集食物": 6,
+     "p6": 6,
+     "role9": 1,
+     "p4": 9,
+     "role3": 1,
+     "p9": 2,
+     "乞讨": 6,
+     "被石榴 658": 1,
+     "被松果 579": 1,
+     "被阿陶 554": 1,
+     "被山茶 491": 1,
+     "被松果 419": 1,
+     "被小麦 335": 1,
+     "p5": 1,
+     "p8": 1,
+     "p7": 3
+    },
+    "actors": {
+     "4": 1,
+     "6": 2,
+     "11": 1,
+     "12": 4,
+     "14": 2,
+     "16": 1,
+     "18": 1,
+     "19": 1,
+     "25": 3,
+     "27": 2,
+     "29": 1,
+     "34": 2,
+     "38": 2,
+     "42": 1,
+     "43": 1,
+     "44": 4,
+     "49": 1,
+     "50": 3,
+     "52": 1,
+     "55": 2,
+     "56": 1,
+     "57": 1,
+     "63": 2,
+     "67": 2,
+     "70": 1,
+     "71": 1,
+     "72": 1,
+     "75": 2,
+     "79": 1,
+     "81": 2,
+     "82": 1,
+     "83": 2,
+     "85": 1,
+     "87": 3,
+     "90": 3,
+     "94": 1,
+     "97": 1,
+     "98": 1,
+     "100": 1,
+     "102": 1,
+     "105": 4,
+     "106": 3,
+     "107": 2,
+     "108": 1,
+     "109": 1,
+     "111": 1,
+     "113": 1,
+     "115": 2,
+     "117": 2,
+     "119": 1,
+     "120": 1,
+     "131": 1,
+     "133": 2,
+     "134": 1,
+     "135": 2,
+     "136": 1,
+     "141": 1,
+     "144": 1,
+     "147": 1,
+     "153": 1,
+     "155": 4,
+     "160": 2,
+     "161": 1,
+     "163": 2,
+     "169": 1,
+     "170": 1,
+     "171": 1,
+     "175": 2,
+     "179": 2,
+     "180": 1,
+     "181": 1,
+     "186": 2,
+     "187": 2,
+     "188": 1,
+     "191": 1,
+     "196": 1,
+     "202": 1,
+     "207": 1,
+     "208": 1,
+     "214": 1,
+     "220": 1,
+     "221": 2,
+     "222": 1,
+     "223": 2,
+     "225": 2,
+     "234": 1,
+     "239": 1,
+     "242": 1,
+     "247": 1,
+     "248": 2,
+     "250": 1,
+     "251": 1,
+     "252": 4,
+     "253": 1,
+     "255": 1,
+     "256": 1,
+     "257": 1,
+     "258": 2,
+     "260": 2,
+     "262": 1,
+     "263": 1,
+     "264": 3,
+     "265": 2,
+     "266": 1,
+     "275": 1,
+     "276": 1,
+     "278": 2,
+     "279": 1,
+     "280": 2,
+     "283": 1,
+     "284": 3,
+     "286": 1,
+     "287": 1,
+     "288": 4,
+     "289": 1,
+     "290": 4,
+     "291": 2,
+     "292": 1,
+     "293": 3,
+     "294": 1,
+     "295": 2,
+     "301": 4,
+     "304": 5,
+     "306": 4,
+     "307": 3,
+     "308": 1,
+     "309": 1,
+     "310": 1,
+     "311": 1,
+     "314": 1,
+     "315": 3,
+     "316": 1,
+     "317": 1,
+     "322": 1,
+     "325": 1,
+     "327": 1,
+     "328": 1,
+     "329": 1,
+     "331": 2,
+     "333": 2,
+     "334": 1,
+     "335": 2,
+     "336": 1,
+     "342": 2,
+     "343": 1,
+     "350": 1,
+     "354": 1,
+     "358": 1,
+     "360": 1,
+     "364": 1,
+     "368": 2,
+     "372": 1,
+     "373": 1,
+     "374": 1,
+     "375": 1,
+     "376": 1,
+     "377": 1,
+     "378": 1,
+     "386": 1,
+     "387": 1,
+     "389": 1,
+     "392": 2,
+     "393": 1,
+     "395": 2,
+     "396": 1,
+     "399": 1,
+     "400": 1,
+     "401": 1,
+     "402": 2,
+     "403": 1,
+     "404": 1,
+     "411": 1,
+     "412": 2,
+     "413": 2,
+     "414": 1,
+     "418": 2,
+     "419": 1,
+     "420": 1,
+     "421": 1,
+     "422": 2,
+     "423": 2,
+     "427": 4,
+     "428": 2,
+     "429": 2,
+     "430": 1,
+     "431": 1,
+     "432": 1,
+     "434": 1,
+     "440": 1,
+     "441": 1,
+     "442": 1,
+     "449": 1,
+     "454": 2,
+     "455": 4,
+     "460": 1,
+     "461": 1,
+     "462": 1,
+     "463": 1,
+     "464": 3,
+     "465": 1,
+     "466": 1,
+     "469": 1,
+     "476": 1,
+     "478": 1,
+     "488": 2,
+     "491": 1,
+     "493": 1,
+     "494": 1,
+     "496": 2,
+     "497": 1,
+     "498": 1,
+     "500": 1,
+     "505": 1,
+     "507": 1,
+     "508": 2,
+     "511": 1,
+     "514": 1,
+     "515": 3,
+     "519": 2,
+     "520": 2,
+     "524": 1,
+     "526": 1,
+     "528": 1,
+     "530": 3,
+     "533": 1,
+     "537": 1,
+     "538": 1,
+     "541": 1,
+     "542": 1,
+     "543": 1,
+     "546": 1,
+     "547": 4,
+     "549": 1,
+     "551": 4,
+     "552": 1,
+     "553": 2,
+     "554": 1,
+     "559": 2,
+     "560": 2,
+     "561": 1,
+     "562": 1,
+     "566": 1,
+     "569": 1,
+     "573": 1,
+     "575": 2,
+     "576": 1,
+     "579": 2,
+     "582": 1,
+     "583": 2,
+     "586": 2,
+     "588": 1,
+     "590": 1,
+     "591": 2,
+     "594": 1,
+     "595": 1,
+     "597": 1,
+     "598": 1,
+     "600": 2,
+     "601": 1,
+     "602": 1,
+     "605": 2,
+     "607": 1,
+     "609": 1,
+     "610": 1,
+     "611": 1,
+     "617": 1,
+     "618": 3,
+     "619": 1,
+     "620": 1,
+     "623": 1,
+     "625": 1,
+     "629": 3,
+     "631": 1,
+     "635": 1,
+     "637": 1,
+     "640": 2,
+     "643": 2,
+     "645": 1,
+     "646": 1,
+     "651": 1,
+     "653": 1,
+     "655": 2,
+     "657": 1,
+     "661": 1,
+     "662": 2,
+     "663": 3,
+     "665": 2,
+     "666": 1,
+     "667": 1,
+     "668": 1,
+     "670": 2,
+     "671": 5,
+     "672": 3,
+     "673": 1,
+     "674": 1,
+     "679": 1,
+     "681": 2,
+     "687": 1,
+     "688": 1,
+     "690": 1,
+     "691": 1,
+     "693": 1,
+     "694": 1,
+     "695": 1,
+     "696": 1,
+     "697": 1,
+     "698": 1,
+     "700": 2,
+     "702": 1,
+     "703": 1,
+     "704": 2,
+     "708": 1,
+     "709": 1,
+     "710": 1,
+     "711": 1,
+     "713": 1
+    },
+    "examples": [
+     {
+      "day": 4591,
+      "id": 304,
+      "age": 35,
+      "home": 1,
+      "need": 0.8,
+      "food": 0.7309087840904329,
+      "money": 1.344652504930266,
+      "store": 1,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 76)"
+     },
+     {
+      "day": 4591,
+      "id": 307,
+      "age": 35,
+      "home": 163,
+      "need": 0.8,
+      "food": 0.6764501670750693,
+      "money": 0,
+      "store": 3.2,
+      "energy": 0.8042499999999992,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (113, 36)"
+     },
+     {
+      "day": 4591,
+      "id": 106,
+      "age": 54,
+      "home": 94,
+      "need": 0.8,
+      "food": 0.6313425953848966,
+      "money": 0,
+      "store": 0,
+      "energy": 0.6257314419369329,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (65, 90)"
+     },
+     {
+      "day": 4591,
+      "id": 263,
+      "age": 37,
+      "home": null,
+      "need": 0.8,
+      "food": 0.7504935106588517,
+      "money": 0.7100925161967737,
+      "store": 0,
+      "energy": 0.945,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 76)"
+     },
+     {
+      "day": 4592,
+      "id": 163,
+      "age": 71,
+      "home": 78,
+      "need": 0.8,
+      "food": 0.322717770069169,
+      "money": 0,
+      "store": 0,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 77)"
+     },
+     {
+      "day": 4592,
+      "id": 44,
+      "age": 51,
+      "home": null,
+      "need": 0.8,
+      "food": 0.36475499363870134,
+      "money": 0.6,
+      "store": 0,
+      "energy": 1,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (65, 91)"
+     },
+     {
+      "day": 4592,
+      "id": 255,
+      "age": 38,
+      "home": 12,
+      "need": 0.8,
+      "food": 0,
+      "money": 0.11222149026783645,
+      "store": 0.8943543140752508,
+      "energy": 0.8199999999999987,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (42, 75)"
+     },
+     {
+      "day": 4592,
+      "id": 57,
+      "age": 98,
+      "home": 12,
+      "need": 0.8,
+      "food": 0,
+      "money": 1.4512373797083606,
+      "store": 0.8943543140752508,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (42, 75)"
+     },
+     {
+      "day": 4592,
+      "id": 289,
+      "age": 36,
+      "home": null,
+      "need": 0.8,
+      "food": 0.4040197933919516,
+      "money": 1.1512177564812358,
+      "store": 0,
+      "energy": 1,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 77)"
+     },
+     {
+      "day": 4592,
+      "id": 668,
+      "age": 16,
+      "home": 1,
+      "need": 0.55,
+      "food": 0,
+      "money": 0,
+      "store": 0,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (80, 84)"
+     },
+     {
+      "day": 4592,
+      "id": 49,
+      "age": 75,
+      "home": 100,
+      "need": 0.8,
+      "food": 0.7939370988830853,
+      "money": 0,
+      "store": 0.13995304579035484,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (65, 91)"
+     },
+     {
+      "day": 4592,
+      "id": 586,
+      "age": 52,
+      "home": null,
+      "need": 0.8,
+      "food": 0.6519555321149073,
+      "money": 0.48204166178414454,
+      "store": 0,
+      "energy": 1,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (134, 65)"
+     }
+    ],
+    "actions": {
+     "工作": 10782,
+     "上班": 781,
+     "到校修读": 790,
+     "取回储粮": 2896,
+     "觅食": 15148,
+     "到场练习歌谣": 661,
+     "跟师学艺": 1978,
+     "摆摊": 694,
+     "回家领粮": 269,
+     "机床手动加工精密件（两班）": 21,
+     "抚育": 322,
+     "上学": 126,
+     "创作": 9122,
+     "照顾家人": 407,
+     "配电值班": 156,
+     "检修光伏电站": 13,
+     "检修风力机组": 29,
+     "检修燃煤机组": 13,
+     "续候客运": 2,
+     "按课表到校": 648,
+     "采集贝壳": 2656,
+     "施舍": 518,
+     "去学校任教": 174,
+     "乘坐公共交通": 15,
+     "开采煤": 72,
+     "到书院领研究口粮": 44,
+     "社交": 2565,
+     "采石": 442,
+     "教书": 631,
+     "前往保留的住所": 34,
+     "学校值班": 31,
+     "去合住的家": 104,
+     "邻里伸展": 153,
+     "扩建自宅": 23,
+     "罢工": 47,
+     "客运驾驶": 33,
+     "公益展演": 36,
+     "经营货摊": 100,
+     "采矿": 22,
+     "市政服务": 24,
+     "探索": 147,
+     "开采铁矿": 8,
+     "结识伴侣": 18,
+     "偷窃": 1381,
+     "施工 · 加油站": 9,
+     "中考": 20,
+     "高考": 13,
+     "休息": 3704,
+     "开采铜矿": 6,
+     "制作家具": 8,
+     "购置家具": 17,
+     "生产精密件": 13,
+     "守卫": 38,
+     "狩猎": 289,
+     "按课表授课": 103,
+     "乞讨": 69,
+     "驾车返家": 5,
+     "捕鱼": 47,
+     "备荒": 45,
+     "抢劫": 12,
+     "生产钢材": 13,
+     "施工 · 设备维修中心": 41,
+     "教授授课": 1,
+     "公共工程": 41,
+     "勘探": 54,
+     "市场交易": 11,
+     "排练乡土歌谣": 1,
+     "等待原任务": 3,
+     "市政在岗": 1,
+     "施工 · 电缆厂": 1
+    },
+    "multiple": 0,
+    "work": {
+     "rosters": 186,
+     "posted": 4359,
+     "hired": 3791,
+     "staffed": 3669,
+     "inReach": 215,
+     "able": 2048,
+     "events": {
+      "working": 102,
+      "blocked": 18,
+      "arrived": 82,
+      "waiting": 6,
+      "walking": 474,
+      "stopped": 50,
+      "rawShortage": 50
+     },
+     "production": 92,
+     "output": 546.7787110526989,
+     "paid": 306.54000000000013,
+     "maintenance": 10,
+     "choices": {
+      "上班": 732,
+      "工作": 1096,
+      "取回储粮": 452,
+      "续候客运": 2,
+      "创作": 2565,
+      "乘坐公共交通": 15,
+      "回家领粮": 41,
+      "按课表到校": 336,
+      "觅食": 2301,
+      "到场练习歌谣": 113,
+      "到校修读": 26,
+      "检修风力机组": 5,
+      "客运驾驶": 26,
+      "社交": 395,
+      "开采铁矿": 2,
+      "检修光伏电站": 1,
+      "检修燃煤机组": 2,
+      "施工 · 加油站": 6,
+      "中考": 13,
+      "高考": 8,
+      "休息": 337,
+      "偷窃": 429,
+      "购置家具": 7,
+      "摆摊": 44,
+      "生产精密件": 4,
+      "照顾家人": 26,
+      "公益展演": 13,
+      "开采煤": 10,
+      "施舍": 102,
+      "抚育": 93,
+      "按课表授课": 25,
+      "配电值班": 65,
+      "采集贝壳": 267,
+      "前往保留的住所": 12,
+      "抢劫": 10,
+      "教书": 56,
+      "去学校任教": 22,
+      "施工 · 设备维修中心": 22,
+      "驾车返家": 1,
+      "教授授课": 1,
+      "勘探": 7,
+      "市场交易": 3,
+      "市政服务": 14,
+      "学校值班": 6,
+      "捕鱼": 3,
+      "狩猎": 61,
+      "公共工程": 1,
+      "罢工": 3,
+      "结识伴侣": 5
+     }
+    }
+   }
+  },
+  {
+   "day": 4650,
+   "population": 657,
+   "births": 358,
+   "deaths": 61,
+   "newcomers": 240,
+   "towns": [
+    {
+     "id": 1,
+     "name": "青川国",
+     "capital": 1,
+     "kind": "nation",
+     "residents": 91,
+     "housed": 78,
+     "govCash": 3.1478957025203482,
+     "floor": 15,
+     "reserveDays": 2.7239453578655475,
+     "coverage": 0.9681431913302836,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "turbine",
+      "machine",
+      "depot",
+      "distribution",
+      "industrialPark",
+      "electronics",
+      "converter",
+      "refinery",
+      "recovery",
+      "cells",
+      "treatment",
+      "computer",
+      "coach",
+      "auto",
+      "garage",
+      "airport"
+     ],
+     "feeders": [],
+     "gdp30": 1840.946758611541
+    },
+    {
+     "id": 2,
+     "name": "松峰国",
+     "capital": 2,
+     "kind": "nation",
+     "residents": 221,
+     "housed": 192,
+     "govCash": 3.303652592804952,
+     "floor": 7,
+     "reserveDays": 5.266053403027808,
+     "coverage": 0.9968378442143979,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "depot",
+      "wind",
+      "fuelStop",
+      "mill",
+      "charge",
+      "refinery",
+      "converter",
+      "turbine",
+      "repairWorks",
+      "distribution",
+      "machine"
+     ],
+     "feeders": [],
+     "gdp30": 4869.906072091573
+    },
+    {
+     "id": 3,
+     "name": "云原国",
+     "capital": 3,
+     "kind": "nation",
+     "residents": 240,
+     "housed": 202,
+     "govCash": 0,
+     "floor": 7,
+     "reserveDays": 0.597249850625332,
+     "coverage": 0.7382598493614403,
+     "era": 7,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "mill",
+      "refinery",
+      "turbine",
+      "wind",
+      "machine",
+      "converter",
+      "recovery",
+      "auto",
+      "depot",
+      "chemical",
+      "cells",
+      "garage",
+      "treatment",
+      "coach",
+      "airport",
+      "repairWorks",
+      "distribution",
+      "industrialPark",
+      "electronics",
+      "computer",
+      "wafer",
+      "battery",
+      "charge",
+      "cold",
+      "solar",
+      "control",
+      "radio",
+      "robot"
+     ],
+     "feeders": [],
+     "gdp30": 4113.179806979576
+    },
+    {
+     "id": 4,
+     "name": "松禾国",
+     "capital": 4,
+     "kind": "nation",
+     "residents": 46,
+     "housed": 46,
+     "govCash": 1.2133810777689154,
+     "floor": 7,
+     "reserveDays": 2.529588637955405,
+     "coverage": 1,
+     "era": 6,
+     "tech": 54,
+     "sites": [
+      "furnace",
+      "mill",
+      "depot",
+      "repairWorks",
+      "distribution",
+      "electronics",
+      "industrialPark",
+      "refinery",
+      "computer",
+      "auto",
+      "wind",
+      "turbine",
+      "converter",
+      "machine",
+      "recovery",
+      "charge",
+      "chemical",
+      "cells"
+     ],
+     "feeders": [],
+     "gdp30": 911.9717779446296
+    },
+    {
+     "id": 5,
+     "name": "野泽部落",
+     "capital": 5,
+     "kind": "tribe",
+     "residents": 19,
+     "housed": 19,
+     "govCash": 2,
+     "floor": 2.475,
+     "reserveDays": 5.2497526763888684,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [
+      "furnace"
+     ],
+     "feeders": [],
+     "gdp30": 400.2644778998711
+    },
+    {
+     "id": 6,
+     "name": "玄丘部落",
+     "capital": 6,
+     "kind": "settlement",
+     "residents": 7,
+     "housed": 1,
+     "govCash": 2.0549999999999997,
+     "floor": 2.175,
+     "reserveDays": 0.6279844352171636,
+     "coverage": 0.57462290114791,
+     "era": 5,
+     "tech": 52,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 118.41294932840803
+    },
+    {
+     "id": 7,
+     "name": "白谷部落",
+     "capital": 7,
+     "kind": "settlement",
+     "residents": 8,
+     "housed": 8,
+     "govCash": 2.014873403806622,
+     "floor": 2.2,
+     "reserveDays": 3.9489166602816006,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 178.8616051392888
+    },
+    {
+     "id": 8,
+     "name": "玄峰部落",
+     "capital": 8,
+     "kind": "tribe",
+     "residents": 11,
+     "housed": 11,
+     "govCash": 2.0974933234650437,
+     "floor": 2.275,
+     "reserveDays": 5.643299668816086,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 313.08947102910025
+    },
+    {
+     "id": 9,
+     "name": "云峰部落",
+     "capital": 9,
+     "kind": "tribe",
+     "residents": 14,
+     "housed": 14,
+     "govCash": 2.0041607906073313,
+     "floor": 2.35,
+     "reserveDays": 5.544236468151742,
+     "coverage": 1,
+     "era": 5,
+     "tech": 54,
+     "sites": [],
+     "feeders": [],
+     "gdp30": 306.50230828652144
+    }
+   ],
+   "missed": 1259,
+   "residentDays": 39227,
+   "first": null,
+   "best": null,
+   "rng": 256920934,
+   "realCash": 17.83645689097321,
+   "techDiscoveries": 216,
+   "preorders": {
+    "orders": 783,
+    "units": 1771,
+    "paid": 3812.1300000000056
+   },
+   "causes": {
+    "health": 61
+   },
+   "industry": {
+    "food": {
+     "count": 5,
+     "stock": 0.00016100859321532823,
+     "money": 570.1169566306257,
+     "profit": -0.14226500509114184,
+     "worked": 0
+    },
+    "tools": {
+     "count": 4,
+     "stock": 0,
+     "money": 36.694040141327605,
+     "profit": 0,
+     "worked": 0
+    },
+    "wood": {
+     "count": 3,
+     "stock": 0,
+     "money": 31.53924377585865,
+     "profit": 0,
+     "worked": 0
+    }
+   },
+   "houses": 56,
+   "rails": 0,
+   "realPassenger": [
+    {
+     "id": "pt1",
+     "t": 2,
+     "mode": "coach",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt2",
+     "t": 4,
+     "mode": "coach",
+     "boarded": 1,
+     "completed": 1
+    },
+    {
+     "id": "pt3",
+     "t": 1,
+     "mode": "coach",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt4",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt5",
+     "t": 1,
+     "mode": "bus",
+     "boarded": 16,
+     "completed": 16
+    },
+    {
+     "id": "pt6",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 7,
+     "completed": 5
+    },
+    {
+     "id": "pt7",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 32
+    },
+    {
+     "id": "pt8",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 85,
+     "completed": 83
+    },
+    {
+     "id": "pt9",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 30,
+     "completed": 28
+    },
+    {
+     "id": "pt10",
+     "t": 1,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt11",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 30
+    },
+    {
+     "id": "pt12",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 45,
+     "completed": 45
+    },
+    {
+     "id": "pt13",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 22,
+     "completed": 21
+    },
+    {
+     "id": "pt14",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 32,
+     "completed": 30
+    },
+    {
+     "id": "pt15",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 1
+    },
+    {
+     "id": "pt16",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 56,
+     "completed": 47
+    },
+    {
+     "id": "pt17",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt18",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 20,
+     "completed": 18
+    },
+    {
+     "id": "pt19",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 6,
+     "completed": 6
+    },
+    {
+     "id": "pt20",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 9,
+     "completed": 9
+    },
+    {
+     "id": "pt21",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 13,
+     "completed": 13
+    },
+    {
+     "id": "pt22",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt23",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 2
+    },
+    {
+     "id": "pt24",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 4,
+     "completed": 4
+    },
+    {
+     "id": "pt25",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 19,
+     "completed": 18
+    },
+    {
+     "id": "pt26",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 7,
+     "completed": 7
+    },
+    {
+     "id": "pt27",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 3
+    },
+    {
+     "id": "pt28",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 1,
+     "completed": 1
+    },
+    {
+     "id": "pt29",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt30",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 2
+    },
+    {
+     "id": "pt31",
+     "t": 4,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt32",
+     "t": 2,
+     "mode": "bus",
+     "boarded": 2,
+     "completed": 0
+    },
+    {
+     "id": "pt33",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    },
+    {
+     "id": "pt34",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 5,
+     "completed": 0
+    },
+    {
+     "id": "pt35",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 3,
+     "completed": 1
+    },
+    {
+     "id": "pt36",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 6,
+     "completed": 3
+    },
+    {
+     "id": "pt37",
+     "t": 3,
+     "mode": "bus",
+     "boarded": 0,
+     "completed": 0
+    }
+   ],
+   "freight": {
+    "cart": 58726.933027470805,
+    "train": 0,
+    "trainTrips": 0
+   },
+   "power": 30388.226149226233,
+   "grain": {
+    "householdGrain": 1061.505126399916,
+    "pantryGrain": 284.71364070646484,
+    "sellerGrain": 0.00016100859321532823,
+    "hungryToday": 85,
+    "missedThisYear": 1771,
+    "seasonalGrain": 5881,
+    "talentShifts": 1527,
+    "forwarded": 87,
+    "relayReceipts": 87,
+    "relayGrain": 202
+   },
+   "agTools": 7971,
+   "educationSeats": 80302,
+   "foreignModelRequests": 0,
+   "development": {
+    "largestSovereign": 240,
+    "largestBuilt": 145,
+    "largestProvenMetro": 0,
+    "polities": {
+     "1": 91,
+     "2": 221,
+     "3": 240,
+     "4": 46,
+     "5": 19,
+     "6": 7,
+     "7": 8,
+     "8": 11,
+     "9": 14
+    },
+    "townFinance": [
+     {
+      "town": 1,
+      "polity": 1,
+      "residents": 91,
+      "cash": 3.1478957025203482,
+      "floor": 15,
+      "taxPersonal30": 34.630457031401804,
+      "taxFirm30": 0,
+      "cashStart": 1.6674386711185372,
+      "cashClose": 3.1478957025203482,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 315.28481684210533,
+      "gdp30": 1840.946758611541,
+      "firmCount": 3,
+      "industrialPhysical": {
+       "gathered": 192680.3175859956,
+       "lessons17": 11578,
+       "sharing": 1067.7116813167775,
+       "waterFees17": 98.49999999999976,
+       "iron": 66,
+       "shifts": 289,
+       "carbon": 84,
+       "metal": 1,
+       "grants": 2.5609344030666965,
+       "rides17": 22,
+       "crops": 9329,
+       "grainPay": 123.60000000000001,
+       "grainLabor": 123.60000000000001,
+       "industrialSupply": 226.5,
+       "processEmissions": 29.400000000000006,
+       "steel": 84,
+       "industrialValue": 294,
+       "copper": 12,
+       "wire": 33,
+       "privateGridPay": 788.0000000000076,
+       "exports": 55.04000000000001,
+       "rare": 32,
+       "manualMachineShifts1604": 61,
+       "part": 30,
+       "rigOrders1604": 25,
+       "rigSales": 24,
+       "rigShifts": 453,
+       "births": 47,
+       "displaced": 77,
+       "reemployed": 74,
+       "oil": 3,
+       "imports": 1.89,
+       "windKwh": 5083.34099941838,
+       "rigCancel1604": 1,
+       "scrap": 40,
+       "lithium": 3,
+       "launches": 1,
+       "deaths": 12,
+       "turbineKwh": 480
+      },
+      "builtPlantUses": [
+       [
+        "turbine",
+        69,
+        4590,
+        20
+       ],
+       [
+        "machine",
+        71,
+        3970,
+        30
+       ],
+       [
+        "depot",
+        64,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        79,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        76,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        111,
+        -1,
+        60
+       ],
+       [
+        "converter",
+        128,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        125,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        186,
+        3968,
+        46
+       ],
+       [
+        "cells",
+        193,
+        -1,
+        60
+       ],
+       [
+        "treatment",
+        198,
+        -1,
+        60
+       ],
+       [
+        "computer",
+        220,
+        -1,
+        60
+       ],
+       [
+        "coach",
+        197,
+        -1,
+        60
+       ],
+       [
+        "auto",
+        253,
+        -1,
+        60
+       ],
+       [
+        "garage",
+        279,
+        -1,
+        60
+       ],
+       [
+        "airport",
+        282,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 2,
+      "polity": 2,
+      "residents": 221,
+      "cash": 3.303652592804952,
+      "floor": 7,
+      "taxPersonal30": 14.884126789826514,
+      "taxFirm30": 31.185219906875762,
+      "cashStart": 4.587794311740613,
+      "cashClose": 3.303652592804952,
+      "workingDays30": 4,
+      "jobsBlocked30": 34,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 720.7828,
+      "gdp30": 4869.906072091573,
+      "firmCount": 4,
+      "industrialPhysical": {
+       "gathered": 374053.60224829556,
+       "sharing": 2412.484682600921,
+       "lessons17": 18894,
+       "carbon": 376,
+       "shifts": 505,
+       "iron": 44,
+       "metal": 1,
+       "waterFees17": 617.7050000000096,
+       "industrialSupply": 436.5307048970479,
+       "crops": 20412,
+       "rides17": 125,
+       "processEmissions": 42.60000000000002,
+       "steel": 79,
+       "industrialValue": 466,
+       "births": 131,
+       "grants": 5.227157246079761,
+       "imports": 46.849999999999994,
+       "guests17": 47,
+       "tickets17": 61.57000000000001,
+       "copper": 12,
+       "wire": 37,
+       "privateGridPay": 497.7000000000029,
+       "oil": 10,
+       "windKwh": 3974.4203495701404,
+       "rare": 28,
+       "manualMachineShifts1604": 22,
+       "part": 60,
+       "rigOrders1604": 51,
+       "rigSales": 51,
+       "rigShifts": 1176,
+       "scrap": 37,
+       "launches": 1,
+       "grainPay": 121.8999999999998,
+       "grainLabor": 121.8999999999998,
+       "lithium": 4,
+       "turbineKwh": 4320,
+       "displaced": 21,
+       "reemployed": 22,
+       "sand": 2,
+       "cell": 6,
+       "motor": 2,
+       "exports": 9.71,
+       "fuel": 30,
+       "resin": 15,
+       "plastic": 4,
+       "importsKwh": 3.373082954726126
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        51,
+        4573,
+        37
+       ],
+       [
+        "depot",
+        67,
+        4041,
+        57
+       ],
+       [
+        "wind",
+        172,
+        4590,
+        0
+       ],
+       [
+        "fuelStop",
+        219,
+        4037,
+        58
+       ],
+       [
+        "mill",
+        299,
+        4588,
+        59
+       ],
+       [
+        "charge",
+        336,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        340,
+        -1,
+        60
+       ],
+       [
+        "converter",
+        345,
+        -1,
+        60
+       ],
+       [
+        "turbine",
+        341,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        348,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        352,
+        -1,
+        60
+       ],
+       [
+        "machine",
+        351,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 3,
+      "polity": 3,
+      "residents": 240,
+      "cash": 0,
+      "floor": 7,
+      "taxPersonal30": 13.385031689204588,
+      "taxFirm30": 5.910846210067693,
+      "cashStart": 4.325539965817864,
+      "cashClose": 0,
+      "workingDays30": 5,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 107.20000000000002,
+      "gdp30": 4113.179806979576,
+      "firmCount": 3,
+      "industrialPhysical": {
+       "gathered": 310619.4242452476,
+       "sharing": 2702.375803247586,
+       "waterFees17": 893.1000000000074,
+       "lessons17": 34404,
+       "industrialSupply": 919.2500000000005,
+       "crops": 19962,
+       "imports": 23.580000000000005,
+       "exports": 23.29,
+       "births": 128,
+       "grants": 7.064600319716488,
+       "launches": 1,
+       "reemployed": 29,
+       "rides17": 312,
+       "shifts": 529,
+       "guests17": 1,
+       "tickets17": 1.31,
+       "grainPay": 202.09999999999988,
+       "grainLabor": 202.09999999999988,
+       "iron": 56,
+       "carbon": 587,
+       "processEmissions": 42.000000000000036,
+       "steel": 85,
+       "industrialValue": 424,
+       "copper": 21,
+       "wire": 49,
+       "oil": 3,
+       "privateGridPay": 491.5000000000023,
+       "windKwh": 3346.666777218997,
+       "rare": 36,
+       "manualMachineShifts1604": 40,
+       "part": 55,
+       "rigOrders1604": 41,
+       "rigSales": 41,
+       "rigShifts": 933,
+       "scrap": 44,
+       "lithium": 6,
+       "turbineKwh": 6684,
+       "displaced": 28,
+       "sand": 6,
+       "cell": 8,
+       "motor": 4,
+       "silicon": 4,
+       "chip": 5,
+       "panel": 2,
+       "solarKwh": 286.51126035387625,
+       "importsKwh": 27.224410868955022
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        238,
+        4590,
+        32
+       ],
+       [
+        "mill",
+        245,
+        4231,
+        44
+       ],
+       [
+        "refinery",
+        246,
+        -1,
+        60
+       ],
+       [
+        "turbine",
+        247,
+        4644,
+        43
+       ],
+       [
+        "wind",
+        248,
+        4650,
+        0
+       ],
+       [
+        "machine",
+        249,
+        4592,
+        29
+       ],
+       [
+        "converter",
+        251,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        250,
+        4403,
+        43
+       ],
+       [
+        "auto",
+        254,
+        3809,
+        58
+       ],
+       [
+        "depot",
+        252,
+        -1,
+        60
+       ],
+       [
+        "chemical",
+        256,
+        -1,
+        60
+       ],
+       [
+        "cells",
+        260,
+        3811,
+        56
+       ],
+       [
+        "garage",
+        262,
+        -1,
+        60
+       ],
+       [
+        "treatment",
+        264,
+        -1,
+        60
+       ],
+       [
+        "coach",
+        263,
+        -1,
+        60
+       ],
+       [
+        "airport",
+        266,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        268,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        270,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        269,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        273,
+        3851,
+        59
+       ],
+       [
+        "computer",
+        280,
+        -1,
+        60
+       ],
+       [
+        "wafer",
+        281,
+        3858,
+        56
+       ],
+       [
+        "battery",
+        283,
+        -1,
+        60
+       ],
+       [
+        "charge",
+        284,
+        -1,
+        60
+       ],
+       [
+        "cold",
+        285,
+        -1,
+        60
+       ],
+       [
+        "solar",
+        295,
+        3927,
+        0
+       ],
+       [
+        "control",
+        294,
+        -1,
+        60
+       ],
+       [
+        "radio",
+        296,
+        -1,
+        60
+       ],
+       [
+        "robot",
+        297,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 4,
+      "polity": 4,
+      "residents": 46,
+      "cash": 1.2133810777689154,
+      "floor": 7,
+      "taxPersonal30": 0.7960303921040833,
+      "taxFirm30": 4.0691999999999995,
+      "cashStart": 1.85527236938425,
+      "cashClose": 1.2133810777689154,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 171.2206917293233,
+      "gdp30": 911.9717779446296,
+      "firmCount": 1,
+      "industrialPhysical": {
+       "gathered": 124554.81963822055,
+       "sharing": 1153.8796351976462,
+       "lessons17": 11920,
+       "waterFees17": 429.7100000000037,
+       "grants": 4.599197564739502,
+       "crops": 12552,
+       "grainPay": 74.99999999999996,
+       "grainLabor": 74.99999999999996,
+       "shifts": 322,
+       "industrialSupply": 83.85,
+       "rides17": 12,
+       "carbon": 320,
+       "iron": 30,
+       "processEmissions": 18,
+       "steel": 48,
+       "industrialValue": 192,
+       "copper": 8,
+       "imports": 21.330000000000002,
+       "wire": 24,
+       "privateGridPay": 689.4000000000071,
+       "exports": 5.41,
+       "rare": 15,
+       "births": 42,
+       "manualMachineShifts1604": 22,
+       "part": 24,
+       "rigOrders1604": 20,
+       "rigSales": 20,
+       "turbineKwh": 3696,
+       "rigShifts": 467,
+       "scrap": 19,
+       "launches": 1,
+       "guests17": 22,
+       "tickets17": 28.820000000000004,
+       "reemployed": 4,
+       "displaced": 5,
+       "oil": 3,
+       "windKwh": 712.9987582894564,
+       "deaths": 40,
+       "exportsKwh": 37.06877666567219
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        62,
+        4405,
+        45
+       ],
+       [
+        "mill",
+        70,
+        3135,
+        53
+       ],
+       [
+        "depot",
+        72,
+        -1,
+        60
+       ],
+       [
+        "repairWorks",
+        75,
+        -1,
+        60
+       ],
+       [
+        "distribution",
+        109,
+        -1,
+        60
+       ],
+       [
+        "electronics",
+        110,
+        -1,
+        60
+       ],
+       [
+        "industrialPark",
+        103,
+        -1,
+        60
+       ],
+       [
+        "refinery",
+        189,
+        -1,
+        60
+       ],
+       [
+        "computer",
+        228,
+        -1,
+        60
+       ],
+       [
+        "auto",
+        229,
+        -1,
+        60
+       ],
+       [
+        "wind",
+        326,
+        4454,
+        0
+       ],
+       [
+        "turbine",
+        325,
+        4643,
+        9
+       ],
+       [
+        "converter",
+        328,
+        -1,
+        60
+       ],
+       [
+        "machine",
+        330,
+        -1,
+        60
+       ],
+       [
+        "recovery",
+        331,
+        4590,
+        49
+       ],
+       [
+        "charge",
+        343,
+        -1,
+        60
+       ],
+       [
+        "chemical",
+        332,
+        -1,
+        60
+       ],
+       [
+        "cells",
+        350,
+        -1,
+        60
+       ]
+      ]
+     },
+     {
+      "town": 5,
+      "polity": 5,
+      "residents": 19,
+      "cash": 2,
+      "floor": 2.475,
+      "taxPersonal30": 5.1821129241074395,
+      "taxFirm30": 9.7347016,
+      "cashStart": 2.4067545933104575,
+      "cashClose": 2,
+      "workingDays30": 5,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 400.2644778998711,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 27805.45282671504,
+       "lessons17": 1332,
+       "births": 7,
+       "sharing": 33.92439934426249,
+       "crops": 708,
+       "shifts": 18,
+       "grainPay": 6.000000000000001,
+       "grainLabor": 6.000000000000001,
+       "carbon": 4,
+       "iron": 9,
+       "processEmissions": 1.2000000000000002,
+       "steel": 6,
+       "industrialValue": 12,
+       "exports": 6.69,
+       "deaths": 1,
+       "imports": 3.27
+      },
+      "builtPlantUses": [
+       [
+        "furnace",
+        224,
+        4150,
+        58
+       ]
+      ]
+     },
+     {
+      "town": 6,
+      "polity": 6,
+      "residents": 7,
+      "cash": 2.0549999999999997,
+      "floor": 2.175,
+      "taxPersonal30": 0.5411065282118193,
+      "taxFirm30": 0,
+      "cashStart": 2,
+      "cashClose": 2.0549999999999997,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 118.41294932840803,
+      "firmCount": 1,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 12326.523126149457,
+       "lessons17": 1665,
+       "births": 3,
+       "crops": 122,
+       "imports": 3.2199999999999998,
+       "sharing": 7.34958923076923,
+       "rigShifts": 10,
+       "deaths": 6
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 7,
+      "polity": 7,
+      "residents": 8,
+      "cash": 2.014873403806622,
+      "floor": 2.2,
+      "taxPersonal30": 0.02212581959452141,
+      "taxFirm30": 0,
+      "cashStart": 2,
+      "cashClose": 2.014873403806622,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 178.8616051392888,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 6560.333004113941,
+       "lessons17": 509,
+       "sharing": 5.154311999999998,
+       "deaths": 2
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 8,
+      "polity": 8,
+      "residents": 11,
+      "cash": 2.0974933234650437,
+      "floor": 2.275,
+      "taxPersonal30": 0.07284352875770816,
+      "taxFirm30": 0,
+      "cashStart": 1.3342846035999185,
+      "cashClose": 2.0974933234650437,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 0,
+      "gdp30": 313.08947102910025,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 2451.7279400465227
+      },
+      "builtPlantUses": []
+     },
+     {
+      "town": 9,
+      "polity": 9,
+      "residents": 14,
+      "cash": 2.0041607906073313,
+      "floor": 2.35,
+      "taxPersonal30": 0.729126015044806,
+      "taxFirm30": 0,
+      "cashStart": 2,
+      "cashClose": 2.0041607906073313,
+      "workingDays30": 0,
+      "jobsBlocked30": 0,
+      "waterPersonEquiv30": 0,
+      "powerPersonEquiv30": 1.4285714285714286,
+      "gdp30": 306.50230828652144,
+      "firmCount": 0,
+      "industrialPhysical": {
+       "industrialSupply": 0,
+       "gathered": 2473.11017573931
+      },
+      "builtPlantUses": []
+     }
+    ],
+    "farmExtension": {
+     "plots": 0,
+     "complete": 0,
+     "clears": 0,
+     "wood": 0,
+     "tools": 0,
+     "seeds": 0,
+     "work": 0,
+     "harvest": 0,
+     "keptSeed": 0,
+     "grainLevy": 0,
+     "collected": 0,
+     "remitted": 0,
+     "wildStocksCleared": 0,
+     "lostCrop": 0
+    },
+    "metros": [],
+    "trackedManufacturingPlants": 76
+   },
+   "diet": {
+    "meals": 39220,
+    "short": 1259,
+    "loss": 645.7888465754937,
+    "by": {
+     "p1": 133,
+     "adult": 931,
+     "first": 1169,
+     "local": 1259,
+     "觅食": 1248,
+     "寻找粮食 · ": 1043,
+     "role6": 49,
+     "pantry": 230,
+     "away": 227,
+     "donor": 884,
+     "far": 854,
+     "stock": 514,
+     "farShop": 512,
+     "poor": 493,
+     "p2": 151,
+     "role0": 423,
+     "role5": 404,
+     "p3": 879,
+     "child": 277,
+     "role1": 132,
+     "role4": 26,
+     "role7": 46,
+     "close": 30,
+     "role2": 154,
+     "canPay": 21,
+     "role8": 17,
+     "infant": 51,
+     "采集食物": 54,
+     "p6": 31,
+     "role9": 2,
+     "p4": 51,
+     "role3": 6,
+     "p9": 3,
+     "乞讨": 9,
+     "被石榴 658": 1,
+     "被松果 579": 1,
+     "被阿陶 554": 1,
+     "被山茶 491": 1,
+     "被松果 419": 1,
+     "被小麦 335": 1,
+     "p5": 4,
+     "p8": 4,
+     "p7": 3,
+     "localShop": 2,
+     "被林溪 547": 1,
+     "探索荒野": 151,
+     "被洛洛 660": 1,
+     "near": 3,
+     "回家领粮": 2,
+     "回家领取口粮": 2,
+     "被小岚 365": 1,
+     "repeated": 90
+    },
+    "actors": {
+     "2": 1,
+     "4": 1,
+     "5": 1,
+     "6": 4,
+     "11": 1,
+     "12": 7,
+     "14": 2,
+     "16": 1,
+     "18": 1,
+     "19": 6,
+     "20": 1,
+     "25": 3,
+     "26": 1,
+     "27": 3,
+     "29": 1,
+     "30": 1,
+     "31": 1,
+     "34": 3,
+     "38": 7,
+     "42": 3,
+     "43": 1,
+     "44": 9,
+     "45": 1,
+     "46": 1,
+     "47": 1,
+     "49": 1,
+     "50": 5,
+     "52": 1,
+     "53": 2,
+     "55": 2,
+     "56": 1,
+     "57": 2,
+     "59": 1,
+     "62": 1,
+     "63": 5,
+     "67": 2,
+     "68": 4,
+     "70": 1,
+     "71": 1,
+     "72": 5,
+     "73": 1,
+     "75": 2,
+     "79": 1,
+     "81": 2,
+     "82": 3,
+     "83": 7,
+     "85": 3,
+     "87": 6,
+     "90": 7,
+     "94": 2,
+     "95": 1,
+     "97": 1,
+     "98": 6,
+     "100": 1,
+     "102": 6,
+     "105": 8,
+     "106": 7,
+     "107": 6,
+     "108": 1,
+     "109": 5,
+     "110": 1,
+     "111": 1,
+     "112": 1,
+     "113": 1,
+     "114": 1,
+     "115": 2,
+     "117": 7,
+     "119": 1,
+     "120": 3,
+     "122": 1,
+     "127": 1,
+     "131": 3,
+     "132": 2,
+     "133": 5,
+     "134": 6,
+     "135": 5,
+     "136": 1,
+     "141": 1,
+     "143": 9,
+     "144": 2,
+     "147": 1,
+     "150": 4,
+     "151": 1,
+     "153": 8,
+     "155": 8,
+     "158": 1,
+     "160": 6,
+     "161": 7,
+     "163": 3,
+     "169": 1,
+     "170": 2,
+     "171": 2,
+     "175": 2,
+     "179": 4,
+     "180": 1,
+     "181": 1,
+     "186": 5,
+     "187": 7,
+     "188": 1,
+     "190": 1,
+     "191": 1,
+     "195": 1,
+     "196": 1,
+     "202": 7,
+     "204": 1,
+     "207": 1,
+     "208": 1,
+     "210": 1,
+     "211": 1,
+     "214": 1,
+     "215": 2,
+     "216": 1,
+     "219": 1,
+     "220": 2,
+     "221": 6,
+     "222": 1,
+     "223": 3,
+     "225": 2,
+     "231": 1,
+     "232": 2,
+     "234": 6,
+     "235": 5,
+     "236": 1,
+     "239": 1,
+     "240": 1,
+     "241": 1,
+     "242": 1,
+     "243": 5,
+     "244": 1,
+     "246": 4,
+     "247": 2,
+     "248": 5,
+     "250": 1,
+     "251": 4,
+     "252": 7,
+     "253": 4,
+     "255": 2,
+     "256": 1,
+     "257": 2,
+     "258": 2,
+     "260": 5,
+     "262": 1,
+     "263": 1,
+     "264": 9,
+     "265": 7,
+     "266": 5,
+     "267": 1,
+     "272": 5,
+     "275": 3,
+     "276": 1,
+     "278": 6,
+     "279": 1,
+     "280": 4,
+     "283": 1,
+     "284": 8,
+     "286": 2,
+     "287": 10,
+     "288": 7,
+     "289": 1,
+     "290": 9,
+     "291": 5,
+     "292": 6,
+     "293": 7,
+     "294": 1,
+     "295": 2,
+     "301": 6,
+     "304": 5,
+     "306": 9,
+     "307": 3,
+     "308": 9,
+     "309": 2,
+     "310": 2,
+     "311": 1,
+     "314": 6,
+     "315": 8,
+     "316": 2,
+     "317": 1,
+     "319": 2,
+     "322": 6,
+     "325": 1,
+     "326": 1,
+     "327": 1,
+     "328": 1,
+     "329": 4,
+     "331": 3,
+     "333": 4,
+     "334": 4,
+     "335": 5,
+     "336": 5,
+     "341": 5,
+     "342": 5,
+     "343": 1,
+     "349": 1,
+     "350": 4,
+     "351": 1,
+     "354": 1,
+     "358": 1,
+     "360": 4,
+     "361": 1,
+     "364": 1,
+     "368": 3,
+     "370": 3,
+     "371": 2,
+     "372": 1,
+     "373": 6,
+     "374": 4,
+     "375": 2,
+     "376": 1,
+     "377": 1,
+     "378": 1,
+     "380": 3,
+     "382": 5,
+     "386": 2,
+     "387": 1,
+     "388": 1,
+     "389": 1,
+     "392": 7,
+     "393": 1,
+     "395": 6,
+     "396": 6,
+     "397": 1,
+     "399": 1,
+     "400": 2,
+     "401": 1,
+     "402": 3,
+     "403": 5,
+     "404": 1,
+     "411": 3,
+     "412": 8,
+     "413": 4,
+     "414": 5,
+     "418": 8,
+     "419": 6,
+     "420": 5,
+     "421": 3,
+     "422": 7,
+     "423": 6,
+     "424": 1,
+     "427": 11,
+     "428": 2,
+     "429": 3,
+     "430": 1,
+     "431": 2,
+     "432": 6,
+     "433": 4,
+     "434": 5,
+     "438": 1,
+     "439": 3,
+     "440": 1,
+     "441": 6,
+     "442": 4,
+     "447": 1,
+     "449": 1,
+     "454": 6,
+     "455": 5,
+     "456": 6,
+     "460": 1,
+     "461": 1,
+     "462": 1,
+     "463": 1,
+     "464": 5,
+     "465": 4,
+     "466": 1,
+     "467": 1,
+     "468": 5,
+     "469": 2,
+     "475": 1,
+     "476": 7,
+     "477": 1,
+     "478": 1,
+     "484": 2,
+     "488": 2,
+     "490": 1,
+     "491": 5,
+     "493": 3,
+     "494": 3,
+     "495": 4,
+     "496": 6,
+     "497": 4,
+     "498": 1,
+     "500": 1,
+     "502": 1,
+     "505": 2,
+     "507": 1,
+     "508": 3,
+     "509": 1,
+     "511": 3,
+     "513": 5,
+     "514": 8,
+     "515": 7,
+     "519": 6,
+     "520": 6,
+     "524": 4,
+     "526": 1,
+     "528": 2,
+     "530": 7,
+     "531": 4,
+     "532": 1,
+     "533": 1,
+     "537": 1,
+     "538": 1,
+     "541": 3,
+     "542": 2,
+     "543": 1,
+     "544": 2,
+     "546": 3,
+     "547": 5,
+     "548": 3,
+     "549": 1,
+     "551": 5,
+     "552": 1,
+     "553": 5,
+     "554": 4,
+     "555": 1,
+     "557": 1,
+     "558": 1,
+     "559": 8,
+     "560": 4,
+     "561": 1,
+     "562": 1,
+     "563": 1,
+     "566": 2,
+     "569": 2,
+     "573": 1,
+     "575": 2,
+     "576": 2,
+     "577": 5,
+     "578": 1,
+     "579": 3,
+     "582": 1,
+     "583": 5,
+     "585": 1,
+     "586": 3,
+     "588": 1,
+     "589": 4,
+     "590": 4,
+     "591": 2,
+     "594": 1,
+     "595": 1,
+     "597": 1,
+     "598": 1,
+     "600": 3,
+     "601": 3,
+     "602": 2,
+     "604": 1,
+     "605": 7,
+     "606": 1,
+     "607": 3,
+     "609": 1,
+     "610": 3,
+     "611": 1,
+     "616": 5,
+     "617": 4,
+     "618": 7,
+     "619": 9,
+     "620": 3,
+     "622": 1,
+     "623": 2,
+     "625": 6,
+     "627": 5,
+     "629": 6,
+     "630": 6,
+     "631": 2,
+     "634": 7,
+     "635": 7,
+     "636": 2,
+     "637": 4,
+     "640": 4,
+     "643": 2,
+     "645": 5,
+     "646": 5,
+     "648": 1,
+     "649": 1,
+     "651": 3,
+     "652": 1,
+     "653": 1,
+     "655": 6,
+     "657": 3,
+     "658": 1,
+     "660": 2,
+     "661": 1,
+     "662": 2,
+     "663": 3,
+     "665": 5,
+     "666": 2,
+     "667": 1,
+     "668": 2,
+     "670": 2,
+     "671": 5,
+     "672": 8,
+     "673": 1,
+     "674": 2,
+     "676": 2,
+     "677": 1,
+     "679": 2,
+     "681": 7,
+     "682": 2,
+     "683": 1,
+     "684": 1,
+     "685": 2,
+     "687": 1,
+     "688": 2,
+     "690": 1,
+     "691": 2,
+     "693": 3,
+     "694": 4,
+     "695": 4,
+     "696": 3,
+     "697": 2,
+     "698": 1,
+     "700": 2,
+     "702": 1,
+     "703": 1,
+     "704": 2,
+     "708": 1,
+     "709": 1,
+     "710": 1,
+     "711": 1,
+     "713": 4,
+     "714": 4,
+     "716": 1
+    },
+    "examples": [
+     {
+      "day": 4591,
+      "id": 304,
+      "age": 35,
+      "home": 1,
+      "need": 0.8,
+      "food": 0.7309087840904329,
+      "money": 1.344652504930266,
+      "store": 1,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 76)"
+     },
+     {
+      "day": 4591,
+      "id": 307,
+      "age": 35,
+      "home": 163,
+      "need": 0.8,
+      "food": 0.6764501670750693,
+      "money": 0,
+      "store": 3.2,
+      "energy": 0.8042499999999992,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (113, 36)"
+     },
+     {
+      "day": 4591,
+      "id": 106,
+      "age": 54,
+      "home": 94,
+      "need": 0.8,
+      "food": 0.6313425953848966,
+      "money": 0,
+      "store": 0,
+      "energy": 0.6257314419369329,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (65, 90)"
+     },
+     {
+      "day": 4591,
+      "id": 263,
+      "age": 37,
+      "home": null,
+      "need": 0.8,
+      "food": 0.7504935106588517,
+      "money": 0.7100925161967737,
+      "store": 0,
+      "energy": 0.945,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 76)"
+     },
+     {
+      "day": 4592,
+      "id": 163,
+      "age": 71,
+      "home": 78,
+      "need": 0.8,
+      "food": 0.322717770069169,
+      "money": 0,
+      "store": 0,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 77)"
+     },
+     {
+      "day": 4592,
+      "id": 44,
+      "age": 51,
+      "home": null,
+      "need": 0.8,
+      "food": 0.36475499363870134,
+      "money": 0.6,
+      "store": 0,
+      "energy": 1,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (65, 91)"
+     },
+     {
+      "day": 4592,
+      "id": 255,
+      "age": 38,
+      "home": 12,
+      "need": 0.8,
+      "food": 0,
+      "money": 0.11222149026783645,
+      "store": 0.8943543140752508,
+      "energy": 0.8199999999999987,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (42, 75)"
+     },
+     {
+      "day": 4592,
+      "id": 57,
+      "age": 98,
+      "home": 12,
+      "need": 0.8,
+      "food": 0,
+      "money": 1.4512373797083606,
+      "store": 0.8943543140752508,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (42, 75)"
+     },
+     {
+      "day": 4592,
+      "id": 289,
+      "age": 36,
+      "home": null,
+      "need": 0.8,
+      "food": 0.4040197933919516,
+      "money": 1.1512177564812358,
+      "store": 0,
+      "energy": 1,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (125, 77)"
+     },
+     {
+      "day": 4592,
+      "id": 668,
+      "age": 16,
+      "home": 1,
+      "need": 0.55,
+      "food": 0,
+      "money": 0,
+      "store": 0,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (80, 84)"
+     },
+     {
+      "day": 4592,
+      "id": 49,
+      "age": 75,
+      "home": 100,
+      "need": 0.8,
+      "food": 0.7939370988830853,
+      "money": 0,
+      "store": 0.13995304579035484,
+      "energy": 0.975,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (65, 91)"
+     },
+     {
+      "day": 4592,
+      "id": 586,
+      "age": 52,
+      "home": null,
+      "need": 0.8,
+      "food": 0.6519555321149073,
+      "money": 0.48204166178414454,
+      "store": 0,
+      "energy": 1,
+      "actions": [
+       "觅食",
+       "觅食"
+      ],
+      "last": "寻找粮食 · 前往 (134, 65)"
+     }
+    ],
+    "actions": {
+     "工作": 21309,
+     "上班": 1235,
+     "到校修读": 1106,
+     "取回储粮": 4816,
+     "觅食": 33451,
+     "到场练习歌谣": 1014,
+     "跟师学艺": 4110,
+     "摆摊": 1209,
+     "回家领粮": 410,
+     "机床手动加工精密件（两班）": 21,
+     "抚育": 455,
+     "上学": 172,
+     "创作": 18393,
+     "照顾家人": 821,
+     "配电值班": 285,
+     "检修光伏电站": 13,
+     "检修风力机组": 29,
+     "检修燃煤机组": 13,
+     "续候客运": 2,
+     "按课表到校": 1271,
+     "采集贝壳": 5931,
+     "施舍": 943,
+     "去学校任教": 201,
+     "乘坐公共交通": 15,
+     "开采煤": 148,
+     "到书院领研究口粮": 50,
+     "社交": 4684,
+     "采石": 970,
+     "教书": 1389,
+     "前往保留的住所": 34,
+     "学校值班": 47,
+     "去合住的家": 119,
+     "邻里伸展": 245,
+     "扩建自宅": 41,
+     "罢工": 99,
+     "客运驾驶": 33,
+     "公益展演": 78,
+     "经营货摊": 137,
+     "采矿": 69,
+     "市政服务": 27,
+     "探索": 245,
+     "开采铁矿": 12,
+     "结识伴侣": 29,
+     "偷窃": 2832,
+     "施工 · 加油站": 9,
+     "中考": 35,
+     "高考": 13,
+     "休息": 7664,
+     "开采铜矿": 6,
+     "制作家具": 8,
+     "购置家具": 17,
+     "生产精密件": 13,
+     "守卫": 111,
+     "狩猎": 392,
+     "按课表授课": 175,
+     "乞讨": 94,
+     "驾车返家": 9,
+     "捕鱼": 82,
+     "备荒": 79,
+     "抢劫": 31,
+     "生产钢材": 14,
+     "施工 · 设备维修中心": 42,
+     "教授授课": 1,
+     "公共工程": 163,
+     "勘探": 140,
+     "市场交易": 11,
+     "排练乡土歌谣": 1,
+     "等待原任务": 3,
+     "市政在岗": 1,
+     "施工 · 电缆厂": 1,
+     "备建材": 1,
+     "前往食品铺": 3,
+     "现场购粮": 1,
+     "宣战": 1,
+     "建设运输枢纽": 2,
+     "供应商持牌额外作业": 1,
+     "建设城镇": 23
+    },
+    "multiple": 0,
+    "work": {
+     "rosters": 443,
+     "posted": 9100,
+     "hired": 7603,
+     "staffed": 7480,
+     "inReach": 293,
+     "able": 3946,
+     "events": {
+      "working": 122,
+      "blocked": 52,
+      "arrived": 89,
+      "waiting": 6,
+      "walking": 846,
+      "stopped": 57,
+      "rawShortage": 57
+     },
+     "production": 112,
+     "output": 668.3335051583784,
+     "paid": 369.4400000000002,
+     "maintenance": 10,
+     "choices": {
+      "上班": 1172,
+      "工作": 2307,
+      "取回储粮": 774,
+      "续候客运": 2,
+      "创作": 5126,
+      "乘坐公共交通": 15,
+      "回家领粮": 69,
+      "按课表到校": 707,
+      "觅食": 4612,
+      "到场练习歌谣": 213,
+      "到校修读": 50,
+      "检修风力机组": 5,
+      "客运驾驶": 26,
+      "社交": 740,
+      "开采铁矿": 5,
+      "检修光伏电站": 1,
+      "检修燃煤机组": 2,
+      "施工 · 加油站": 6,
+      "中考": 27,
+      "高考": 8,
+      "休息": 762,
+      "偷窃": 984,
+      "购置家具": 7,
+      "摆摊": 82,
+      "生产精密件": 4,
+      "照顾家人": 45,
+      "公益展演": 42,
+      "开采煤": 11,
+      "施舍": 178,
+      "抚育": 123,
+      "按课表授课": 27,
+      "配电值班": 144,
+      "采集贝壳": 597,
+      "前往保留的住所": 12,
+      "抢劫": 10,
+      "教书": 201,
+      "去学校任教": 25,
+      "施工 · 设备维修中心": 23,
+      "驾车返家": 4,
+      "教授授课": 1,
+      "勘探": 15,
+      "市场交易": 3,
+      "市政服务": 17,
+      "学校值班": 11,
+      "捕鱼": 10,
+      "狩猎": 64,
+      "公共工程": 1,
+      "罢工": 18,
+      "结识伴侣": 8,
+      "宣战": 1,
+      "生产钢材": 1
+     }
+    }
+   }
+  }
+ ],
+ "errors": [],
+ "complete": true
+}

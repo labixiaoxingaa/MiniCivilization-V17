@@ -1,0 +1,1054 @@
+{
+  "base": "signed G",
+  "assets": {
+    "metropolis17.js": "e493527e5d26255b721725a5aa79a591b134c012d27a0d0f89cfbe0130cf9c6c",
+    "society.js": "1944287c0122e16078c40f1da1ea468648f5662bf3dbf9ec5b4174e466f6b34a"
+  },
+  "implementation": "823671bc14018c6bd8a0bb610791aaa84780e6a9853df638ba665a2d58ca29e6",
+  "controlled": {
+    "checks": [
+      "real reachable workplaces in separate municipalities",
+      "an existing adult resident can choose",
+      "a wage at another employer BEFORE signing does not release long-standing contract",
+      "short illness protected",
+      "short lapse protected",
+      "official employer-funded leave/waiting status protected",
+      "role mismatch cannot operate specialist production",
+      "paid stock-handling action exists for a contracted worker with a different general occupation",
+      "old job can actively renew only by normal paid work",
+      "paid renewal stops expiry and prevents a duplicate shift",
+      "no funded alternative means no transfer",
+      "resident accepts specific funded reachable trial while keeping old job",
+      "travel alone grants no pay, reassignment or release",
+      "recorded consent identifies original and new employer",
+      "worker physically walks the actual path to new site",
+      "no goods/no executable duty, no release",
+      "only a real completed, paid alternative shift transfers the old contract",
+      "actual employer debited; sole worker credited; actual inventory and duty reconciled",
+      "dated later counterparty wage is an audit receipt",
+      "previous quota released without duplication or fake replacement",
+      "no second payroll, population change, or change of citizenship"
+    ],
+    "day": 141,
+    "worker": 2,
+    "old": 89911,
+    "alternative": 89912,
+    "oldRenewalWage": 1,
+    "laterAlternativeWage": 2,
+    "since": 45,
+    "genuineLaterDay": 141,
+    "oldSeatsFilledAfter": 0,
+    "summary": {
+      "handoffs": 1,
+      "trialWages": 2,
+      "oldPaidRenewals": 1,
+      "newContractFirstPaid": 0,
+      "returnWalkingTurns": 0,
+      "unsuccessfulOnsite": 0,
+      "open": 0,
+      "events": [
+        {
+          "day": 141,
+          "action": "新岗实薪后自愿转约",
+          "person": 2,
+          "old": 89911,
+          "firm": 89912,
+          "why": "原约持续未履行、无保护性停工；新班在真实企业到岗并已付款，原岗释放但无人自动补招。",
+          "paid": 2
+        },
+        {
+          "day": 141,
+          "action": "本人选择试班",
+          "person": 2,
+          "old": 89911,
+          "firm": 89912,
+          "why": "保留原有劳动合同；须在另一真实有薪岗位实际完成一班后才能转约。",
+          "paid": 0
+        },
+        {
+          "day": 100,
+          "action": "原岗有薪续履",
+          "person": 2,
+          "old": 89911,
+          "firm": 89911,
+          "why": "本人到原有岗位并取得原雇主当日真实工资，长期未履行计时重新开始。",
+          "paid": 1
+        }
+      ]
+    },
+    "pageErrors": []
+  },
+  "natural": [
+    {
+      "source": "系统审计-20261222\\高阶工业采购候选\\审计取样世界.json.gz",
+      "compressedSHA256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+      "dayStart": 1830,
+      "populationStart": 363,
+      "arms": {
+        "G": {
+          "dayEnd": 1866,
+          "populationEnd": 368,
+          "newForeignSignatures": 19,
+          "newSignsWithActualCrossWage": 3,
+          "paidCrossWorkerDays": 7,
+          "allPayEventsMatchedAggregate": true,
+          "onsitePaidEvents": 8,
+          "paidEvents": [
+            {
+              "day": 1844,
+              "person": 191,
+              "firm": 90,
+              "wage": 2.8619171589082284,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1844,
+              "person": 191,
+              "firm": 90,
+              "wage": 2.8619171589082284,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1858,
+              "person": 103,
+              "firm": 249,
+              "wage": 2.8099260163130806,
+              "onsite": true,
+              "contract": true,
+              "since": 1855
+            },
+            {
+              "day": 1859,
+              "person": 103,
+              "firm": 249,
+              "wage": 2.8552191157894735,
+              "onsite": true,
+              "contract": true,
+              "since": 1855
+            },
+            {
+              "day": 1860,
+              "person": 55,
+              "firm": 90,
+              "wage": 3.240910039893521,
+              "onsite": true,
+              "contract": true,
+              "since": 1860
+            },
+            {
+              "day": 1863,
+              "person": 103,
+              "firm": 249,
+              "wage": 2.3,
+              "onsite": true,
+              "contract": true,
+              "since": 1855
+            },
+            {
+              "day": 1865,
+              "person": 103,
+              "firm": 249,
+              "wage": 2.36,
+              "onsite": true,
+              "contract": true,
+              "since": 1855
+            },
+            {
+              "day": 1866,
+              "person": 103,
+              "firm": 249,
+              "wage": 3.085836409965815,
+              "onsite": true,
+              "contract": true,
+              "since": 1855
+            }
+          ],
+          "aggregateCrossShiftsDelta": 8,
+          "aggregateCrossWagesDelta": 22.37573,
+          "signatures": [
+            [
+              3,
+              390,
+              1832
+            ],
+            [
+              3,
+              432,
+              1862
+            ],
+            [
+              17,
+              90,
+              1860
+            ],
+            [
+              24,
+              249,
+              1853
+            ],
+            [
+              33,
+              390,
+              1855
+            ],
+            [
+              33,
+              426,
+              1832
+            ],
+            [
+              40,
+              90,
+              1866
+            ],
+            [
+              42,
+              431,
+              1856
+            ],
+            [
+              51,
+              90,
+              1831
+            ],
+            [
+              55,
+              90,
+              1860
+            ],
+            [
+              87,
+              428,
+              1838
+            ],
+            [
+              103,
+              249,
+              1855
+            ],
+            [
+              105,
+              428,
+              1835
+            ],
+            [
+              173,
+              390,
+              1832
+            ],
+            [
+              191,
+              90,
+              1831
+            ],
+            [
+              191,
+              425,
+              1863
+            ],
+            [
+              215,
+              90,
+              1866
+            ],
+            [
+              229,
+              430,
+              1850
+            ],
+            [
+              243,
+              430,
+              1850
+            ]
+          ],
+          "actualPaidWorkerFirmDays": [
+            [
+              1844,
+              191,
+              90
+            ],
+            [
+              1858,
+              103,
+              249
+            ],
+            [
+              1859,
+              103,
+              249
+            ],
+            [
+              1860,
+              55,
+              90
+            ],
+            [
+              1863,
+              103,
+              249
+            ],
+            [
+              1865,
+              103,
+              249
+            ],
+            [
+              1866,
+              103,
+              249
+            ]
+          ],
+          "mobility": null,
+          "pageErrors": []
+        },
+        "G+labor214": {
+          "dayEnd": 1866,
+          "populationEnd": 368,
+          "newForeignSignatures": 14,
+          "newSignsWithActualCrossWage": 3,
+          "paidCrossWorkerDays": 7,
+          "allPayEventsMatchedAggregate": true,
+          "onsitePaidEvents": 10,
+          "paidEvents": [
+            {
+              "day": 1843,
+              "person": 287,
+              "firm": 249,
+              "wage": 2.2,
+              "onsite": true,
+              "contract": true,
+              "since": 1754
+            },
+            {
+              "day": 1844,
+              "person": 191,
+              "firm": 90,
+              "wage": 2.716270729675811,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1844,
+              "person": 191,
+              "firm": 90,
+              "wage": 2.716270729675811,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1848,
+              "person": 191,
+              "firm": 90,
+              "wage": 3.005651196377255,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1848,
+              "person": 191,
+              "firm": 90,
+              "wage": 3.005651196377255,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1852,
+              "person": 191,
+              "firm": 90,
+              "wage": 3.0636995441084065,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1852,
+              "person": 191,
+              "firm": 90,
+              "wage": 3.0636995441084065,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1856,
+              "person": 42,
+              "firm": 430,
+              "wage": 2.25,
+              "onsite": true,
+              "contract": true,
+              "since": 1850
+            },
+            {
+              "day": 1857,
+              "person": 191,
+              "firm": 90,
+              "wage": 3.4557801491115345,
+              "onsite": true,
+              "contract": true,
+              "since": 1831
+            },
+            {
+              "day": 1864,
+              "person": 55,
+              "firm": 90,
+              "wage": 2.610156339896048,
+              "onsite": true,
+              "contract": true,
+              "since": 1864
+            }
+          ],
+          "aggregateCrossShiftsDelta": 10,
+          "aggregateCrossWagesDelta": 28.08718,
+          "signatures": [
+            [
+              3,
+              390,
+              1832
+            ],
+            [
+              15,
+              430,
+              1850
+            ],
+            [
+              33,
+              426,
+              1832
+            ],
+            [
+              33,
+              431,
+              1858
+            ],
+            [
+              42,
+              430,
+              1850
+            ],
+            [
+              51,
+              90,
+              1831
+            ],
+            [
+              55,
+              90,
+              1864
+            ],
+            [
+              69,
+              249,
+              1854
+            ],
+            [
+              87,
+              428,
+              1838
+            ],
+            [
+              105,
+              428,
+              1835
+            ],
+            [
+              173,
+              390,
+              1832
+            ],
+            [
+              191,
+              90,
+              1831
+            ],
+            [
+              215,
+              90,
+              1864
+            ],
+            [
+              287,
+              429,
+              1851
+            ]
+          ],
+          "actualPaidWorkerFirmDays": [
+            [
+              1843,
+              287,
+              249
+            ],
+            [
+              1844,
+              191,
+              90
+            ],
+            [
+              1848,
+              191,
+              90
+            ],
+            [
+              1852,
+              191,
+              90
+            ],
+            [
+              1856,
+              42,
+              430
+            ],
+            [
+              1857,
+              191,
+              90
+            ],
+            [
+              1864,
+              55,
+              90
+            ]
+          ],
+          "mobility": {
+            "handoffs": 0,
+            "trialWages": 0,
+            "oldPaidRenewals": 1,
+            "newContractFirstPaid": 0,
+            "returnWalkingTurns": 9,
+            "unsuccessfulOnsite": 0,
+            "open": 0,
+            "events": [
+              {
+                "day": 1843,
+                "action": "原岗有薪续履",
+                "person": 287,
+                "old": 249,
+                "firm": 249,
+                "why": "本人到原有岗位并取得原雇主当日真实工资，长期未履行计时重新开始。",
+                "paid": 2.2
+              }
+            ]
+          },
+          "pageErrors": []
+        }
+      }
+    },
+    {
+      "source": "系统审计-20261222\\万人自然阶梯\\D-s2026-w192-i120\\逐期完整世界\\世界-D0002190-84c3a791d.json.gz",
+      "compressedSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+      "dayStart": 2190,
+      "populationStart": 418,
+      "arms": {
+        "G": {
+          "dayEnd": 2226,
+          "populationEnd": 420,
+          "newForeignSignatures": 12,
+          "newSignsWithActualCrossWage": 0,
+          "paidCrossWorkerDays": 0,
+          "allPayEventsMatchedAggregate": true,
+          "onsitePaidEvents": 0,
+          "paidEvents": [],
+          "aggregateCrossShiftsDelta": 0,
+          "aggregateCrossWagesDelta": 0.0,
+          "signatures": [
+            [
+              3,
+              78,
+              2220
+            ],
+            [
+              34,
+              78,
+              2220
+            ],
+            [
+              36,
+              496,
+              2216
+            ],
+            [
+              86,
+              503,
+              2204
+            ],
+            [
+              87,
+              504,
+              2205
+            ],
+            [
+              91,
+              505,
+              2205
+            ],
+            [
+              98,
+              506,
+              2214
+            ],
+            [
+              113,
+              504,
+              2205
+            ],
+            [
+              153,
+              506,
+              2214
+            ],
+            [
+              386,
+              501,
+              2193
+            ],
+            [
+              402,
+              501,
+              2193
+            ],
+            [
+              406,
+              503,
+              2204
+            ]
+          ],
+          "actualPaidWorkerFirmDays": [],
+          "mobility": null,
+          "pageErrors": []
+        },
+        "G+labor214": {
+          "dayEnd": 2226,
+          "populationEnd": 420,
+          "newForeignSignatures": 12,
+          "newSignsWithActualCrossWage": 0,
+          "paidCrossWorkerDays": 0,
+          "allPayEventsMatchedAggregate": true,
+          "onsitePaidEvents": 0,
+          "paidEvents": [],
+          "aggregateCrossShiftsDelta": 0,
+          "aggregateCrossWagesDelta": 0.0,
+          "signatures": [
+            [
+              3,
+              78,
+              2220
+            ],
+            [
+              34,
+              78,
+              2220
+            ],
+            [
+              36,
+              496,
+              2216
+            ],
+            [
+              86,
+              503,
+              2204
+            ],
+            [
+              87,
+              504,
+              2205
+            ],
+            [
+              91,
+              505,
+              2205
+            ],
+            [
+              98,
+              506,
+              2214
+            ],
+            [
+              113,
+              504,
+              2205
+            ],
+            [
+              153,
+              506,
+              2214
+            ],
+            [
+              386,
+              501,
+              2193
+            ],
+            [
+              402,
+              501,
+              2193
+            ],
+            [
+              406,
+              503,
+              2204
+            ]
+          ],
+          "actualPaidWorkerFirmDays": [],
+          "mobility": {
+            "handoffs": 0,
+            "trialWages": 0,
+            "oldPaidRenewals": 0,
+            "newContractFirstPaid": 0,
+            "returnWalkingTurns": 0,
+            "unsuccessfulOnsite": 0,
+            "open": 0,
+            "events": []
+          },
+          "pageErrors": []
+        }
+      }
+    }
+  ],
+  "historicalFunnel": [
+    {
+      "day": 1830,
+      "n": {
+        "contracts": 8,
+        "aged": 6,
+        "unprotected": 4,
+        "withFundedOther": 0,
+        "withReachableOther": 0,
+        "withNetBenefit": 0,
+        "wantsBetter": 0,
+        "renewOnsite": 0,
+        "existingSameOccupation": 1,
+        "existingDifferentOccupation": 7,
+        "dueReachableOriginalPaidDuty": 1
+      },
+      "rows": [
+        {
+          "person": 20,
+          "old": 91,
+          "since": 508,
+          "lastOther": {
+            "day": 475,
+            "firm": 107
+          },
+          "daysWithoutRecordedPerformance": 1322,
+          "role": 5,
+          "sector": "food",
+          "matching": false,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": false,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": false,
+          "health": 100,
+          "food": 3.9,
+          "energy": 0.9,
+          "otherFunded": 0,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        },
+        {
+          "person": 65,
+          "old": 337,
+          "since": 1522,
+          "lastOther": {
+            "day": 1189,
+            "firm": 2
+          },
+          "daysWithoutRecordedPerformance": 308,
+          "role": 7,
+          "sector": "food",
+          "matching": false,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": false,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": false,
+          "health": 100,
+          "food": 2,
+          "energy": 0.8,
+          "otherFunded": 0,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        },
+        {
+          "person": 80,
+          "old": 249,
+          "since": 1754,
+          "lastOther": {
+            "day": 883,
+            "firm": 201
+          },
+          "daysWithoutRecordedPerformance": 76,
+          "role": 7,
+          "sector": "food",
+          "matching": false,
+          "returnProof": true,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": false,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": false,
+          "health": 100,
+          "food": 4.1,
+          "energy": 0.9,
+          "otherFunded": 0,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 1.37
+        },
+        {
+          "person": 130,
+          "old": 337,
+          "since": 1626,
+          "lastOther": {
+            "day": 1260,
+            "firm": 2
+          },
+          "daysWithoutRecordedPerformance": 204,
+          "role": 0,
+          "sector": "food",
+          "matching": true,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": false,
+            "ill": false,
+            "pregnant": true,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": true,
+          "health": 100,
+          "food": 7.5,
+          "energy": 0.9,
+          "otherFunded": 0,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        },
+        {
+          "person": 287,
+          "old": 249,
+          "since": 1754,
+          "lastOther": {
+            "day": 1371,
+            "firm": 310
+          },
+          "daysWithoutRecordedPerformance": 76,
+          "role": 6,
+          "sector": "food",
+          "matching": false,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": false,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": false,
+          "health": 100,
+          "food": 3.2,
+          "energy": 0.9,
+          "otherFunded": 0,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        },
+        {
+          "person": 304,
+          "old": 91,
+          "since": 1333,
+          "lastOther": null,
+          "daysWithoutRecordedPerformance": 497,
+          "role": 1,
+          "sector": "food",
+          "matching": false,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": true,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": true,
+          "health": 100,
+          "food": 1.1,
+          "energy": 0.9,
+          "otherFunded": 0,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        }
+      ]
+    },
+    {
+      "day": 2190,
+      "n": {
+        "contracts": 12,
+        "aged": 3,
+        "unprotected": 0,
+        "withFundedOther": 0,
+        "withReachableOther": 0,
+        "withNetBenefit": 0,
+        "wantsBetter": 0,
+        "renewOnsite": 0,
+        "existingSameOccupation": 2,
+        "existingDifferentOccupation": 10,
+        "dueReachableOriginalPaidDuty": 1
+      },
+      "rows": [
+        {
+          "person": 65,
+          "old": 337,
+          "since": 1522,
+          "lastOther": {
+            "day": 1189,
+            "firm": 2
+          },
+          "daysWithoutRecordedPerformance": 668,
+          "role": 7,
+          "sector": "food",
+          "matching": false,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": false,
+            "ill": false,
+            "pregnant": true,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": true,
+          "health": 100,
+          "food": 2.9,
+          "energy": 0.9,
+          "otherFunded": 1,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        },
+        {
+          "person": 130,
+          "old": 337,
+          "since": 1626,
+          "lastOther": {
+            "day": 1260,
+            "firm": 2
+          },
+          "daysWithoutRecordedPerformance": 564,
+          "role": 0,
+          "sector": "food",
+          "matching": true,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": true,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": true,
+          "health": 100,
+          "food": 1.5,
+          "energy": 0.7,
+          "otherFunded": 1,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        },
+        {
+          "person": 304,
+          "old": 91,
+          "since": 1333,
+          "lastOther": null,
+          "daysWithoutRecordedPerformance": 857,
+          "role": 1,
+          "sector": "food",
+          "matching": false,
+          "returnProof": false,
+          "protection": {
+            "formalWaiting": false,
+            "shortFood": true,
+            "ill": false,
+            "pregnant": false,
+            "recentBirth": false,
+            "health": false,
+            "energy": false,
+            "publicDuty": false,
+            "householdCare": false,
+            "transit": false
+          },
+          "protectedNow": true,
+          "health": 100,
+          "food": 1.7,
+          "energy": 0.8,
+          "otherFunded": 1,
+          "otherReachable": 0,
+          "offeredNet": null,
+          "postedOldNet": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1763 @@
+{
+  "whyNoPeriodicScreening": {
+    "sourceDay": 2910,
+    "days": 42,
+    "calls": 126,
+    "ownerEligible": 19,
+    "sixDayReviewTimes": 21,
+    "offered": 0,
+    "performed": 0
+  },
+  "source": "系统审计-20261222\\万人自然阶梯\\G-s2026-w192-i120\\关键自然世界\\G-D2910-9bc5d6a34.json.gz",
+  "sourceSHA256": "9bc5d6a34e8c8cbc001e066c2cdd651668a9b94af63cbfe41e93d4d8d0c923f9",
+  "moduleSHA256": "95af5ab92f6a593b77b50c6b8b4e912c9ddce42e2fb51b637bd1c11e8415adb7",
+  "metropolis17SHA256": "f58b11dfb440151e7be5046d7c0ef9c5d3d4c30657153de3163f2757fe73030c",
+  "screen": {
+    "day": 2910,
+    "rows": [
+      {
+        "home": 44,
+        "owner": 8,
+        "ownerTown": 6,
+        "siteTown": 3,
+        "ownerHomeTown": 3,
+        "physicalEmpty": true,
+        "legal": false,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": false
+      },
+      {
+        "home": 58,
+        "owner": 20,
+        "ownerTown": 4,
+        "siteTown": 4,
+        "ownerHomeTown": 4,
+        "physicalEmpty": true,
+        "legal": false,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": true
+      },
+      {
+        "home": 61,
+        "owner": 8,
+        "ownerTown": 6,
+        "siteTown": 3,
+        "ownerHomeTown": 3,
+        "physicalEmpty": true,
+        "legal": false,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": false
+      },
+      {
+        "home": 81,
+        "owner": 20,
+        "ownerTown": 4,
+        "siteTown": 4,
+        "ownerHomeTown": 4,
+        "physicalEmpty": true,
+        "legal": true,
+        "service": true,
+        "canWalk": true,
+        "border": 73,
+        "duty": true
+      },
+      {
+        "home": 96,
+        "owner": 20,
+        "ownerTown": 4,
+        "siteTown": 4,
+        "ownerHomeTown": 4,
+        "physicalEmpty": true,
+        "legal": false,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": true
+      },
+      {
+        "home": 117,
+        "owner": 35,
+        "ownerTown": 4,
+        "siteTown": 4,
+        "ownerHomeTown": 4,
+        "physicalEmpty": true,
+        "legal": true,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": false
+      },
+      {
+        "home": 155,
+        "owner": 58,
+        "ownerTown": 4,
+        "siteTown": 4,
+        "ownerHomeTown": 4,
+        "physicalEmpty": true,
+        "legal": true,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": false
+      },
+      {
+        "home": 203,
+        "owner": 13,
+        "ownerTown": 4,
+        "siteTown": 4,
+        "ownerHomeTown": 1,
+        "physicalEmpty": true,
+        "legal": false,
+        "service": false,
+        "canWalk": false,
+        "border": 0,
+        "duty": false
+      }
+    ],
+    "canOffer": null,
+    "granted": 0
+  },
+  "pageErrors": {
+    "screen:candidate": [],
+    "controlled:candidate": [],
+    "natural:G": [],
+    "natural:candidate": [],
+    "follow:candidate": []
+  },
+  "controlled": {
+    "checks": [
+      "从冻结G2910原始410人测试；未捏造原始床位或产权",
+      "原档#81为本地有服务的、产权清楚、无人无农租的真空院",
+      "房东尚未授权，不能出价或使用",
+      "标记可用不签约不收款",
+      "非本地房东不能出租",
+      "两份权证不符，拒绝",
+      "现有农地租约完全受保护",
+      "不可侵占原crop",
+      "不可侵占原seed",
+      "不可侵占原store",
+      "仅一名原住户也不得出租整院",
+      "未终止的原有住宅租约阻止他租",
+      "他户保留后净空床不足三床，拒绝",
+      "公共健康承载关闭，不发房",
+      "中途未到现场，没有授权",
+      "中途未到现场，没有授权",
+      "中途未到现场，没有授权",
+      "中途未到现场，没有授权",
+      "中途未到现场，没有授权",
+      "中途未到现场，没有授权",
+      "房东亲自走到门内，签72天出租授权",
+      "原生迁入可识别有效现场授权",
+      "承诺到期且未启程不可使用",
+      "原生同城工作/口粮/边界路筛选落在#81",
+      "实名原生家庭自行登记并带个人路资和口粮",
+      "在途家庭不提前计人、收租或转地契",
+      "尚在边界不能远程落户",
+      "家庭在途时内迁不能抢它的整院",
+      "走完全部路径后，三人真实在门内落户登记",
+      "住宅租约不改产权、农地租约及房东住址",
+      "到户首租0.60：房东0.48、市库0.12、家庭原5币余4.40；实际剩余粮到户",
+      "原生租约唯一且不可重复挂牌",
+      "租约保护排他居住；现有家庭仍可为本户婴儿留床",
+      "十日后原生续租仍按实名收支守恒",
+      "受控贫困：免付本期，不欠虚账，不驱逐租户",
+      "保存与重载后原租约、同一产权和三名住户存在"
+    ],
+    "checksN": 36,
+    "owner": 20,
+    "house": 81,
+    "startPopulation": 410,
+    "checkedResidents": [
+      411,
+      412,
+      413
+    ],
+    "firstFee": 0.6,
+    "firstPrivate": 0.48,
+    "firstMunicipal": 0.12,
+    "walkedOwnerActions": 7,
+    "underwayDays": 15,
+    "note": "选取真实G2910空院；受控实例只定向选择当事人真实行动、推进日期和反例条件，并非自然运行。"
+  },
+  "natural": {
+    "G": {
+      "initial": {
+        "day": 2910,
+        "pop": 410,
+        "births": 170,
+        "deaths": 0,
+        "entrants": 120,
+        "issued": 51,
+        "landed": 40,
+        "rejected": 11,
+        "underway": 0,
+        "signed": 0,
+        "wholeHouseArrivals": 0,
+        "paid": 0,
+        "landlord": 0,
+        "municipal": 0,
+        "visits": {},
+        "offers": {},
+        "newActiveLeases": [],
+        "newEvents": [],
+        "pageObservedNativeArrivals": [
+          {
+            "day": 2702,
+            "id": 51,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2643,
+            "id": 50,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2629,
+            "id": 49,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          },
+          {
+            "day": 2623,
+            "id": 48,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2612,
+            "id": 47,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          },
+          {
+            "day": 2382,
+            "id": 46,
+            "town": 2,
+            "home": 102,
+            "action": "一家人实际落户",
+            "steps": 81,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 18.50000000000003
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "day": 2916,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 51,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 0,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2922,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 52,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 1,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2928,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 53,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2934,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 54,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 3,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2940,
+          "pop": 414,
+          "births": 171,
+          "deaths": 0,
+          "entrants": 123,
+          "issued": 54,
+          "landed": 41,
+          "rejected": 11,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2946,
+          "pop": 421,
+          "births": 172,
+          "deaths": 0,
+          "entrants": 129,
+          "issued": 55,
+          "landed": 43,
+          "rejected": 11,
+          "underway": 1,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2952,
+          "pop": 421,
+          "births": 172,
+          "deaths": 0,
+          "entrants": 129,
+          "issued": 56,
+          "landed": 43,
+          "rejected": 11,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        }
+      ],
+      "final": {
+        "day": 2952,
+        "pop": 421,
+        "births": 172,
+        "deaths": 0,
+        "entrants": 129,
+        "issued": 56,
+        "landed": 43,
+        "rejected": 11,
+        "underway": 2,
+        "signed": 0,
+        "wholeHouseArrivals": 0,
+        "paid": 0,
+        "landlord": 0,
+        "municipal": 0,
+        "visits": {},
+        "offers": {},
+        "newActiveLeases": [],
+        "newEvents": [],
+        "pageObservedNativeArrivals": [
+          {
+            "day": 2945,
+            "id": 54,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2943,
+            "id": 53,
+            "town": 3,
+            "home": 4,
+            "action": "一家人实际落户",
+            "steps": 86,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 21.10000000000003
+          },
+          {
+            "day": 2939,
+            "id": 52,
+            "town": 3,
+            "home": 36,
+            "action": "一家人实际落户",
+            "steps": 102,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 21,
+            "importedFood": 22.45000000000003
+          },
+          {
+            "day": 2702,
+            "id": 51,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2643,
+            "id": 50,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2629,
+            "id": 49,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "initial": {
+        "day": 2910,
+        "pop": 410,
+        "births": 170,
+        "deaths": 0,
+        "entrants": 120,
+        "issued": 51,
+        "landed": 40,
+        "rejected": 11,
+        "underway": 0,
+        "signed": 0,
+        "wholeHouseArrivals": 0,
+        "paid": 0,
+        "landlord": 0,
+        "municipal": 0,
+        "visits": {},
+        "offers": {},
+        "newActiveLeases": [],
+        "newEvents": [],
+        "pageObservedNativeArrivals": [
+          {
+            "day": 2702,
+            "id": 51,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2643,
+            "id": 50,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2629,
+            "id": 49,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          },
+          {
+            "day": 2623,
+            "id": 48,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2612,
+            "id": 47,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          },
+          {
+            "day": 2382,
+            "id": 46,
+            "town": 2,
+            "home": 102,
+            "action": "一家人实际落户",
+            "steps": 81,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 18.50000000000003
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "day": 2916,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 51,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 0,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2922,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 52,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 1,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2928,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 53,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2934,
+          "pop": 410,
+          "births": 170,
+          "deaths": 0,
+          "entrants": 120,
+          "issued": 54,
+          "landed": 40,
+          "rejected": 11,
+          "underway": 3,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2940,
+          "pop": 414,
+          "births": 171,
+          "deaths": 0,
+          "entrants": 123,
+          "issued": 54,
+          "landed": 41,
+          "rejected": 11,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2946,
+          "pop": 421,
+          "births": 172,
+          "deaths": 0,
+          "entrants": 129,
+          "issued": 55,
+          "landed": 43,
+          "rejected": 11,
+          "underway": 1,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2952,
+          "pop": 421,
+          "births": 172,
+          "deaths": 0,
+          "entrants": 129,
+          "issued": 56,
+          "landed": 43,
+          "rejected": 11,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        }
+      ],
+      "final": {
+        "day": 2952,
+        "pop": 421,
+        "births": 172,
+        "deaths": 0,
+        "entrants": 129,
+        "issued": 56,
+        "landed": 43,
+        "rejected": 11,
+        "underway": 2,
+        "signed": 0,
+        "wholeHouseArrivals": 0,
+        "paid": 0,
+        "landlord": 0,
+        "municipal": 0,
+        "visits": {
+          "35": {
+            "town": 4,
+            "home": 117,
+            "last": 2952
+          }
+        },
+        "offers": {},
+        "newActiveLeases": [],
+        "newEvents": [],
+        "pageObservedNativeArrivals": [
+          {
+            "day": 2945,
+            "id": 54,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2943,
+            "id": 53,
+            "town": 3,
+            "home": 4,
+            "action": "一家人实际落户",
+            "steps": 86,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 21.10000000000003
+          },
+          {
+            "day": 2939,
+            "id": 52,
+            "town": 3,
+            "home": 36,
+            "action": "一家人实际落户",
+            "steps": 102,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 21,
+            "importedFood": 22.45000000000003
+          },
+          {
+            "day": 2702,
+            "id": 51,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2643,
+            "id": 50,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2629,
+            "id": 49,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          }
+        ]
+      },
+      "ownerDecisionEvidence": {
+        "owner20Days": {
+          "2911": {
+            "calls": 3,
+            "dutyOK": 3,
+            "phaseOK": 3,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 3,
+            "taken": 0,
+            "actions": [
+              "去学校任教"
+            ],
+            "minFood": 4.044624188000001,
+            "maxFood": 4.044624188000001
+          },
+          "2912": {
+            "calls": 3,
+            "dutyOK": 3,
+            "phaseOK": 3,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 3,
+            "taken": 0,
+            "actions": [
+              "创作"
+            ],
+            "minFood": 3.2312804673084012,
+            "maxFood": 3.2312804673084012
+          },
+          "2913": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "创作",
+              "工作",
+              "去学校任教"
+            ],
+            "minFood": 2.431280467308401,
+            "maxFood": 2.431280467308401
+          },
+          "2914": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "取回储粮",
+              "社交"
+            ],
+            "minFood": 1.631280467308401,
+            "maxFood": 1.631280467308401
+          },
+          "2915": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "社交",
+              "回家领粮"
+            ],
+            "minFood": 0.8312804673084009,
+            "maxFood": 0.8312804673084009
+          },
+          "2916": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 2,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "回家领粮",
+              "工作",
+              "到场练习歌谣"
+            ],
+            "minFood": 1.6,
+            "maxFood": 1.6
+          },
+          "2917": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "到场练习歌谣",
+              "取回储粮"
+            ],
+            "minFood": 1.6,
+            "maxFood": 1.6
+          },
+          "2918": {
+            "calls": 3,
+            "dutyOK": 1,
+            "phaseOK": 1,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 1,
+            "taken": 0,
+            "actions": [
+              "取回储粮"
+            ],
+            "minFood": 1.6,
+            "maxFood": 4.6
+          },
+          "2919": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "市政服务"
+            ],
+            "minFood": 2.7751599999999996,
+            "maxFood": 2.7751599999999996
+          },
+          "2920": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "创作",
+              "取回储粮"
+            ],
+            "minFood": 1.9751599999999996,
+            "maxFood": 1.9751599999999996
+          },
+          "2921": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "取回储粮"
+            ],
+            "minFood": 1.6,
+            "maxFood": 1.6
+          },
+          "2922": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "取回储粮",
+              "客运驾驶"
+            ],
+            "minFood": 2.7751599999999996,
+            "maxFood": 2.7751599999999996
+          },
+          "2923": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "客运驾驶",
+              "取回储粮"
+            ],
+            "minFood": 1.9751599999999996,
+            "maxFood": 1.9751599999999996
+          },
+          "2924": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "取回储粮"
+            ],
+            "minFood": 1.6,
+            "maxFood": 1.6
+          },
+          "2925": {
+            "calls": 3,
+            "dutyOK": 1,
+            "phaseOK": 1,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 1,
+            "taken": 0,
+            "actions": [
+              "取回储粮"
+            ],
+            "minFood": 1.6,
+            "maxFood": 4.6
+          },
+          "2926": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "到书院领研究口粮"
+            ],
+            "minFood": 2.7751599999999996,
+            "maxFood": 2.7751599999999996
+          },
+          "2927": {
+            "calls": 3,
+            "dutyOK": 1,
+            "phaseOK": 1,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 1,
+            "taken": 0,
+            "actions": [
+              "到书院领研究口粮"
+            ],
+            "minFood": 1.9751599999999996,
+            "maxFood": 3.1751599999999995
+          },
+          "2928": {
+            "calls": 3,
+            "dutyOK": 2,
+            "phaseOK": 2,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 2,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "到书院领研究口粮"
+            ],
+            "minFood": 2.3751599999999993,
+            "maxFood": 3.5751599999999994
+          },
+          "2929": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "创作",
+              "市政服务"
+            ],
+            "minFood": 2.7715341879999995,
+            "maxFood": 2.7715341879999995
+          },
+          "2930": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "创作",
+              "取回储粮"
+            ],
+            "minFood": 1.9715341879999995,
+            "maxFood": 1.9715341879999995
+          },
+          "2931": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "取回储粮",
+              "工作",
+              "社交"
+            ],
+            "minFood": 1.6,
+            "maxFood": 1.6
+          },
+          "2932": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "工作",
+              "觅食",
+              "取回储粮"
+            ],
+            "minFood": 0.8841509195449795,
+            "maxFood": 0.8841509195449795
+          },
+          "2933": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "回家领粮"
+            ],
+            "minFood": 1.0841509195449794,
+            "maxFood": 1.0841509195449794
+          },
+          "2934": {
+            "calls": 3,
+            "dutyOK": 2,
+            "phaseOK": 2,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 2,
+            "taken": 0,
+            "actions": [
+              "回家领粮",
+              "取回储粮",
+              "社交"
+            ],
+            "minFood": 1.6000000000000003,
+            "maxFood": 4.6000000000000005
+          },
+          "2935": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教"
+            ],
+            "minFood": 2.7751600000000005,
+            "maxFood": 2.7751600000000005
+          },
+          "2936": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "公共工程"
+            ],
+            "minFood": 2,
+            "maxFood": 2
+          },
+          "2937": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 1,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "公共工程",
+              "觅食"
+            ],
+            "minFood": 1.2,
+            "maxFood": 1.2
+          },
+          "2938": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 0,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "觅食",
+              "公共工程"
+            ],
+            "minFood": 4.068950000000001,
+            "maxFood": 4.068950000000001
+          },
+          "2939": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "公共工程",
+              "等待原任务"
+            ],
+            "minFood": 3.2551027350000012,
+            "maxFood": 3.2551027350000012
+          },
+          "2940": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "等待原任务",
+              "公共工程",
+              "觅食"
+            ],
+            "minFood": 2.4551027350000014,
+            "maxFood": 2.4551027350000014
+          },
+          "2941": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 2,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "觅食",
+              "公共工程"
+            ],
+            "minFood": 4.655102735000002,
+            "maxFood": 4.655102735000002
+          },
+          "2942": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "等待原任务",
+              "公共工程"
+            ],
+            "minFood": 3.829122108385502,
+            "maxFood": 3.829122108385502
+          },
+          "2943": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "公共工程"
+            ],
+            "minFood": 2.020239280741922,
+            "maxFood": 2.020239280741922
+          },
+          "2944": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "公共工程",
+              "觅食"
+            ],
+            "minFood": 1.2202392807419218,
+            "maxFood": 4.920239280741922
+          },
+          "2945": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "公共工程",
+              "等待原任务"
+            ],
+            "minFood": 6.088770327630564,
+            "maxFood": 6.088770327630564
+          },
+          "2946": {
+            "calls": 3,
+            "dutyOK": 2,
+            "phaseOK": 2,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 2,
+            "taken": 0,
+            "actions": [
+              "等待原任务",
+              "公共工程",
+              "社交"
+            ],
+            "minFood": 4.233112781848611,
+            "maxFood": 4.233112781848611
+          },
+          "2947": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "社交"
+            ],
+            "minFood": 2.415867347264345,
+            "maxFood": 2.415867347264345
+          },
+          "2948": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "取回储粮"
+            ],
+            "minFood": 1.6158673472643448,
+            "maxFood": 1.6158673472643448
+          },
+          "2949": {
+            "calls": 3,
+            "dutyOK": 2,
+            "phaseOK": 2,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 2,
+            "taken": 0,
+            "actions": [
+              "取回储粮",
+              "社交"
+            ],
+            "minFood": 1.6,
+            "maxFood": 3.612517548124334
+          },
+          "2950": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "去学校任教",
+              "取回储粮",
+              "到场练习歌谣"
+            ],
+            "minFood": 1.8081184348781605,
+            "maxFood": 1.8081184348781605
+          },
+          "2951": {
+            "calls": 3,
+            "dutyOK": 0,
+            "phaseOK": 0,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 0,
+            "taken": 0,
+            "actions": [
+              "到场练习歌谣",
+              "回家领粮"
+            ],
+            "minFood": 1.0081184348781604,
+            "maxFood": 1.0081184348781604
+          },
+          "2952": {
+            "calls": 3,
+            "dutyOK": 2,
+            "phaseOK": 2,
+            "legal": 3,
+            "served": 3,
+            "withinWalk": 3,
+            "option": 2,
+            "taken": 0,
+            "actions": [
+              "回家领粮",
+              "取回储粮",
+              "社交"
+            ],
+            "minFood": 1.7081184348781604,
+            "maxFood": 4.708118434878161
+          }
+        },
+        "choiceOffered": 19,
+        "performed": 0
+      }
+    }
+  },
+  "GReference": "Identical signed G, source SHA matched, 42 days, previously verified in this audit; reuse avoids duplicate compute.",
+  "followOpenVisit": {
+    "candidate": {
+      "initial": {
+        "day": 2910,
+        "pop": 410,
+        "births": 170,
+        "deaths": 0,
+        "entrants": 120,
+        "issued": 51,
+        "landed": 40,
+        "rejected": 11,
+        "underway": 0,
+        "signed": 0,
+        "wholeHouseArrivals": 0,
+        "paid": 0,
+        "landlord": 0,
+        "municipal": 0,
+        "visits": {},
+        "offers": {},
+        "newActiveLeases": [],
+        "newEvents": [],
+        "pageObservedNativeArrivals": [
+          {
+            "day": 2702,
+            "id": 51,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2643,
+            "id": 50,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2629,
+            "id": 49,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          },
+          {
+            "day": 2623,
+            "id": 48,
+            "town": 1,
+            "home": 94,
+            "action": "一家人实际落户",
+            "steps": 93,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 19,
+            "importedFood": 21.550000000000033
+          },
+          {
+            "day": 2612,
+            "id": 47,
+            "town": 2,
+            "home": 153,
+            "action": "一家人实际落户",
+            "steps": 72,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 15,
+            "importedFood": 19.75000000000002
+          },
+          {
+            "day": 2382,
+            "id": 46,
+            "town": 2,
+            "home": 102,
+            "action": "一家人实际落户",
+            "steps": 81,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 18.50000000000003
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "day": 2958,
+          "pop": 421,
+          "births": 172,
+          "deaths": 0,
+          "entrants": 129,
+          "issued": 57,
+          "landed": 43,
+          "rejected": 12,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2964,
+          "pop": 421,
+          "births": 172,
+          "deaths": 0,
+          "entrants": 129,
+          "issued": 58,
+          "landed": 43,
+          "rejected": 12,
+          "underway": 3,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2970,
+          "pop": 425,
+          "births": 173,
+          "deaths": 0,
+          "entrants": 132,
+          "issued": 58,
+          "landed": 44,
+          "rejected": 12,
+          "underway": 2,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2976,
+          "pop": 434,
+          "births": 176,
+          "deaths": 0,
+          "entrants": 138,
+          "issued": 59,
+          "landed": 46,
+          "rejected": 12,
+          "underway": 1,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        },
+        {
+          "day": 2982,
+          "pop": 435,
+          "births": 177,
+          "deaths": 0,
+          "entrants": 138,
+          "issued": 59,
+          "landed": 46,
+          "rejected": 12,
+          "underway": 1,
+          "signed": 0,
+          "wholeHouseArrivals": 0,
+          "paid": 0,
+          "landlord": 0,
+          "municipal": 0
+        }
+      ],
+      "final": {
+        "day": 2982,
+        "pop": 435,
+        "births": 177,
+        "deaths": 0,
+        "entrants": 138,
+        "issued": 59,
+        "landed": 46,
+        "rejected": 12,
+        "underway": 1,
+        "signed": 0,
+        "wholeHouseArrivals": 0,
+        "paid": 0,
+        "landlord": 0,
+        "municipal": 0,
+        "visits": {
+          "35": {
+            "town": 4,
+            "home": 117,
+            "last": 2952
+          }
+        },
+        "offers": {},
+        "newActiveLeases": [],
+        "newEvents": [],
+        "pageObservedNativeArrivals": [
+          {
+            "day": 2974,
+            "id": 58,
+            "town": 3,
+            "home": 92,
+            "action": "一家人实际落户",
+            "steps": 68,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2972,
+            "id": 57,
+            "town": 3,
+            "home": 88,
+            "action": "一家人实际落户",
+            "steps": 87,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 21.10000000000003
+          },
+          {
+            "day": 2966,
+            "id": 56,
+            "town": 3,
+            "home": 4,
+            "action": "一家人实际落户",
+            "steps": 86,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 21.10000000000003
+          },
+          {
+            "day": 2945,
+            "id": 54,
+            "town": 3,
+            "home": 150,
+            "action": "一家人实际落户",
+            "steps": 69,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 14,
+            "importedFood": 19.30000000000002
+          },
+          {
+            "day": 2943,
+            "id": 53,
+            "town": 3,
+            "home": 4,
+            "action": "一家人实际落户",
+            "steps": 86,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 18,
+            "importedFood": 21.10000000000003
+          },
+          {
+            "day": 2939,
+            "id": 52,
+            "town": 3,
+            "home": 36,
+            "action": "一家人实际落户",
+            "steps": 102,
+            "reason": "走完当日仍可通行的路径，交接真实床位；年龄与亲子关系保留。",
+            "people": 3,
+            "travelDays": 21,
+            "importedFood": 22.45000000000003
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "checks": [
+    "default stays 10000",
+    "legacy tight birth boundary",
+    "registered inbound households counted exactly, before entry",
+    "standard/small map cannot be raised",
+    "large opt-in new game still has exactly 120 real founders",
+    "old giant worlds retain standard cap by default",
+    "explicit opt-in allowed without migration",
+    "changing guard does not create residents, cash or alter RNG",
+    "extra headroom and precise hard maximum",
+    "cannot overbook a second inbound household",
+    "invalid and negative reservations rejected",
+    "native save snapshot retains opt-in without granting any population",
+    "legacy giant save without field retains old ceiling"
+  ],
+  "stress": "Threshold and same-seed preservation only. No 10000-person natural run and no 20000-person load certification.",
+  "smallWorldNativeStateDiffKeys": [],
+  "regionBoundaryCases": 13
+}

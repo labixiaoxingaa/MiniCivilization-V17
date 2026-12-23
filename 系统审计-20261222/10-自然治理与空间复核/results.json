@@ -1,0 +1,4818 @@
+{
+  "scenario": "Frozen D natural snapshots, same original people, balances, locations and random state; no interventions in the fork. Old files do not contain future G shift records.",
+  "loadedBase": "G",
+  "overlaidModules": [
+    "charterUnion212",
+    "urbanFootprint213"
+  ],
+  "assetFingerprint": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "screens": [
+    {
+      "file": "系统审计-20261222\\高阶工业采购候选\\审计取样世界.json.gz",
+      "compressedSHA256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+      "screen": {
+        "day": 1830,
+        "world": 363,
+        "cities": [
+          {
+            "id": 1,
+            "name": "青川国",
+            "pop": 72,
+            "nation": true,
+            "office": 52,
+            "eligibleOfficers": 2,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 2.14,
+            "floor": 6,
+            "available": -3.86,
+            "housed": 72,
+            "hungry": 0
+          },
+          {
+            "id": 2,
+            "name": "松峰国",
+            "pop": 141,
+            "nation": true,
+            "office": 162,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 4.39,
+            "floor": 7,
+            "available": -2.61,
+            "housed": 141,
+            "hungry": 0
+          },
+          {
+            "id": 3,
+            "name": "云原部落",
+            "pop": 77,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 1.32,
+            "floor": 4,
+            "available": -2.68,
+            "housed": 77,
+            "hungry": 0
+          },
+          {
+            "id": 4,
+            "name": "松禾国",
+            "pop": 63,
+            "nation": true,
+            "office": 108,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 0.64,
+            "floor": 4,
+            "available": -3.36,
+            "housed": 63,
+            "hungry": 0
+          },
+          {
+            "id": 5,
+            "name": "玉岩部落",
+            "pop": 10,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 0.02,
+            "floor": 6,
+            "available": -5.98,
+            "housed": 10,
+            "hungry": 0
+          }
+        ],
+        "pairs": [
+          {
+            "id": "1:2",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/8",
+              "12/13"
+            ]
+          },
+          {
+            "id": "1:3",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "statehood",
+            "n": 5,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 1,
+            "legacyLastShiftDays": 1,
+            "votes": [
+              "8/8",
+              "15/15"
+            ]
+          },
+          {
+            "id": "1:4",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "7/8",
+              "4/7"
+            ]
+          },
+          {
+            "id": "1:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 86.02,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "4/8",
+              "2/2"
+            ]
+          },
+          {
+            "id": "2:3",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "statehood",
+            "n": 5,
+            "relation": "同盟",
+            "trust": 98.52,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "11/13",
+              "8/15"
+            ]
+          },
+          {
+            "id": "2:4",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 91.21,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "12/13",
+              "6/7"
+            ]
+          },
+          {
+            "id": "2:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "中立",
+            "trust": 67.82,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "5/13",
+              "0/2"
+            ]
+          },
+          {
+            "id": "3:4",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "statehood",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/15",
+              "3/7"
+            ]
+          },
+          {
+            "id": "3:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 91.95,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "15/15",
+              "2/2"
+            ]
+          },
+          {
+            "id": "4:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 88.08,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "3/7",
+              "1/2"
+            ]
+          }
+        ],
+        "externalToG": true,
+        "legacyCrossLifetime": {
+          "wages": 1058.89,
+          "shifts": 390
+        },
+        "corridors": {
+          "railTiles": 0,
+          "routes": 0,
+          "boarded": 36,
+          "completed": 21
+        },
+        "housing": {
+          "houses": 55,
+          "beds": 730,
+          "housed": 363,
+          "overcrowdedHouses": 0,
+          "full": 0,
+          "publicHomes": 1,
+          "publicSettledEver": 62,
+          "publicRent": 591.79,
+          "activeLeases": 29,
+          "activeLeaseArrears": 1998,
+          "currentRequests": 2,
+          "recentlyDeliveredWaterHomes": 15,
+          "waterDeliveredEver": 24413.75,
+          "powerDeliveredEver": 2535.36,
+          "waterMaintenanceMaterialAllUtilities": 713,
+          "actualBuiltPatches": 11,
+          "largestContinuousPatch": 70,
+          "largestFunctionalHoused": 70,
+          "multiCenter": 0
+        },
+        "charters": {
+          "unions": [],
+          "paid": 0,
+          "received": 0,
+          "pending": []
+        },
+        "phaseCounts": {},
+        "events": []
+      }
+    },
+    {
+      "file": "系统审计-20261222\\万人自然阶梯\\D-s2026-w192-i120\\逐期完整世界\\世界-D0002190-84c3a791d.json.gz",
+      "compressedSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+      "screen": {
+        "day": 2190,
+        "world": 418,
+        "cities": [
+          {
+            "id": 1,
+            "name": "青川国",
+            "pop": 80,
+            "nation": true,
+            "office": 52,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 0.87,
+            "floor": 15,
+            "available": -14.13,
+            "housed": 80,
+            "hungry": 0
+          },
+          {
+            "id": 2,
+            "name": "松峰国",
+            "pop": 169,
+            "nation": true,
+            "office": 162,
+            "eligibleOfficers": 6,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 14.4,
+            "floor": 12,
+            "available": 2.4,
+            "housed": 169,
+            "hungry": 0
+          },
+          {
+            "id": 3,
+            "name": "云原部落",
+            "pop": 84,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 2.16,
+            "floor": 15,
+            "available": -12.84,
+            "housed": 84,
+            "hungry": 0
+          },
+          {
+            "id": 4,
+            "name": "松禾国",
+            "pop": 74,
+            "nation": true,
+            "office": 108,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 0.6,
+            "floor": 5.5,
+            "available": -4.9,
+            "housed": 74,
+            "hungry": 0
+          },
+          {
+            "id": 5,
+            "name": "玉岩部落",
+            "pop": 11,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 1.95,
+            "floor": 2.28,
+            "available": -0.33,
+            "housed": 11,
+            "hungry": 0
+          }
+        ],
+        "pairs": [
+          {
+            "id": "1:2",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/10",
+              "12/13"
+            ]
+          },
+          {
+            "id": "1:3",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "statehood",
+            "n": 5,
+            "relation": "同盟",
+            "trust": 83.82,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "10/10",
+              "13/15"
+            ]
+          },
+          {
+            "id": "1:4",
+            "fail": [
+              "link",
+              "cash",
+              "votes"
+            ],
+            "first": "link",
+            "n": 7,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "7/10",
+              "3/7"
+            ]
+          },
+          {
+            "id": "1:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/10",
+              "2/2"
+            ]
+          },
+          {
+            "id": "2:3",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "statehood",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 98.52,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "12/13",
+              "5/15"
+            ]
+          },
+          {
+            "id": "2:4",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 89.3,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "13/13",
+              "6/7"
+            ]
+          },
+          {
+            "id": "2:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 78.5,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "9/13",
+              "0/2"
+            ]
+          },
+          {
+            "id": "3:4",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "statehood",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "5/15",
+              "2/7"
+            ]
+          },
+          {
+            "id": "3:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "15/15",
+              "2/2"
+            ]
+          },
+          {
+            "id": "4:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 96.28,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "2/7",
+              "1/2"
+            ]
+          }
+        ],
+        "externalToG": true,
+        "legacyCrossLifetime": {
+          "wages": 1104.63,
+          "shifts": 406
+        },
+        "corridors": {
+          "railTiles": 0,
+          "routes": 0,
+          "boarded": 59,
+          "completed": 24
+        },
+        "housing": {
+          "houses": 55,
+          "beds": 734,
+          "housed": 418,
+          "overcrowdedHouses": 0,
+          "full": 1,
+          "publicHomes": 1,
+          "publicSettledEver": 90,
+          "publicRent": 762.52,
+          "activeLeases": 32,
+          "activeLeaseArrears": 2656,
+          "currentRequests": 3,
+          "recentlyDeliveredWaterHomes": 7,
+          "waterDeliveredEver": 28494.75,
+          "powerDeliveredEver": 4003.98,
+          "waterMaintenanceMaterialAllUtilities": 857,
+          "actualBuiltPatches": 12,
+          "largestContinuousPatch": 73,
+          "largestFunctionalHoused": 73,
+          "multiCenter": 0
+        },
+        "charters": {
+          "unions": [],
+          "paid": 0,
+          "received": 0,
+          "pending": []
+        },
+        "phaseCounts": {},
+        "events": []
+      }
+    },
+    {
+      "file": "系统审计-20261222\\万人自然阶梯\\D-s2026-w192-i120\\最近世界.json.gz",
+      "compressedSHA256": "7f3a1ab3fb714b0fdd70f0f290fadcb1a98ca51c7316d6459b92e7152f519844",
+      "screen": {
+        "day": 3270,
+        "world": 543,
+        "cities": [
+          {
+            "id": 1,
+            "name": "青川国",
+            "pop": 91,
+            "nation": true,
+            "office": 251,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 0.82,
+            "floor": 6,
+            "available": -5.18,
+            "housed": 91,
+            "hungry": 0
+          },
+          {
+            "id": 2,
+            "name": "松峰国",
+            "pop": 213,
+            "nation": true,
+            "office": 162,
+            "eligibleOfficers": 3,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 8.65,
+            "floor": 7,
+            "available": 1.65,
+            "housed": 213,
+            "hungry": 0
+          },
+          {
+            "id": 3,
+            "name": "云原部落",
+            "pop": 105,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 2.93,
+            "floor": 7,
+            "available": -4.07,
+            "housed": 105,
+            "hungry": 0
+          },
+          {
+            "id": 4,
+            "name": "松禾国",
+            "pop": 93,
+            "nation": true,
+            "office": 108,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": true,
+            "cash": 1.37,
+            "floor": 15,
+            "available": -13.63,
+            "housed": 93,
+            "hungry": 0
+          },
+          {
+            "id": 5,
+            "name": "玉岩部落",
+            "pop": 13,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 2.09,
+            "floor": 2.33,
+            "available": -0.24,
+            "housed": 13,
+            "hungry": 0
+          },
+          {
+            "id": 6,
+            "name": "玉川部落",
+            "pop": 15,
+            "nation": false,
+            "office": null,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 0.72,
+            "floor": 2.38,
+            "available": -1.66,
+            "housed": 15,
+            "hungry": 0
+          },
+          {
+            "id": 7,
+            "name": "云林部落",
+            "pop": 12,
+            "nation": false,
+            "office": 52,
+            "eligibleOfficers": 1,
+            "existingOwnWards": [],
+            "mature": false,
+            "cash": 1.98,
+            "floor": 2.3,
+            "available": -0.32,
+            "housed": 12,
+            "hungry": 0
+          }
+        ],
+        "pairs": [
+          {
+            "id": "1:2",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "10/12",
+              "15/17"
+            ]
+          },
+          {
+            "id": "1:3",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "statehood",
+            "n": 5,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "12/12",
+              "17/17"
+            ]
+          },
+          {
+            "id": "1:4",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "9/12",
+              "6/10"
+            ]
+          },
+          {
+            "id": "1:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 94.51,
+            "tension": 0,
+            "tradeDays": 1,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "9/12",
+              "2/2"
+            ]
+          },
+          {
+            "id": "1:6",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "population",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/12",
+              "2/3"
+            ]
+          },
+          {
+            "id": "1:7",
+            "fail": [
+              "population",
+              "statehood",
+              "link",
+              "cash"
+            ],
+            "first": "population",
+            "n": 6,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "12/12",
+              "4/4"
+            ]
+          },
+          {
+            "id": "2:3",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "statehood",
+            "n": 5,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "14/17",
+              "11/17"
+            ]
+          },
+          {
+            "id": "2:4",
+            "fail": [
+              "link",
+              "cash"
+            ],
+            "first": "link",
+            "n": 8,
+            "relation": "同盟",
+            "trust": 81.37,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "17/17",
+              "10/10"
+            ]
+          },
+          {
+            "id": "2:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 78.5,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/17",
+              "0/2"
+            ]
+          },
+          {
+            "id": "2:6",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "population",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "17/17",
+              "3/3"
+            ]
+          },
+          {
+            "id": "2:7",
+            "fail": [
+              "population",
+              "statehood",
+              "link",
+              "cash"
+            ],
+            "first": "population",
+            "n": 6,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "14/17",
+              "4/4"
+            ]
+          },
+          {
+            "id": "3:4",
+            "fail": [
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "statehood",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "11/17",
+              "4/10"
+            ]
+          },
+          {
+            "id": "3:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 89.25,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "16/17",
+              "2/2"
+            ]
+          },
+          {
+            "id": "3:6",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 78,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "8/17",
+              "1/3"
+            ]
+          },
+          {
+            "id": "3:7",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "population",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "17/17",
+              "4/4"
+            ]
+          },
+          {
+            "id": "4:5",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "4/10",
+              "1/2"
+            ]
+          },
+          {
+            "id": "4:6",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route"
+            ],
+            "first": "population",
+            "n": 4,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "6/10",
+              "3/3"
+            ]
+          },
+          {
+            "id": "4:7",
+            "fail": [
+              "population",
+              "statehood",
+              "link",
+              "cash",
+              "votes"
+            ],
+            "first": "population",
+            "n": 5,
+            "relation": "同盟",
+            "trust": 96,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "4/10",
+              "4/4"
+            ]
+          },
+          {
+            "id": "5:6",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 78,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "0/2",
+              "1/3"
+            ]
+          },
+          {
+            "id": "5:7",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 100,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "2/2",
+              "4/4"
+            ]
+          },
+          {
+            "id": "6:7",
+            "fail": [
+              "population",
+              "statehood",
+              "office",
+              "link",
+              "cash",
+              "route",
+              "votes"
+            ],
+            "first": "population",
+            "n": 3,
+            "relation": "同盟",
+            "trust": 78,
+            "tension": 0,
+            "tradeDays": 0,
+            "newCrossWorkers": 0,
+            "newWorkDays": 0,
+            "legacyLastShiftWorkers": 0,
+            "legacyLastShiftDays": 0,
+            "votes": [
+              "1/3",
+              "4/4"
+            ]
+          }
+        ],
+        "externalToG": true,
+        "legacyCrossLifetime": {
+          "wages": 1866.54,
+          "shifts": 712
+        },
+        "corridors": {
+          "railTiles": 0,
+          "routes": 0,
+          "boarded": 123,
+          "completed": 54
+        },
+        "housing": {
+          "houses": 55,
+          "beds": 746,
+          "housed": 543,
+          "overcrowdedHouses": 0,
+          "full": 4,
+          "publicHomes": 1,
+          "publicSettledEver": 157,
+          "publicRent": 1161.09,
+          "activeLeases": 36,
+          "activeLeaseArrears": 5302,
+          "currentRequests": 12,
+          "recentlyDeliveredWaterHomes": 11,
+          "waterDeliveredEver": 40991.05,
+          "powerDeliveredEver": 7101.22,
+          "waterMaintenanceMaterialAllUtilities": 1363,
+          "actualBuiltPatches": 14,
+          "largestContinuousPatch": 83,
+          "largestFunctionalHoused": 83,
+          "multiCenter": 0
+        },
+        "charters": {
+          "unions": [],
+          "paid": 0,
+          "received": 0,
+          "pending": []
+        },
+        "phaseCounts": {},
+        "events": []
+      }
+    }
+  ],
+  "window": [
+    {
+      "day": 3270,
+      "world": 543,
+      "cities": [
+        {
+          "id": 1,
+          "name": "青川国",
+          "pop": 91,
+          "nation": true,
+          "office": 251,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 0.82,
+          "floor": 6,
+          "available": -5.18,
+          "housed": 91,
+          "hungry": 0
+        },
+        {
+          "id": 2,
+          "name": "松峰国",
+          "pop": 213,
+          "nation": true,
+          "office": 162,
+          "eligibleOfficers": 3,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 8.65,
+          "floor": 7,
+          "available": 1.65,
+          "housed": 213,
+          "hungry": 0
+        },
+        {
+          "id": 3,
+          "name": "云原部落",
+          "pop": 105,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.93,
+          "floor": 7,
+          "available": -4.07,
+          "housed": 105,
+          "hungry": 0
+        },
+        {
+          "id": 4,
+          "name": "松禾国",
+          "pop": 93,
+          "nation": true,
+          "office": 108,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 1.37,
+          "floor": 15,
+          "available": -13.63,
+          "housed": 93,
+          "hungry": 0
+        },
+        {
+          "id": 5,
+          "name": "玉岩部落",
+          "pop": 13,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.09,
+          "floor": 2.33,
+          "available": -0.24,
+          "housed": 13,
+          "hungry": 0
+        },
+        {
+          "id": 6,
+          "name": "玉川部落",
+          "pop": 15,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 0.72,
+          "floor": 2.38,
+          "available": -1.66,
+          "housed": 15,
+          "hungry": 0
+        },
+        {
+          "id": 7,
+          "name": "云林部落",
+          "pop": 12,
+          "nation": false,
+          "office": 52,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 1.98,
+          "floor": 2.3,
+          "available": -0.32,
+          "housed": 12,
+          "hungry": 0
+        }
+      ],
+      "pairs": [
+        {
+          "id": "1:2",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "15/17"
+          ]
+        },
+        {
+          "id": "1:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "17/17"
+          ]
+        },
+        {
+          "id": "1:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/12",
+            "6/10"
+          ]
+        },
+        {
+          "id": "1:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 94.51,
+          "tension": 0,
+          "tradeDays": 1,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/12",
+            "2/2"
+          ]
+        },
+        {
+          "id": "1:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/12",
+            "2/3"
+          ]
+        },
+        {
+          "id": "1:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "4/4"
+          ]
+        },
+        {
+          "id": "2:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "14/17",
+            "11/17"
+          ]
+        },
+        {
+          "id": "2:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 81.37,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "10/10"
+          ]
+        },
+        {
+          "id": "2:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78.5,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/17",
+            "0/2"
+          ]
+        },
+        {
+          "id": "2:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "3/3"
+          ]
+        },
+        {
+          "id": "2:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "14/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "3:4",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "statehood",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "11/17",
+            "4/10"
+          ]
+        },
+        {
+          "id": "3:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 89.25,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "16/17",
+            "2/2"
+          ]
+        },
+        {
+          "id": "3:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/17",
+            "1/3"
+          ]
+        },
+        {
+          "id": "3:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "4:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "4/10",
+            "1/2"
+          ]
+        },
+        {
+          "id": "4:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "6/10",
+            "3/3"
+          ]
+        },
+        {
+          "id": "4:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash",
+            "votes"
+          ],
+          "first": "population",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 96,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "4/10",
+            "4/4"
+          ]
+        },
+        {
+          "id": "5:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "0/2",
+            "1/3"
+          ]
+        },
+        {
+          "id": "5:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "2/2",
+            "4/4"
+          ]
+        },
+        {
+          "id": "6:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "1/3",
+            "4/4"
+          ]
+        }
+      ],
+      "externalToG": true,
+      "legacyCrossLifetime": {
+        "wages": 1866.54,
+        "shifts": 712
+      },
+      "corridors": {
+        "railTiles": 0,
+        "routes": 0,
+        "boarded": 123,
+        "completed": 54
+      },
+      "housing": {
+        "houses": 55,
+        "beds": 746,
+        "housed": 543,
+        "overcrowdedHouses": 0,
+        "full": 4,
+        "publicHomes": 1,
+        "publicSettledEver": 157,
+        "publicRent": 1161.09,
+        "activeLeases": 36,
+        "activeLeaseArrears": 5302,
+        "currentRequests": 12,
+        "recentlyDeliveredWaterHomes": 11,
+        "waterDeliveredEver": 40991.05,
+        "powerDeliveredEver": 7101.22,
+        "waterMaintenanceMaterialAllUtilities": 1363,
+        "actualBuiltPatches": 14,
+        "largestContinuousPatch": 83,
+        "largestFunctionalHoused": 83,
+        "multiCenter": 0
+      },
+      "charters": {
+        "unions": [],
+        "paid": 0,
+        "received": 0,
+        "pending": []
+      },
+      "phaseCounts": {},
+      "events": []
+    },
+    {
+      "day": 3282,
+      "world": 545,
+      "cities": [
+        {
+          "id": 1,
+          "name": "青川国",
+          "pop": 91,
+          "nation": true,
+          "office": 251,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 1.36,
+          "floor": 6,
+          "available": -4.64,
+          "housed": 91,
+          "hungry": 0
+        },
+        {
+          "id": 2,
+          "name": "松峰国",
+          "pop": 213,
+          "nation": true,
+          "office": 162,
+          "eligibleOfficers": 6,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 16.59,
+          "floor": 12,
+          "available": 4.59,
+          "housed": 213,
+          "hungry": 0
+        },
+        {
+          "id": 3,
+          "name": "云原部落",
+          "pop": 107,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 6,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 4.22,
+          "floor": 7,
+          "available": -2.78,
+          "housed": 107,
+          "hungry": 0
+        },
+        {
+          "id": 4,
+          "name": "松禾国",
+          "pop": 93,
+          "nation": true,
+          "office": 108,
+          "eligibleOfficers": 4,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 4.31,
+          "floor": 15,
+          "available": -10.69,
+          "housed": 93,
+          "hungry": 0
+        },
+        {
+          "id": 5,
+          "name": "玉岩部落",
+          "pop": 13,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.09,
+          "floor": 2.33,
+          "available": -0.24,
+          "housed": 13,
+          "hungry": 0
+        },
+        {
+          "id": 6,
+          "name": "玉川部落",
+          "pop": 15,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 0.72,
+          "floor": 2.38,
+          "available": -1.66,
+          "housed": 15,
+          "hungry": 0
+        },
+        {
+          "id": 7,
+          "name": "云林部落",
+          "pop": 12,
+          "nation": false,
+          "office": 52,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 1.91,
+          "floor": 2.3,
+          "available": -0.39,
+          "housed": 12,
+          "hungry": 0
+        }
+      ],
+      "pairs": [
+        {
+          "id": "1:2",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "17/17"
+          ]
+        },
+        {
+          "id": "1:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 98.65,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "17/17"
+          ]
+        },
+        {
+          "id": "1:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/12",
+            "6/10"
+          ]
+        },
+        {
+          "id": "1:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 95.77,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/12",
+            "2/2"
+          ]
+        },
+        {
+          "id": "1:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "7/12",
+            "2/3"
+          ]
+        },
+        {
+          "id": "1:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "4/4"
+          ]
+        },
+        {
+          "id": "2:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "16/17",
+            "13/17"
+          ]
+        },
+        {
+          "id": "2:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 86.37,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "10/10"
+          ]
+        },
+        {
+          "id": "2:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78.5,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/17",
+            "0/2"
+          ]
+        },
+        {
+          "id": "2:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "3/3"
+          ]
+        },
+        {
+          "id": "2:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "3:4",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "statehood",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "13/17",
+            "5/10"
+          ]
+        },
+        {
+          "id": "3:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 92.88,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "2/2"
+          ]
+        },
+        {
+          "id": "3:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/17",
+            "1/3"
+          ]
+        },
+        {
+          "id": "3:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "4:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "1/2"
+          ]
+        },
+        {
+          "id": "4:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "6/10",
+            "3/3"
+          ]
+        },
+        {
+          "id": "4:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash",
+            "votes"
+          ],
+          "first": "population",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 96,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "4/4"
+          ]
+        },
+        {
+          "id": "5:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "0/2",
+            "1/3"
+          ]
+        },
+        {
+          "id": "5:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "2/2",
+            "4/4"
+          ]
+        },
+        {
+          "id": "6:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "1/3",
+            "4/4"
+          ]
+        }
+      ],
+      "externalToG": false,
+      "legacyCrossLifetime": {
+        "wages": 1866.54,
+        "shifts": 712
+      },
+      "corridors": {
+        "railTiles": 0,
+        "routes": 0,
+        "boarded": 127,
+        "completed": 56
+      },
+      "housing": {
+        "houses": 55,
+        "beds": 746,
+        "housed": 545,
+        "overcrowdedHouses": 0,
+        "full": 4,
+        "publicHomes": 1,
+        "publicSettledEver": 157,
+        "publicRent": 1167.87,
+        "activeLeases": 36,
+        "activeLeaseArrears": 5335,
+        "currentRequests": 13,
+        "recentlyDeliveredWaterHomes": 14,
+        "waterDeliveredEver": 41142.05,
+        "powerDeliveredEver": 7324.75,
+        "waterMaintenanceMaterialAllUtilities": 1372,
+        "actualBuiltPatches": 14,
+        "largestContinuousPatch": 83,
+        "largestFunctionalHoused": 83,
+        "multiCenter": 0
+      },
+      "charters": {
+        "unions": [],
+        "paid": 0,
+        "received": 0,
+        "pending": []
+      },
+      "phaseCounts": {},
+      "events": []
+    },
+    {
+      "day": 3294,
+      "world": 545,
+      "cities": [
+        {
+          "id": 1,
+          "name": "青川国",
+          "pop": 91,
+          "nation": true,
+          "office": 251,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 0.72,
+          "floor": 6,
+          "available": -5.28,
+          "housed": 91,
+          "hungry": 0
+        },
+        {
+          "id": 2,
+          "name": "松峰国",
+          "pop": 213,
+          "nation": true,
+          "office": 162,
+          "eligibleOfficers": 6,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 13.74,
+          "floor": 12,
+          "available": 1.74,
+          "housed": 213,
+          "hungry": 0
+        },
+        {
+          "id": 3,
+          "name": "云原部落",
+          "pop": 107,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 1.41,
+          "floor": 7,
+          "available": -5.59,
+          "housed": 107,
+          "hungry": 0
+        },
+        {
+          "id": 4,
+          "name": "松禾国",
+          "pop": 93,
+          "nation": true,
+          "office": 108,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 1.6,
+          "floor": 15,
+          "available": -13.4,
+          "housed": 93,
+          "hungry": 0
+        },
+        {
+          "id": 5,
+          "name": "玉岩部落",
+          "pop": 13,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.09,
+          "floor": 2.33,
+          "available": -0.24,
+          "housed": 13,
+          "hungry": 0
+        },
+        {
+          "id": 6,
+          "name": "玉川部落",
+          "pop": 15,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 0.72,
+          "floor": 2.38,
+          "available": -1.66,
+          "housed": 15,
+          "hungry": 0
+        },
+        {
+          "id": 7,
+          "name": "云林部落",
+          "pop": 12,
+          "nation": false,
+          "office": 52,
+          "eligibleOfficers": 2,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.24,
+          "floor": 2.3,
+          "available": -0.06,
+          "housed": 12,
+          "hungry": 0
+        }
+      ],
+      "pairs": [
+        {
+          "id": "1:2",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "16/17"
+          ]
+        },
+        {
+          "id": "1:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "17/17"
+          ]
+        },
+        {
+          "id": "1:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/12",
+            "7/10"
+          ]
+        },
+        {
+          "id": "1:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 96.97,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "2/2"
+          ]
+        },
+        {
+          "id": "1:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/12",
+            "2/3"
+          ]
+        },
+        {
+          "id": "1:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "4/4"
+          ]
+        },
+        {
+          "id": "2:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "15/17",
+            "13/17"
+          ]
+        },
+        {
+          "id": "2:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 83.65,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "10/10"
+          ]
+        },
+        {
+          "id": "2:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78.5,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/17",
+            "0/2"
+          ]
+        },
+        {
+          "id": "2:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "3/3"
+          ]
+        },
+        {
+          "id": "2:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "16/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "3:4",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "statehood",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "13/17",
+            "5/10"
+          ]
+        },
+        {
+          "id": "3:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 97.63,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "2/2"
+          ]
+        },
+        {
+          "id": "3:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/17",
+            "1/3"
+          ]
+        },
+        {
+          "id": "3:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "4:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "1/2"
+          ]
+        },
+        {
+          "id": "4:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "6/10",
+            "3/3"
+          ]
+        },
+        {
+          "id": "4:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash",
+            "votes"
+          ],
+          "first": "population",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 96,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "4/4"
+          ]
+        },
+        {
+          "id": "5:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "0/2",
+            "1/3"
+          ]
+        },
+        {
+          "id": "5:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "2/2",
+            "4/4"
+          ]
+        },
+        {
+          "id": "6:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "1/3",
+            "4/4"
+          ]
+        }
+      ],
+      "externalToG": false,
+      "legacyCrossLifetime": {
+        "wages": 1866.54,
+        "shifts": 712
+      },
+      "corridors": {
+        "railTiles": 0,
+        "routes": 0,
+        "boarded": 130,
+        "completed": 60
+      },
+      "housing": {
+        "houses": 55,
+        "beds": 746,
+        "housed": 545,
+        "overcrowdedHouses": 0,
+        "full": 4,
+        "publicHomes": 1,
+        "publicSettledEver": 157,
+        "publicRent": 1170.75,
+        "activeLeases": 36,
+        "activeLeaseArrears": 5371,
+        "currentRequests": 16,
+        "recentlyDeliveredWaterHomes": 14,
+        "waterDeliveredEver": 41330.05,
+        "powerDeliveredEver": 7453.8,
+        "waterMaintenanceMaterialAllUtilities": 1377,
+        "actualBuiltPatches": 14,
+        "largestContinuousPatch": 83,
+        "largestFunctionalHoused": 83,
+        "multiCenter": 0
+      },
+      "charters": {
+        "unions": [],
+        "paid": 0,
+        "received": 0,
+        "pending": []
+      },
+      "phaseCounts": {},
+      "events": []
+    },
+    {
+      "day": 3306,
+      "world": 546,
+      "cities": [
+        {
+          "id": 1,
+          "name": "青川国",
+          "pop": 92,
+          "nation": true,
+          "office": 251,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 0.56,
+          "floor": 6,
+          "available": -5.44,
+          "housed": 92,
+          "hungry": 0
+        },
+        {
+          "id": 2,
+          "name": "松峰国",
+          "pop": 213,
+          "nation": true,
+          "office": 162,
+          "eligibleOfficers": 5,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 8.54,
+          "floor": 12,
+          "available": -3.46,
+          "housed": 213,
+          "hungry": 0
+        },
+        {
+          "id": 3,
+          "name": "云原部落",
+          "pop": 107,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 1.11,
+          "floor": 10,
+          "available": -8.89,
+          "housed": 107,
+          "hungry": 0
+        },
+        {
+          "id": 4,
+          "name": "松禾国",
+          "pop": 93,
+          "nation": true,
+          "office": 108,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 1.11,
+          "floor": 15,
+          "available": -13.89,
+          "housed": 93,
+          "hungry": 0
+        },
+        {
+          "id": 5,
+          "name": "玉岩部落",
+          "pop": 13,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.09,
+          "floor": 2.33,
+          "available": -0.24,
+          "housed": 13,
+          "hungry": 0
+        },
+        {
+          "id": 6,
+          "name": "玉川部落",
+          "pop": 15,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 0.72,
+          "floor": 2.38,
+          "available": -1.66,
+          "housed": 15,
+          "hungry": 0
+        },
+        {
+          "id": 7,
+          "name": "云林部落",
+          "pop": 12,
+          "nation": false,
+          "office": 52,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 0.21,
+          "floor": 2.3,
+          "available": -2.09,
+          "housed": 12,
+          "hungry": 0
+        }
+      ],
+      "pairs": [
+        {
+          "id": "1:2",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "17/18"
+          ]
+        },
+        {
+          "id": "1:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "17/17"
+          ]
+        },
+        {
+          "id": "1:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/12",
+            "6/10"
+          ]
+        },
+        {
+          "id": "1:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 98.3,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "2/2"
+          ]
+        },
+        {
+          "id": "1:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/12",
+            "2/3"
+          ]
+        },
+        {
+          "id": "1:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "4/4"
+          ]
+        },
+        {
+          "id": "2:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "15/18",
+            "13/17"
+          ]
+        },
+        {
+          "id": "2:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 84.8,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "18/18",
+            "10/10"
+          ]
+        },
+        {
+          "id": "2:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78.5,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/18",
+            "0/2"
+          ]
+        },
+        {
+          "id": "2:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "18/18",
+            "3/3"
+          ]
+        },
+        {
+          "id": "2:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "16/18",
+            "4/4"
+          ]
+        },
+        {
+          "id": "3:4",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "statehood",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "13/17",
+            "5/10"
+          ]
+        },
+        {
+          "id": "3:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "2/2"
+          ]
+        },
+        {
+          "id": "3:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/17",
+            "1/3"
+          ]
+        },
+        {
+          "id": "3:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "4:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "1/2"
+          ]
+        },
+        {
+          "id": "4:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "6/10",
+            "3/3"
+          ]
+        },
+        {
+          "id": "4:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash",
+            "votes"
+          ],
+          "first": "population",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 96,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "4/4"
+          ]
+        },
+        {
+          "id": "5:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "0/2",
+            "1/3"
+          ]
+        },
+        {
+          "id": "5:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "2/2",
+            "4/4"
+          ]
+        },
+        {
+          "id": "6:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "1/3",
+            "4/4"
+          ]
+        }
+      ],
+      "externalToG": false,
+      "legacyCrossLifetime": {
+        "wages": 1866.54,
+        "shifts": 712
+      },
+      "corridors": {
+        "railTiles": 0,
+        "routes": 0,
+        "boarded": 133,
+        "completed": 63
+      },
+      "housing": {
+        "houses": 55,
+        "beds": 746,
+        "housed": 546,
+        "overcrowdedHouses": 0,
+        "full": 4,
+        "publicHomes": 1,
+        "publicSettledEver": 157,
+        "publicRent": 1173.63,
+        "activeLeases": 36,
+        "activeLeaseArrears": 5407,
+        "currentRequests": 20,
+        "recentlyDeliveredWaterHomes": 9,
+        "waterDeliveredEver": 41446.05,
+        "powerDeliveredEver": 7639.99,
+        "waterMaintenanceMaterialAllUtilities": 1384,
+        "actualBuiltPatches": 14,
+        "largestContinuousPatch": 84,
+        "largestFunctionalHoused": 84,
+        "multiCenter": 0
+      },
+      "charters": {
+        "unions": [],
+        "paid": 0,
+        "received": 0,
+        "pending": []
+      },
+      "phaseCounts": {},
+      "events": []
+    },
+    {
+      "day": 3318,
+      "world": 547,
+      "cities": [
+        {
+          "id": 1,
+          "name": "青川国",
+          "pop": 92,
+          "nation": true,
+          "office": 251,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 1.35,
+          "floor": 6,
+          "available": -4.65,
+          "housed": 92,
+          "hungry": 0
+        },
+        {
+          "id": 2,
+          "name": "松峰国",
+          "pop": 214,
+          "nation": true,
+          "office": 162,
+          "eligibleOfficers": 4,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 6.98,
+          "floor": 8,
+          "available": -1.02,
+          "housed": 214,
+          "hungry": 0
+        },
+        {
+          "id": 3,
+          "name": "云原部落",
+          "pop": 107,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 1.81,
+          "floor": 10,
+          "available": -8.19,
+          "housed": 107,
+          "hungry": 0
+        },
+        {
+          "id": 4,
+          "name": "松禾国",
+          "pop": 93,
+          "nation": true,
+          "office": 108,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": true,
+          "cash": 1.75,
+          "floor": 5.5,
+          "available": -3.75,
+          "housed": 93,
+          "hungry": 0
+        },
+        {
+          "id": 5,
+          "name": "玉岩部落",
+          "pop": 13,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.01,
+          "floor": 2.33,
+          "available": -0.32,
+          "housed": 13,
+          "hungry": 0
+        },
+        {
+          "id": 6,
+          "name": "玉川部落",
+          "pop": 15,
+          "nation": false,
+          "office": null,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 0.72,
+          "floor": 2.38,
+          "available": -1.66,
+          "housed": 15,
+          "hungry": 0
+        },
+        {
+          "id": 7,
+          "name": "云林部落",
+          "pop": 12,
+          "nation": false,
+          "office": 52,
+          "eligibleOfficers": 1,
+          "existingOwnWards": [],
+          "mature": false,
+          "cash": 2.11,
+          "floor": 2.3,
+          "available": -0.19,
+          "housed": 12,
+          "hungry": 0
+        }
+      ],
+      "pairs": [
+        {
+          "id": "1:2",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "17/18"
+          ]
+        },
+        {
+          "id": "1:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 99.54,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "17/17"
+          ]
+        },
+        {
+          "id": "1:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/12",
+            "7/10"
+          ]
+        },
+        {
+          "id": "1:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 99.82,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "10/12",
+            "2/2"
+          ]
+        },
+        {
+          "id": "1:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/12",
+            "2/3"
+          ]
+        },
+        {
+          "id": "1:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "12/12",
+            "4/4"
+          ]
+        },
+        {
+          "id": "2:3",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "16/18",
+            "13/17"
+          ]
+        },
+        {
+          "id": "2:4",
+          "fail": [
+            "link",
+            "cash"
+          ],
+          "first": "link",
+          "n": 8,
+          "relation": "同盟",
+          "trust": 87.08,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "18/18",
+            "10/10"
+          ]
+        },
+        {
+          "id": "2:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78.5,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "8/18",
+            "0/2"
+          ]
+        },
+        {
+          "id": "2:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "18/18",
+            "3/3"
+          ]
+        },
+        {
+          "id": "2:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash"
+          ],
+          "first": "population",
+          "n": 6,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/18",
+            "4/4"
+          ]
+        },
+        {
+          "id": "3:4",
+          "fail": [
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "statehood",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "13/17",
+            "6/10"
+          ]
+        },
+        {
+          "id": "3:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 94.29,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "2/2"
+          ]
+        },
+        {
+          "id": "3:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "9/17",
+            "1/3"
+          ]
+        },
+        {
+          "id": "3:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "17/17",
+            "4/4"
+          ]
+        },
+        {
+          "id": "4:5",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "1/2"
+          ]
+        },
+        {
+          "id": "4:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route"
+          ],
+          "first": "population",
+          "n": 4,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "6/10",
+            "3/3"
+          ]
+        },
+        {
+          "id": "4:7",
+          "fail": [
+            "population",
+            "statehood",
+            "link",
+            "cash",
+            "votes"
+          ],
+          "first": "population",
+          "n": 5,
+          "relation": "同盟",
+          "trust": 96,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "5/10",
+            "4/4"
+          ]
+        },
+        {
+          "id": "5:6",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "0/2",
+            "1/3"
+          ]
+        },
+        {
+          "id": "5:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 100,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "2/2",
+            "4/4"
+          ]
+        },
+        {
+          "id": "6:7",
+          "fail": [
+            "population",
+            "statehood",
+            "office",
+            "link",
+            "cash",
+            "route",
+            "votes"
+          ],
+          "first": "population",
+          "n": 3,
+          "relation": "同盟",
+          "trust": 78,
+          "tension": 0,
+          "tradeDays": 0,
+          "newCrossWorkers": 0,
+          "newWorkDays": 0,
+          "legacyLastShiftWorkers": 0,
+          "legacyLastShiftDays": 0,
+          "votes": [
+            "1/3",
+            "4/4"
+          ]
+        }
+      ],
+      "externalToG": false,
+      "legacyCrossLifetime": {
+        "wages": 1866.54,
+        "shifts": 712
+      },
+      "corridors": {
+        "railTiles": 0,
+        "routes": 0,
+        "boarded": 135,
+        "completed": 65
+      },
+      "housing": {
+        "houses": 55,
+        "beds": 746,
+        "housed": 547,
+        "overcrowdedHouses": 0,
+        "full": 4,
+        "publicHomes": 1,
+        "publicSettledEver": 157,
+        "publicRent": 1175.91,
+        "activeLeases": 36,
+        "activeLeaseArrears": 5449,
+        "currentRequests": 21,
+        "recentlyDeliveredWaterHomes": 10,
+        "waterDeliveredEver": 41518.05,
+        "powerDeliveredEver": 7838.6,
+        "waterMaintenanceMaterialAllUtilities": 1390,
+        "actualBuiltPatches": 14,
+        "largestContinuousPatch": 84,
+        "largestFunctionalHoused": 84,
+        "multiCenter": 0
+      },
+      "charters": {
+        "unions": [],
+        "paid": 0,
+        "received": 0,
+        "pending": []
+      },
+      "phaseCounts": {},
+      "events": []
+    }
+  ],
+  "sourceDay": 3270,
+  "sourceSHA256": "7f3a1ab3fb714b0fdd70f0f290fadcb1a98ca51c7316d6459b92e7152f519844",
+  "pageErrors": [],
+  "complete": true,
+  "fixedHistoricalEmploymentDiagnostics": [
+    {
+      "day": 1830,
+      "sourceSHA256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+      "samplingAssetFingerprint": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+      "firms": 9,
+      "fundedVacancyFirms": 3,
+      "fundedVacancies": 38,
+      "nativeCrossPoolEligiblePeople": 9,
+      "firmsWithNativeCrossPool": 0,
+      "possibleForeignNewSlotsBeforeLocalPriority": 0,
+      "fundedSlotsWithoutNativePool": 29,
+      "nativePairCandidates": {
+        "2:4": 5,
+        "3:5": 1,
+        "1:3": 3
+      },
+      "modernSettled": {
+        "2:4": {
+          "latest": 1749,
+          "receiptDays44": [],
+          "receipts44": 0
+        },
+        "1:2": {
+          "latest": 586,
+          "receiptDays44": [],
+          "receipts44": 0
+        }
+      }
+    },
+    {
+      "day": 2190,
+      "sourceSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+      "samplingAssetFingerprint": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+      "firms": 9,
+      "fundedVacancyFirms": 4,
+      "fundedVacancies": 5,
+      "nativeCrossPoolEligiblePeople": 7,
+      "firmsWithNativeCrossPool": 0,
+      "possibleForeignNewSlotsBeforeLocalPriority": 0,
+      "fundedSlotsWithoutNativePool": 2,
+      "nativePairCandidates": {
+        "1:2": 4,
+        "1:4": 2,
+        "1:3": 2
+      },
+      "modernSettled": {
+        "2:4": {
+          "latest": 1971,
+          "receiptDays44": [],
+          "receipts44": 0
+        },
+        "1:2": {
+          "latest": 1930,
+          "receiptDays44": [],
+          "receipts44": 0
+        }
+      }
+    }
+  ]
+}

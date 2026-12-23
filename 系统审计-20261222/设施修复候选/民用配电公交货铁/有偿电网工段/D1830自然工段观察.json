@@ -1,0 +1,696 @@
+{
+  "source": "真实封存D1830，原世界与原游戏未修改",
+  "snapshot_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "manifest_sha256": "110909e36515a41a166d9071579e8ddf687d9de6e89b713ee691b71fa8d8ae5c",
+  "candidate_sha256": "b4648f87d5ef48ccd795118e3eed235fbeecd9da486d02e5abf258369b92e2bf",
+  "rows": {
+    "6": {
+      "day": 1836,
+      "pop": 364,
+      "rows": [
+        {
+          "id": 1,
+          "electric": 0,
+          "industry": 0,
+          "wafer": -1,
+          "open": null,
+          "project": null,
+          "net": null,
+          "agenda": {
+            "reviews": [
+              {
+                "day": 1831,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              }
+            ],
+            "other": 0,
+            "last": -999
+          },
+          "free": 0
+        },
+        {
+          "id": 2,
+          "electric": 6.641679999999999,
+          "industry": 0.5,
+          "wafer": -1,
+          "open": "roadWiden",
+          "project": null,
+          "net": null,
+          "agenda": null,
+          "free": 0
+        },
+        {
+          "id": 3,
+          "electric": 0,
+          "industry": 0,
+          "wafer": null,
+          "open": "maintenance",
+          "project": null,
+          "net": null,
+          "agenda": null,
+          "free": 0
+        },
+        {
+          "id": 4,
+          "electric": 0,
+          "industry": 0,
+          "wafer": null,
+          "open": "maintenance",
+          "project": null,
+          "net": null,
+          "agenda": null,
+          "free": 0
+        },
+        {
+          "id": 5,
+          "electric": 0,
+          "industry": 0,
+          "wafer": null,
+          "open": "canal",
+          "project": null,
+          "net": null,
+          "agenda": null,
+          "free": 0
+        }
+      ],
+      "ledger": []
+    },
+    "90": {
+      "day": 1920,
+      "pop": 373,
+      "rows": [
+        {
+          "id": 1,
+          "electric": 0,
+          "industry": 0,
+          "wafer": -1,
+          "open": null,
+          "project": null,
+          "net": null,
+          "agenda": {
+            "reviews": [
+              {
+                "day": 1915,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1909,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1903,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1897,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1891,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1885,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1879,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1873,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1867,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1861,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1855,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1849,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1843,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1837,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              },
+              {
+                "day": 1831,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              }
+            ],
+            "other": 0,
+            "last": -999
+          },
+          "free": 0
+        },
+        {
+          "id": 2,
+          "electric": 7.141679999999999,
+          "industry": 0,
+          "wafer": -1,
+          "open": "fieldCable215",
+          "project": {
+            "sources": [
+              {
+                "who": 340,
+                "amount": 1.131756993599845,
+                "left": 0
+              },
+              {
+                "who": 169,
+                "amount": 0.2682430064001551,
+                "left": 0
+              },
+              {
+                "who": 340,
+                "amount": 0.868243006400155,
+                "left": 0
+              },
+              {
+                "who": 349,
+                "amount": 0.48925309682079715,
+                "left": 0
+              },
+              {
+                "who": 169,
+                "amount": 0.04250389677904809,
+                "left": 0
+              },
+              {
+                "who": 78,
+                "amount": 1.4000000000000001,
+                "left": 0
+              },
+              {
+                "who": 249,
+                "amount": 0.07736607877633582,
+                "left": 0
+              },
+              {
+                "who": 349,
+                "amount": 0.4319660533147747,
+                "left": 0
+              },
+              {
+                "who": 165,
+                "amount": 0.4256419069367631,
+                "left": 0
+              },
+              {
+                "who": 169,
+                "amount": 0.4650259609721265,
+                "left": 0
+              },
+              {
+                "who": 86,
+                "amount": 1.2333977492752237,
+                "left": 0
+              },
+              {
+                "who": 161,
+                "amount": 0.08967500000000009,
+                "left": 0
+              },
+              {
+                "who": 165,
+                "amount": 0.027486799918564488,
+                "left": 0
+              },
+              {
+                "who": 169,
+                "amount": 0.04944045080621184,
+                "left": 0
+              },
+              {
+                "who": 52,
+                "amount": 0.30263448544476257,
+                "left": 0
+              },
+              {
+                "who": 235,
+                "amount": 1.0037107423636822,
+                "left": 0
+              },
+              {
+                "who": 169,
+                "amount": 0.09365477219155527,
+                "left": 0
+              },
+              {
+                "who": 78,
+                "amount": 0.5999999999999999,
+                "left": 0.5999999999999999
+              },
+              {
+                "who": 86,
+                "amount": 0.7666022507247763,
+                "left": 0.7666022507247763
+              },
+              {
+                "who": 169,
+                "amount": 0.03339774927522399,
+                "left": 0.03339774927522399
+              }
+            ],
+            "lifetime": {
+              "52": 0.30263448544476257,
+              "78": 2,
+              "86": 2,
+              "161": 0.08967500000000009,
+              "165": 0.45312870685532763,
+              "169": 0.9522658364243208,
+              "235": 1.0037107423636822,
+              "249": 0.07736607877633582,
+              "340": 2,
+              "349": 0.9212191501355719
+            },
+            "stages": [
+              {
+                "day": 1890,
+                "worker": 168,
+                "site": 10488,
+                "wage": 1.4000000000000001,
+                "wood": 1,
+                "wire": 1,
+                "metal": 0.25
+              },
+              {
+                "day": 1894,
+                "worker": 168,
+                "site": 10870,
+                "wage": 1.4000000000000001,
+                "wood": 1,
+                "wire": 1,
+                "metal": 0.25
+              },
+              {
+                "day": 1895,
+                "worker": 168,
+                "site": 11445,
+                "wage": 1.4000000000000001,
+                "wood": 1,
+                "wire": 1,
+                "metal": 0.25
+              },
+              {
+                "day": 1898,
+                "worker": 168,
+                "site": 11831,
+                "wage": 1.4000000000000001,
+                "wood": 1,
+                "wire": 1,
+                "metal": 0.25
+              },
+              {
+                "day": 1900,
+                "worker": 168,
+                "site": 12599,
+                "wage": 1.4000000000000001,
+                "wood": 1,
+                "wire": 1,
+                "metal": 0.25
+              },
+              {
+                "day": 1904,
+                "worker": 168,
+                "site": 12981,
+                "wage": 1.4000000000000001,
+                "wood": 1,
+                "wire": 1,
+                "metal": 0.25
+              }
+            ],
+            "fundingDay": 1920,
+            "begun": true
+          },
+          "net": {
+            "links": {
+              "223:225": {
+                "type": "fieldCable215",
+                "x": 132,
+                "y": 57,
+                "from": 223,
+                "to": 225,
+                "path": [
+                  10490,
+                  10491,
+                  10492,
+                  10493,
+                  10494,
+                  10495,
+                  10303,
+                  10304,
+                  10112,
+                  9920,
+                  9921,
+                  9922,
+                  9730,
+                  9731,
+                  9732,
+                  9733,
+                  9925,
+                  10117,
+                  10309,
+                  10501,
+                  10693,
+                  10885,
+                  11077,
+                  11076
+                ],
+                "approved": 507,
+                "opened": 1877,
+                "stages": [
+                  {
+                    "day": 1863,
+                    "worker": 67,
+                    "site": 10494,
+                    "wage": 1.4000000000000001,
+                    "wood": 1,
+                    "wire": 1,
+                    "metal": 0.25
+                  },
+                  {
+                    "day": 1864,
+                    "worker": 67,
+                    "site": 10112,
+                    "wage": 1.4000000000000001,
+                    "wood": 1,
+                    "wire": 1,
+                    "metal": 0.25
+                  },
+                  {
+                    "day": 1865,
+                    "worker": 67,
+                    "site": 9730,
+                    "wage": 1.4000000000000001,
+                    "wood": 1,
+                    "wire": 1,
+                    "metal": 0.25
+                  },
+                  {
+                    "day": 1868,
+                    "worker": 67,
+                    "site": 9925,
+                    "wage": 1.4000000000000001,
+                    "wood": 1,
+                    "wire": 1,
+                    "metal": 0.25
+                  },
+                  {
+                    "day": 1875,
+                    "worker": 67,
+                    "site": 10693,
+                    "wage": 1.4000000000000001,
+                    "wood": 1,
+                    "wire": 1,
+                    "metal": 0.25
+                  },
+                  {
+                    "day": 1876,
+                    "worker": 67,
+                    "site": 11076,
+                    "wage": 1.4000000000000001,
+                    "wood": 1,
+                    "wire": 1,
+                    "metal": 0.25
+                  }
+                ],
+                "kwh": 0
+              }
+            },
+            "history": [
+              {
+                "day": 1877,
+                "kind": "cable",
+                "from": 223,
+                "to": 225,
+                "issue": 507,
+                "segments": 6
+              }
+            ],
+            "delivered": 0
+          },
+          "agenda": {
+            "reviews": [
+              {
+                "day": 1886,
+                "reason": "offered eligible project",
+                "old": "roadWiden",
+                "new": "fieldCable215"
+              },
+              {
+                "day": 1856,
+                "reason": "offered eligible project",
+                "old": "roadWiden",
+                "new": "fieldCable215"
+              }
+            ],
+            "other": 0,
+            "last": 1886
+          },
+          "free": 0
+        },
+        {
+          "id": 3,
+          "electric": 0,
+          "industry": 0,
+          "wafer": null,
+          "open": null,
+          "project": null,
+          "net": null,
+          "agenda": {
+            "reviews": [
+              {
+                "day": 1881,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              }
+            ],
+            "other": 1,
+            "last": -999
+          },
+          "free": 0
+        },
+        {
+          "id": 4,
+          "electric": 0,
+          "industry": 0,
+          "wafer": null,
+          "open": "roadWiden",
+          "project": null,
+          "net": null,
+          "agenda": {
+            "reviews": [
+              {
+                "day": 1894,
+                "reason": "insufficient real first-stage funding",
+                "old": "roadWiden",
+                "new": null
+              },
+              {
+                "day": 1870,
+                "reason": "emergency",
+                "old": "maintenance",
+                "new": null
+              }
+            ],
+            "other": 2,
+            "last": -999
+          },
+          "free": 0
+        },
+        {
+          "id": 5,
+          "electric": 0,
+          "industry": 0,
+          "wafer": null,
+          "open": null,
+          "project": null,
+          "net": null,
+          "agenda": {
+            "reviews": [
+              {
+                "day": 1907,
+                "reason": "no feasible unserved site and load",
+                "old": "roadLink",
+                "new": null
+              },
+              {
+                "day": 1889,
+                "reason": "no feasible unserved site and load",
+                "old": "roadLink",
+                "new": null
+              }
+            ],
+            "other": 2,
+            "last": -999
+          },
+          "free": 0
+        }
+      ],
+      "ledger": [
+        {
+          "id": 519,
+          "day": 1890,
+          "town": 2,
+          "kind": "utility10",
+          "state": "指派",
+          "reason": "晴子 168 接手这张工单，未验收前不能另接单",
+          "delta": {
+            "person": 168
+          }
+        },
+        {
+          "id": 519,
+          "day": 1890,
+          "town": 2,
+          "kind": "utility10",
+          "state": "开工",
+          "reason": "首个实体工段的全部工薪和材料已托管；剩余工段尚未拨款。",
+          "delta": {
+            "money": 1.4000000000000001,
+            "wood": 1
+          }
+        },
+        {
+          "id": 519,
+          "day": 1889,
+          "town": 2,
+          "kind": "utility10",
+          "state": "通过",
+          "reason": "加权表决 101.0 / 137.0，等待国库和工人",
+          "delta": {
+            "yes": 101,
+            "all": 137,
+            "votersFor": 63
+          }
+        },
+        {
+          "id": 519,
+          "day": 1886,
+          "town": 2,
+          "kind": "utility10",
+          "state": "提案",
+          "reason": "洛洛 240：实体配电支线 223→143，25格、7段；每段消耗1电缆、1木、0.25金属及实名工薪，未验收不送电。",
+          "delta": {
+            "wood": 7,
+            "money": 9.8,
+            "food": 0,
+            "labor": 7
+          }
+        },
+        {
+          "id": 507,
+          "day": 1877,
+          "town": 2,
+          "kind": "utility10",
+          "state": "执行",
+          "reason": "验收完成后才生效",
+          "delta": {
+            "laborDone": 6,
+            "workerCount": 1,
+            "woodUsed": 6,
+            "wagesPaid": 8.4
+          },
+          "scope": "132,57"
+        },
+        {
+          "id": 507,
+          "day": 1859,
+          "town": 2,
+          "kind": "utility10",
+          "state": "指派",
+          "reason": "林溪 67 接手这张工单，未验收前不能另接单",
+          "delta": {
+            "person": 67
+          }
+        },
+        {
+          "id": 507,
+          "day": 1859,
+          "town": 2,
+          "kind": "utility10",
+          "state": "开工",
+          "reason": "首个实体工段的全部工薪和材料已托管；剩余工段尚未拨款。",
+          "delta": {
+            "money": 1.4000000000000001,
+            "wood": 1
+          }
+        },
+        {
+          "id": 507,
+          "day": 1859,
+          "town": 2,
+          "kind": "utility10",
+          "state": "通过",
+          "reason": "加权表决 102.0 / 135.0，等待国库和工人",
+          "delta": {
+            "yes": 102,
+            "all": 135,
+            "votersFor": 64
+          }
+        },
+        {
+          "id": 507,
+          "day": 1856,
+          "town": 2,
+          "kind": "utility10",
+          "state": "提案",
+          "reason": "洛洛 240：实体配电支线 223→225，23格、6段；每段消耗1电缆、1木、0.25金属及实名工薪，未验收不送电。",
+          "delta": {
+            "wood": 6,
+            "money": 8.4,
+            "food": 0,
+            "labor": 6
+          }
+        }
+      ]
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,386 @@
+{
+  "seed": 2026,
+  "target": 600,
+  "snaps": [
+    {
+      "day": 27,
+      "pop": 80,
+      "births": 0,
+      "deaths": 0,
+      "tech": 7,
+      "tribes": 4,
+      "roleKinds": 3,
+      "roleCounts": {
+        "0": 27,
+        "1": 27,
+        "2": 26
+      },
+      "treasury": 8.9,
+      "metal": 0,
+      "metalTools": 0,
+      "tribalFood": 1.4,
+      "prices": {
+        "food": 1.66,
+        "wood": 1.29,
+        "tools": 2.88
+      },
+      "staple": 1.66,
+      "firmCount": 2,
+      "sectors": {
+        "food": 1,
+        "wood": 1
+      },
+      "firmProfit": {
+        "food": 7.1,
+        "wood": 0
+      },
+      "tradeCount": 39,
+      "tradeFlows": {},
+      "dealFound": 0,
+      "dealDone": 0,
+      "tradeGoodSeen": {},
+      "exports": 0,
+      "imports": 0,
+      "miss": {
+        "f": 0,
+        "e": 0
+      },
+      "famReady": {
+        "single": 1,
+        "ageMismatch": 16,
+        "separate": 2,
+        "interval": 0,
+        "limit": 0,
+        "beds": 3,
+        "needs": 4,
+        "ready": 5,
+        "waiting": 0,
+        "due": 0,
+        "overdue": 0
+      }
+    },
+    {
+      "day": 127,
+      "pop": 70,
+      "births": 0,
+      "deaths": 10,
+      "tech": 19,
+      "tribes": 4,
+      "roleKinds": 3,
+      "roleCounts": {
+        "0": 24,
+        "1": 23,
+        "2": 23
+      },
+      "treasury": 63.6,
+      "metal": 1,
+      "metalTools": 0,
+      "tribalFood": 0,
+      "prices": {
+        "food": 2.03,
+        "wood": 1.85,
+        "tools": 3.97
+      },
+      "staple": 2.03,
+      "firmCount": 12,
+      "sectors": {
+        "food": 8,
+        "tools": 2,
+        "wood": 2
+      },
+      "firmProfit": {
+        "food": 0,
+        "tools": 0,
+        "wood": 0
+      },
+      "tradeCount": 347,
+      "tradeFlows": {},
+      "dealFound": 0,
+      "dealDone": 0,
+      "tradeGoodSeen": {},
+      "exports": 0,
+      "imports": 0,
+      "miss": {
+        "f": 0,
+        "e": 0
+      },
+      "famReady": {
+        "single": 3,
+        "ageMismatch": 11,
+        "separate": 2,
+        "interval": 0,
+        "limit": 0,
+        "beds": 2,
+        "needs": 2,
+        "ready": 2,
+        "waiting": 4,
+        "due": 0,
+        "overdue": 0
+      }
+    },
+    {
+      "day": 227,
+      "pop": 69,
+      "births": 0,
+      "deaths": 17,
+      "tech": 24,
+      "tribes": 4,
+      "roleKinds": 7,
+      "roleCounts": {
+        "0": 24,
+        "1": 23,
+        "2": 16,
+        "3": 2,
+        "5": 1,
+        "7": 2,
+        "8": 1
+      },
+      "treasury": 41.9,
+      "metal": 5.3,
+      "metalTools": 9,
+      "tribalFood": 0,
+      "prices": {
+        "food": 2.04,
+        "wood": 1.92,
+        "tools": 5.04
+      },
+      "staple": 2.04,
+      "firmCount": 10,
+      "sectors": {
+        "wood": 2,
+        "food": 6,
+        "tools": 2
+      },
+      "firmProfit": {
+        "wood": -0.013224600689920499,
+        "food": -0.11672074591057048,
+        "tools": -0.009310864500000002
+      },
+      "tradeCount": 704,
+      "tradeFlows": {},
+      "dealFound": 8,
+      "dealDone": 4,
+      "tradeGoodSeen": {
+        "wood": 8
+      },
+      "exports": 0,
+      "imports": 0,
+      "miss": {
+        "f": 0,
+        "e": 0
+      },
+      "famReady": {
+        "single": 6,
+        "ageMismatch": 8,
+        "separate": 1,
+        "interval": 0,
+        "limit": 0,
+        "beds": 0,
+        "needs": 3,
+        "ready": 2,
+        "waiting": 6,
+        "due": 0,
+        "overdue": 0
+      }
+    },
+    {
+      "day": 327,
+      "pop": 72,
+      "births": 1,
+      "deaths": 21,
+      "tech": 25,
+      "tribes": 4,
+      "roleKinds": 7,
+      "roleCounts": {
+        "0": 29,
+        "1": 21,
+        "2": 15,
+        "3": 1,
+        "5": 1,
+        "7": 3,
+        "8": 2
+      },
+      "treasury": 25.3,
+      "metal": 17,
+      "metalTools": 10,
+      "tribalFood": 0,
+      "prices": {
+        "food": 2.77,
+        "wood": 1.94,
+        "tools": 6.13
+      },
+      "staple": 2.77,
+      "firmCount": 9,
+      "sectors": {
+        "food": 5,
+        "wood": 1,
+        "tools": 3
+      },
+      "firmProfit": {
+        "food": -3.5470052421381686,
+        "wood": -4.4,
+        "tools": 0
+      },
+      "tradeCount": 1192,
+      "tradeFlows": {},
+      "dealFound": 48,
+      "dealDone": 24,
+      "tradeGoodSeen": {
+        "wood": 48
+      },
+      "exports": 0,
+      "imports": 0,
+      "miss": {
+        "f": 0,
+        "e": 0
+      },
+      "famReady": {
+        "single": 5,
+        "ageMismatch": 8,
+        "separate": 1,
+        "interval": 1,
+        "limit": 0,
+        "beds": 0,
+        "needs": 4,
+        "ready": 1,
+        "waiting": 6,
+        "due": 0,
+        "overdue": 0
+      }
+    },
+    {
+      "day": 427,
+      "pop": 71,
+      "births": 3,
+      "deaths": 27,
+      "tech": 28,
+      "tribes": 4,
+      "roleKinds": 7,
+      "roleCounts": {
+        "0": 31,
+        "1": 19,
+        "2": 10,
+        "5": 4,
+        "6": 2,
+        "7": 3,
+        "8": 2
+      },
+      "treasury": 4.1,
+      "metal": 19.5,
+      "metalTools": 9,
+      "tribalFood": 0,
+      "prices": {
+        "food": 1.95,
+        "wood": 2.25,
+        "tools": 6.97
+      },
+      "staple": 1.95,
+      "firmCount": 9,
+      "sectors": {
+        "wood": 2,
+        "food": 6,
+        "tools": 1
+      },
+      "firmProfit": {
+        "wood": 1.24,
+        "food": 21.693502115774464,
+        "tools": -0.033712487315974496
+      },
+      "tradeCount": 1669,
+      "tradeFlows": {},
+      "dealFound": 64,
+      "dealDone": 32,
+      "tradeGoodSeen": {
+        "wood": 64
+      },
+      "exports": 0,
+      "imports": 0,
+      "miss": {
+        "f": 0,
+        "e": 0
+      },
+      "famReady": {
+        "single": 4,
+        "ageMismatch": 6,
+        "separate": 2,
+        "interval": 2,
+        "limit": 0,
+        "beds": 0,
+        "needs": 5,
+        "ready": 0,
+        "waiting": 5,
+        "due": 0,
+        "overdue": 0
+      }
+    },
+    {
+      "day": 527,
+      "pop": 73,
+      "births": 5,
+      "deaths": 33,
+      "tech": 30,
+      "tribes": 4,
+      "roleKinds": 9,
+      "roleCounts": {
+        "0": 34,
+        "1": 18,
+        "2": 6,
+        "3": 1,
+        "4": 1,
+        "5": 6,
+        "6": 2,
+        "7": 3,
+        "8": 2
+      },
+      "treasury": 8.3,
+      "metal": 20.3,
+      "metalTools": 9,
+      "tribalFood": 0,
+      "prices": {
+        "food": 1.89,
+        "wood": 2.45,
+        "tools": 8.13
+      },
+      "staple": 1.89,
+      "firmCount": 12,
+      "sectors": {
+        "food": 7,
+        "wood": 3,
+        "tools": 2
+      },
+      "firmProfit": {
+        "food": 25.176226906372214,
+        "wood": 0,
+        "tools": 0
+      },
+      "tradeCount": 2107,
+      "tradeFlows": {},
+      "dealFound": 78,
+      "dealDone": 39,
+      "tradeGoodSeen": {
+        "wood": 78
+      },
+      "exports": 0,
+      "imports": 0,
+      "miss": {
+        "f": 0,
+        "e": 0
+      },
+      "famReady": {
+        "single": 3,
+        "ageMismatch": 6,
+        "separate": 4,
+        "interval": 3,
+        "limit": 0,
+        "beds": 2,
+        "needs": 1,
+        "ready": 1,
+        "waiting": 3,
+        "due": 0,
+        "overdue": 0
+      }
+    }
+  ],
+  "errors": [],
+  "wall": 124.6
+}

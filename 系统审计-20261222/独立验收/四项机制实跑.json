@@ -1,0 +1,22 @@
+{
+  "tests/food_access183.py": {
+    "exit": 0,
+    "stdout": "{\"baseline\": false, \"checks\": [\"river bank found\", \"fish option is available in isolation\", \"real urgent route catches fish\", \"actual habitat stock transferred only once\", \"no second catch in a day\", \"minimum age retained\", \"walkable pair found\", \"not an onsite sale before physical arrival\", \"real urgent route walks to the affordable shop\", \"food and cash transfer exactly once\", \"no shipment or duplicate credit\", \"no purchase without budget\", \"no purchase in transit\", \"no purchase without inventory\", \"no long distance transfer\"], \"errors\": []}\n",
+    "stderr": ""
+  },
+  "tests/education_feedback.py": {
+    "exit": 0,
+    "stdout": "AFTER [\"unconverted council candidate only\", \"foreign council ineligible\", \"built annex eligible for class\", \"annex not college or second project\", \"no teacher no exam\", \"under age no exam\", \"zero units no exam\", \"number of units cannot substitute for topic mastery\", \"junior standard paper -> senior without author\", \"senior standard -> college eligibility not diploma\", \"real credential enters eligible civil research\", \"same-field actual harvest with vs without irrigation 178 -> 194\", \"manual mode waits until custom exam\", \"custom replaces standard\"]\n",
+    "stderr": ""
+  },
+  "tests/population_causal_audit.py": {
+    "exit": 0,
+    "stdout": "BOUNDARY {\"checks\": 78, \"calendarBirthEligibility\": 2880, \"earliestCompletedParenthood\": 3150}\n",
+    "stderr": ""
+  },
+  "tests/accept_water_fiscal210.py": {
+    "exit": 0,
+    "stdout": "{\"seed\": 2027, \"variant\": \"baseline\", \"day\": 2, \"people\": 80, \"births\": 0, \"deaths\": 0, \"incoming\": 0, \"treasury\": [0, 0, 0], \"water\": 0, \"waste\": 0, \"sewage\": 0, \"track\": {\"fees\": 0, \"services\": 0, \"nominal\": 0, \"waived\": 0, \"metered\": 0, \"below\": 0, \"townDays\": 0, \"treasurySum\": 0}}\n{\"seed\": 2027, \"variant\": \"repaired\", \"day\": 2, \"people\": 80, \"births\": 0, \"deaths\": 0, \"incoming\": 0, \"treasury\": [0, 0, 0], \"water\": 0, \"waste\": 0, \"sewage\": 0, \"track\": {\"fees\": 0, \"services\": 0, \"nominal\": 0, \"waived\": 0, \"metered\": 0, \"below\": 0, \"townDays\": 0, \"treasurySum\": 0}}\nFIXTURE {\"nominal\": 4.2, \"paid\": 0.7800000000000001, \"waived\": 3.42, \"homes\": 7, \"other\": 0}\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "source": "真实封存D1830，原世界与原游戏未修改",
+  "snapshot_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "manifest_sha256": "110909e36515a41a166d9071579e8ddf687d9de6e89b713ee691b71fa8d8ae5c",
+  "candidate_sha256": "b4648f87d5ef48ccd795118e3eed235fbeecd9da486d02e5abf258369b92e2bf",
+  "rows": {
+    "naturalBallot": {
+      "day": 1830,
+      "mode": "naturalBallot",
+      "checks": [
+        "real wafer is proposed from a surviving station",
+        "actual lawful path has 23 edges; ordinary feeder impossible",
+        "cannot draw from foreign land",
+        "existing real eligible builder on record",
+        "real council accepts novel project and cost",
+        "cannot fund before the vote",
+        "native electorate voted"
+      ],
+      "snapshotOpen": "roadWiden",
+      "ballot": {
+        "phase": "funding",
+        "yes": 102,
+        "all": 135,
+        "supporters": 64
+      },
+      "unlocked": true,
+      "stage": {
+        "sources": [
+          {
+            "who": 168,
+            "amount": 0.3748653162584276,
+            "left": 0.3748653162584276
+          },
+          {
+            "who": 239,
+            "amount": 0.9010838647130335,
+            "left": 0.9010838647130335
+          },
+          {
+            "who": 249,
+            "amount": 0.12405081902853898,
+            "left": 0.12405081902853898
+          }
+        ],
+        "lifetime": {
+          "168": 0.3748653162584276,
+          "239": 0.9010838647130335,
+          "249": 0.12405081902853898
+        },
+        "stages": [],
+        "fundingDay": 1833,
+        "begun": true
+      },
+      "escrow": {
+        "money": 1.4000000000000001,
+        "wood": 1,
+        "metal": 0.25,
+        "wire": 1,
+        "food": 0
+      },
+      "project": {
+        "kind": "utility10",
+        "utility": {
+          "type": "fieldCable215",
+          "x": 132,
+          "y": 57,
+          "from": 223,
+          "to": 225,
+          "path": [
+            10490,
+            10491,
+            10492,
+            10493,
+            10494,
+            10495,
+            10303,
+            10304,
+            10112,
+            9920,
+            9921,
+            9922,
+            9730,
+            9731,
+            9732,
+            9733,
+            9925,
+            10117,
+            10309,
+            10501,
+            10693,
+            10885,
+            11077,
+            11076
+          ]
+        },
+        "money": 8.4,
+        "wood": 6,
+        "labor": 6,
+        "food": 0,
+        "why": "实体配电支线 223→225，23格、6段；每段消耗1电缆、1木、0.25金属及实名工薪，未验收不送电。",
+        "score": 6.2
+      },
+      "stockCashBeforeAllocation": 0,
+      "note": "Forced proposal slot and voting date in this disposable clone; original people, ballots, budgets and wages. Not a naturally chosen proposal."
+    },
+    "refund": {
+      "mode": "refund",
+      "checks": [
+        "real wafer is proposed from a surviving station",
+        "actual lawful path has 23 edges; ordinary feeder impossible",
+        "cannot draw from foreign land",
+        "existing real eligible builder on record",
+        "real council accepts novel project and cost",
+        "cannot fund before the vote",
+        "native electorate voted",
+        "existing cash rather than money creation supplies the controlled matched budget",
+        "protected treasury cannot pay next wage",
+        "observable consenting household exists",
+        "only the actual recorded supporter contributes under protected floor",
+        "unspent private cash returns to original supporter",
+        "unspent material returned with no completed line"
+      ],
+      "ballot": {
+        "phase": "funding",
+        "yes": 102,
+        "all": 135,
+        "supporters": 64
+      },
+      "refund": 0
+    },
+    "build": {
+      "mode": "build",
+      "checks": [
+        "real wafer is proposed from a surviving station",
+        "actual lawful path has 23 edges; ordinary feeder impossible",
+        "cannot draw from foreign land",
+        "existing real eligible builder on record",
+        "real council accepts novel project and cost",
+        "cannot fund before the vote",
+        "native electorate voted",
+        "existing cash rather than money creation supplies the controlled matched budget",
+        "protected treasury cannot pay next wage",
+        "wages in escrow, no wire => no shovel or power",
+        "next installment funded without paying full budget 0",
+        "offsite shift does not pay or complete 0",
+        "real onsite paid stage 0",
+        "no second wage for the same person/day 0",
+        "incomplete cable cannot energize anything 0",
+        "next installment funded without paying full budget 1",
+        "offsite shift does not pay or complete 1",
+        "real onsite paid stage 1",
+        "no second wage for the same person/day 1",
+        "incomplete cable cannot energize anything 1",
+        "next installment funded without paying full budget 2",
+        "offsite shift does not pay or complete 2",
+        "real onsite paid stage 2",
+        "no second wage for the same person/day 2",
+        "incomplete cable cannot energize anything 2",
+        "next installment funded without paying full budget 3",
+        "offsite shift does not pay or complete 3",
+        "real onsite paid stage 3",
+        "no second wage for the same person/day 3",
+        "incomplete cable cannot energize anything 3",
+        "next installment funded without paying full budget 4",
+        "offsite shift does not pay or complete 4",
+        "real onsite paid stage 4",
+        "no second wage for the same person/day 4",
+        "incomplete cable cannot energize anything 4",
+        "next installment funded without paying full budget 5",
+        "offsite shift does not pay or complete 5",
+        "real onsite paid stage 5",
+        "no second wage for the same person/day 5",
+        "signed contractor receipts commission a real nonteleport cable",
+        "total cash held by participants and escrow balances",
+        "six paid wages and full materials obey conservation",
+        "real commissioned route is exactly 23; unrelated distance thresholds unchanged",
+        "broken ownership interrupts physical cable",
+        "commissioning a cable without signed grid operator delivers no usable feeder",
+        "real waterwheel + staffed connected station funds live wafer feeder",
+        "new physical cable yields genuine eligible silicon job"
+      ],
+      "ballot": {
+        "phase": "funding",
+        "yes": 102,
+        "all": 135,
+        "supporters": 64
+      },
+      "originalCash": 4.394975045197677,
+      "controlledTransfer": 12.405024964802319,
+      "stagePayments": [
+        {
+          "day": 1834,
+          "site": 10494,
+          "treasury": 8.400000010000001,
+          "escrow": 0,
+          "pay": 1.4000000000000001
+        },
+        {
+          "day": 1835,
+          "site": 10112,
+          "treasury": 8.400000010000001,
+          "escrow": 0,
+          "pay": 1.4000000000000001
+        },
+        {
+          "day": 1836,
+          "site": 9730,
+          "treasury": 8.400000010000001,
+          "escrow": 0,
+          "pay": 1.4000000000000004
+        },
+        {
+          "day": 1837,
+          "site": 9925,
+          "treasury": 8.400000010000001,
+          "escrow": 0,
+          "pay": 1.4000000000000004
+        },
+        {
+          "day": 1838,
+          "site": 10693,
+          "treasury": 8.400000010000001,
+          "escrow": 0,
+          "pay": 1.4000000000000004
+        },
+        {
+          "day": 1839,
+          "site": 11076,
+          "treasury": 8.400000010000001,
+          "escrow": 0,
+          "pay": 1.3999999999999995
+        }
+      ],
+      "cost": {
+        "wages": 8.4,
+        "wood": 6,
+        "metal": 1.5,
+        "wire": 6
+      },
+      "cable": {
+        "from": 223,
+        "to": 225,
+        "path": [
+          10490,
+          10491,
+          10492,
+          10493,
+          10494,
+          10495,
+          10303,
+          10304,
+          10112,
+          9920,
+          9921,
+          9922,
+          9730,
+          9731,
+          9732,
+          9733,
+          9925,
+          10117,
+          10309,
+          10501,
+          10693,
+          10885,
+          11077,
+          11076
+        ],
+        "length": 23,
+        "capacityPerDay": 2
+      },
+      "measured": {
+        "generated": 7.141679999999999,
+        "ordinary": 6.141679999999999,
+        "industrial": 1,
+        "own": true,
+        "feeder": {
+          "from": 223,
+          "to": 225,
+          "key": "wafer",
+          "live": true
+        },
+        "industryMaterial": 0,
+        "funding": null
+      },
+      "note": "Forced vote and moved a real eligible builder to each site, transferred existing household money in finite installments; no minting or gifts. Conditional engineering proof, not spontaneous construction."
+    },
+    "station": {
+      "checks": [
+        "real legal site, known power and generator/occupied home catchment",
+        "existing real eligible worker",
+        "existing substation proposal accepts staged path",
+        "actual finite contributor",
+        "cannot afford whole station when actual stage starts 0",
+        "onsite station shift 0",
+        "incomplete station not a functioning asset 0",
+        "cannot afford whole station when actual stage starts 1",
+        "onsite station shift 1",
+        "incomplete station not a functioning asset 1",
+        "cannot afford whole station when actual stage starts 2",
+        "onsite station shift 2",
+        "incomplete station not a functioning asset 2",
+        "cannot afford whole station when actual stage starts 3",
+        "onsite station shift 3",
+        "incomplete station not a functioning asset 3",
+        "cannot afford whole station when actual stage starts 4",
+        "onsite station shift 4",
+        "incomplete station not a functioning asset 4",
+        "cannot afford whole station when actual stage starts 5",
+        "onsite station shift 5",
+        "six funded construction phases commission real full-capacity station",
+        "exact 13 paid wages and eight physical wood; no cash minted",
+        "building acceptance does not assign free operator or deliver electricity"
+      ],
+      "id": 236,
+      "town": 4,
+      "actualStageFunding": [
+        {
+          "day": 1831,
+          "cash": 16.16666667666667,
+          "freeAfter": 1.000000260376055e-08,
+          "wood": 1,
+          "paid": 2.1666666666666665
+        },
+        {
+          "day": 1832,
+          "cash": 16.16666667666667,
+          "freeAfter": 1.0000000100000026,
+          "wood": 1,
+          "paid": 2.1666666666666665
+        },
+        {
+          "day": 1833,
+          "cash": 16.16666667666667,
+          "freeAfter": 1.0000000100000026,
+          "wood": 2,
+          "paid": 2.1666666666666665
+        },
+        {
+          "day": 1834,
+          "cash": 16.16666667666667,
+          "freeAfter": 1.0000000100000026,
+          "wood": 1,
+          "paid": 2.1666666666666665
+        },
+        {
+          "day": 1835,
+          "cash": 16.16666667666667,
+          "freeAfter": 1.0000000100000026,
+          "wood": 1,
+          "paid": 2.1666666666666665
+        },
+        {
+          "day": 1836,
+          "cash": 16.16666667666667,
+          "freeAfter": 9.500000010000003,
+          "wood": 2,
+          "paid": 2.1666666666666665
+        }
+      ],
+      "transferred": 26.3595595469133,
+      "stationCapacity": 18,
+      "baselineStock": 30.467502021123885,
+      "operator": null,
+      "note": "Synthetic 2/3 approved project hold and worker placement. Budget refreshed only from an existing private wallet after each phase; no money/material minted. Real commissioning only, not a naturally financed station."
+    }
+  },
+  "errors": []
+}

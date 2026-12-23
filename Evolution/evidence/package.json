@@ -1,0 +1,13 @@
+{
+  "file": "MiniCivilization-I-Windows.zip",
+  "bytes": 14100873,
+  "filesVerified": 353,
+  "sha256": "39b729dac00499f15861a41ea5a42c6d47f341542b8bea8caee25b4ca3dcd10e",
+  "webBundle": "301db6cab0e69af51ef34864e58eccc6b09ffeae0b05d01eaebd0962a46bcecc",
+  "extractedSmoke": {
+    "day": 3,
+    "phase": "settled",
+    "pop": 80,
+    "open": true
+  }
+}

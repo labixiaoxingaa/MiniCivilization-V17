@@ -1,0 +1,34 @@
+'use strict';
+// Attach after the verified wholeHouseLease217 module. Same owner's choice score; only the shorter real itinerary changes.
+const deskOrig218=homeRoomChoices26;
+function deskBook218(){return economy.leaseDesk218??={cases:{},serial:0,submitted:0,witnessed:0,inspected:0,events:[]};}
+function deskLog218(k,c,x={}){const b=deskBook218();b.events.unshift({day,type:k,case:c.id,town:c.town,home:c.home,owner:c.owner,clerk:c.clerk,...x});if(b.events.length>72)b.events.length=72;}
+function deskTown218(t){const b=t&&stateOffice23(t);return b?.type==='council'&&t.knowledge.includes('census')&&t.knowledge.includes('law')&&cellTribe(cellAt(b.x,b.y))?.id===t.id?b:null;}
+function deskPost218(t,q){const o=t?.officers?.find(z=>z.id===q?.id&&['财政','工务'].includes(z.title)&&z.funded&&z.from144<=day&&z.termEnd144>=day&&z.lastService144>=day-1&&z.lastService144<=day);return o&&q?.alive&&q.tribeId===t.id&&q.health>=50&&!q.hunger&&q.food>=1.5&&q.energy>=.22&&!q.transit10&&!q.urbanMove&&!lineageInTransit(q)&&!publicDutyOf156(q)&&!campaignAssignment(q)?o:null;}
+function deskAt218(p,b){return !!p&&!!b&&homeRoomSite26(p,b);}
+function deskVenue218(t,q){if(!deskTown218(t))return null;const id=cellAt(q.x,q.y)?.building;const b=id&&buildingById182(id);if(!b||cellTribe(cellAt(b.x,b.y))?.id!==t.id||!deskAt218(q,b))return null;
+ // The designated council is the office; a real clerk may also receive the owner face-to-face at a local public school, academy or market.
+ return b.id===deskTown218(t).id||['academy','school','market'].includes(b.type)?b:null;}
+function deskNear218(a,b,v){return deskAt218(a,v)&&deskAt218(b,v)&&dist(a,b)<=2&&transportLocalReachable(a,b,3);}
+function deskPending218(c){return !!c&&['submitted','witnessed'].includes(c.phase)&&day<=c.until;}
+function deskBusy218(id){return Object.values(economy.leaseDesk218?.cases||{}).some(c=>deskPending218(c)&&[c.owner,c.clerk].includes(id));}
+function deskValid218(c){const t=tribes.find(t=>t.id===c.town),h=lineageDwelling(c.home),p=registry.get(c.owner),q=registry.get(c.clerk),o=deskPost218(t,q);return deskPending218(c)&&deskTown218(t)?.id===c.office&&o?.title===c.post&&o.from144===c.term&&p?.id!==q.id&&rentTitle217(h)===p&&rentEmpty217(t,h,p)&&rentService217(t,h)&&!rentLocked217(h)&&!(economy.rental217?.offers?.[h.id]?.until>=day);}
+function deskOptions218(p){const t=tribeOf(p),office=deskTown218(t);if(!office||!rentDuty217(p)||deskBusy218(p.id))return [];const rows=[];
+ for(const h of rentOwn217(p).filter(b=>rentProspect217(p,t,b))){const direct=urbanRoadWalk(p,h);if(direct<=2)continue;for(const o of t.officers||[]){const q=registry.get(o.id);if(!q||q===p||deskBusy218(q.id)||!deskPost218(t,q))continue;const v=deskVenue218(t,q);if(!v)continue;const steps=urbanRoadWalk(p,q);if(steps>10||steps>=direct||!Number.isFinite(urbanRoadWalk(q,h))||urbanRoadWalk(q,h)>28)continue;rows.push({h,t,office,p,q,v,o,steps,direct});}}
+ return rows.sort((a,b)=>a.steps-b.steps||a.direct-b.direct||a.h.id-b.h.id||a.q.id-b.q.id);}
+function deskSubmit218(x){const {p,h,q,t}=x;const opts=deskOptions218(p);const z=opts.find(z=>z.h===h&&z.q===q&&z.v===x.v);if(!z)return false;
+ if(!deskNear218(p,q,z.v)){moveToward(p,q.x,q.y,3,'walk');p.last='步行面见本地已任命办事员';if(!deskNear218(p,q,z.v))return false;}
+ const B=deskBook218(),c={id:++B.serial,town:t.id,home:h.id,owner:p.id,clerk:q.id,post:z.o.title,term:z.o.from144,office:z.office.id,venue:z.v.id,phase:'submitted',filed:day,until:day+2,ownerX:p.x,ownerY:p.y,clerkX:q.x,clerkY:q.y};
+ B.cases[c.home]=c;B.submitted++;deskLog218('业主与本人面交委托，待核签',c,{venue:z.v.id});p.last='在办事员面前提交空院勘验委托';return true;}
+function deskClerk218(q,c){if(q?.id!==c.clerk||!deskValid218(c)||q.leaseDeskAction218===day)return false;const t=tribeOf(q),p=registry.get(c.owner),v=buildingById182(c.venue),h=lineageDwelling(c.home),o=deskPost218(t,q),B=deskBook218();
+ if(c.phase==='submitted'){if(!rentDuty217(p)||!deskNear218(p,q,v))return false;c.phase='witnessed';c.witnessed=day;c.until=day+36;q.leaseDeskAction218=day;B.witnessed++;deskLog218('办事员本人核验双方在场与权证',c,{venue:v.id,paidDuty:o.lastService144,clerkX:q.x,clerkY:q.y,ownerX:p.x,ownerY:p.y});q.last='当面核验业主本人及产权簿';return true;}
+ if(!deskAt218(q,h)){const x=q.x,y=q.y;moveToward(q,h.x,h.y,3,'walk');if(q.x!==x||q.y!==y)c.lastTravel=day;q.last='步行前往受托的空院实勘';if(!deskAt218(q,h))return false;}
+ if(!deskValid218(c)||c.phase!=='witnessed'||!deskAt218(q,h))return false;const L=rentBook217();L.offers[h.id]={owner:p.id,town:t.id,home:h.id,day,until:day+72,fee:.6,mode:'实名现场委托',clerk:q.id,powerOfAttorney:c.id,x:q.x,y:q.y};L.signs++;c.phase='listed';c.inspected=day;c.inspectX=q.x;c.inspectY=q.y;q.leaseDeskAction218=day;B.inspected++;deskLog218('本人到院实勘、凭业主原件登记生效',c,{paidDuty:o.lastService144,x:q.x,y:q.y});rentLog217('办事员持双方实名在场委托到院登记',{home:h.id,owner:p.id,clerk:q.id,case:c.id,town:t.id});q.last='完成受托空院的现场验房并登记';return true;}
+function deskWithdraw218(p,c){if(!p?.alive||p.id!==c?.owner||!deskPending218(c))return false;c.phase='withdrawn';c.withdrawn=day;deskLog218('业主本人撤回未登记委托',c);return true;}
+homeRoomChoices26=function(p,choices){deskOrig218(p,choices);const yours=Object.values(economy.leaseDesk218?.cases||{}).find(c=>deskPending218(c)&&c.owner===p.id);if(yours&&(!rentLocal217(tribeOf(p),p)||!rentEmpty217(tribes.find(t=>t.id===yours.town),lineageDwelling(yours.home),p)))choices.push({name:'撤回不再适用的住房委托',score:8.1+Math.min(1,p.ambition),fixedScore:true,reason:'当事人撤回；不改变任何实际居住或租金',perform:()=>deskWithdraw218(p,yours)});const c=Object.values(economy.leaseDesk218?.cases||{}).find(x=>deskPending218(x)&&x.clerk===p.id);
+ if(c&&deskValid218(c)&&p.leaseDeskAction218!==day&&(c.phase!=='submitted'||deskNear218(registry.get(c.owner),p,buildingById182(c.venue))))choices.push({name:'受理实名住宅委托',score:8.1+Math.min(1,p.ambition),fixedScore:true,reason:'本人核验面对面委托，必须亲到合法空院才能登记',perform:()=>deskClerk218(p,c)});
+ // No new landlord motivation or higher score: substitute a strictly shorter personally witnessed path only when the existing voluntary landlord action was offered.
+ const own=choices.find(z=>z.name==='空院勘验出租');if(!own)return;
+ if(deskBusy218(p.id)){choices.splice(choices.indexOf(own),1);return;}
+ const z=deskOptions218(p)[0];if(!z)return;own.name='面交空院勘验委托';own.reason='亲自到本地办事员面前申请；不免实勘，不替业主签字';own.perform=()=>deskSubmit218(z);};
+function leaseDeskReport218(){const a=economy.leaseDesk218||{},l=economy.rental217||{},b=economy.externalMigration27;return {day,world:people.length,births,deaths,arrivalsAll:b.people,submitted:a.submitted||0,witnessed:a.witnessed||0,signed:a.inspected||0,arrived:Object.values(l.leases||{}).filter(v=>l.offers?.[v.home]?.powerOfAttorney).length,events:a.events||[],cases:a.cases||{},rentPaidAllNew:l.paid||0};}

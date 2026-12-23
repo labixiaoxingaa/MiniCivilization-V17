@@ -1,0 +1,15 @@
+{
+  "file": "MiniCivilization-I-Windows-122.zip",
+  "bytes": 14111435,
+  "filesVerified": 354,
+  "sha256": "a3d9e0cf9975d0aa5d0a1039c381c8a65824a8c6c0642a05973f5b34700ccee1",
+  "webFiles": 122,
+  "webBundle": "cd302e956e898f0ad6a791bc973366b66fb84337ce0e6ecc6e12a01d97d3487a",
+  "extractedSmoke": {
+    "day": 3,
+    "phase": "settled",
+    "pop": 80,
+    "open": true
+  },
+  "note": "Post-merge 122-file worktree; pre-merge 121-file evidence chain left intact."
+}

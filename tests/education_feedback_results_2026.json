@@ -1,0 +1,121 @@
+{
+  "scope": "Education causal acceptance, integration-in-progress snapshot. This is not a frozen final whole-project comparison.",
+  "seed": 2026,
+  "initial": 80,
+  "size": 96,
+  "origin": "wild",
+  "sim_days": 1080,
+  "script": "tests/education_feedback.py --natural-days 1080 --seed 2026",
+  "natural": [
+    {
+      "day": 1,
+      "pop": 80,
+      "towns": 3,
+      "edu": 0,
+      "project": 0,
+      "records": 0,
+      "seats": 0,
+      "graduates": {},
+      "exams": {},
+      "research_calls": 0,
+      "boosted": 0
+    },
+    {
+      "day": 30,
+      "pop": 80,
+      "towns": 4,
+      "edu": 0,
+      "project": 0,
+      "records": 0,
+      "seats": 0,
+      "graduates": {},
+      "exams": {},
+      "research_calls": 84,
+      "boosted": 0
+    },
+    {
+      "day": 90,
+      "pop": 80,
+      "towns": 4,
+      "edu": 1,
+      "project": 38,
+      "records": 1,
+      "seats": 26,
+      "graduates": {},
+      "exams": {},
+      "research_calls": 320,
+      "boosted": 0
+    },
+    {
+      "day": 180,
+      "pop": 83,
+      "towns": 4,
+      "edu": 3,
+      "project": 62,
+      "records": 10,
+      "seats": 137,
+      "graduates": {},
+      "exams": {},
+      "research_calls": 707,
+      "boosted": 0
+    },
+    {
+      "day": 365,
+      "pop": 100,
+      "towns": 4,
+      "edu": 4,
+      "project": 88,
+      "records": 15,
+      "seats": 503,
+      "graduates": {
+        "primary": 4
+      },
+      "exams": {},
+      "research_calls": 1337,
+      "boosted": 0
+    },
+    {
+      "day": 1080,
+      "pop": 163,
+      "towns": 4,
+      "edu": 4,
+      "project": 89,
+      "records": 41,
+      "seats": 3970,
+      "graduates": {
+        "primary": 16,
+        "junior": 9
+      },
+      "exams": {
+        "junior": {
+          "sat": 9,
+          "passed": 9
+        }
+      },
+      "stages": {
+        "senior": 9,
+        "junior": 7,
+        "primary": 25
+      },
+      "research_calls": 7042,
+      "boosted": 257,
+      "boosted_by_degree": {
+        "primary": 5,
+        "junior": 252
+      },
+      "max_factor": 1.2
+    }
+  ],
+  "observations": "records and graduation counts cumulative; seats are completed learner-lesson attendances, not distinct learners. No free technology, money, papers or education used in natural run. Boost counts real calls with education/theory multiplier >1; not attributed crop output.",
+  "controls": {
+    "before": 3,
+    "after": 17,
+    "page_errors": 0,
+    "same_field_irrigation_flag": {
+      "without": 178,
+      "with": 194
+    },
+    "note": "fixture only; other same-field inputs held constant, not a macro yield measurement.",
+    "college_followup": "Three additional passing controlled checks: real academy, on-campus enrolment does not confer degree, eight actual attended lessons then assessment yields college degree."
+  }
+}

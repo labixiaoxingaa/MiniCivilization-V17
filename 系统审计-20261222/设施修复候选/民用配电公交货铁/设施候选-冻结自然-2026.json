@@ -1,0 +1,238 @@
+{
+  "baseline": false,
+  "fingerprint": "110909e36515a41a166d9071579e8ddf687d9de6e89b713ee691b71fa8d8ae5c",
+  "seed": 2026,
+  "snaps": [
+    {
+      "day": 100,
+      "pop": 80,
+      "infra": [
+        {
+          "town": 1,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 14,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 2,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 3,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 4,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 4,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        }
+      ],
+      "railTiles": 0,
+      "facilities": {
+        "townDays": 397,
+        "powerTech": 0,
+        "zeroGen": 0,
+        "noStation": 0,
+        "noStaff": 0,
+        "noConnectedSource": 0,
+        "noMeteredLoad": 0,
+        "delivering": 0,
+        "fullGen": 0,
+        "homeAndFirm": 0,
+        "industrialReserve": 0
+      },
+      "modes": [],
+      "bus": {
+        "confirmed": 0,
+        "boarded": 0,
+        "completed": 0
+      },
+      "freight": 0,
+      "errors": 0
+    },
+    {
+      "day": 300,
+      "pop": 97,
+      "infra": [
+        {
+          "town": 1,
+          "rail": false,
+          "source": 7.141679999999999,
+          "gridDemand": 17.75,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 2,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12.75,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 3,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 13.5,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 4,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 6.25,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        }
+      ],
+      "railTiles": 0,
+      "facilities": {
+        "townDays": 1197,
+        "powerTech": 77,
+        "zeroGen": 0,
+        "noStation": 77,
+        "noStaff": 0,
+        "noConnectedSource": 0,
+        "noMeteredLoad": 0,
+        "delivering": 0,
+        "fullGen": 432.23644800000017,
+        "homeAndFirm": 0,
+        "industrialReserve": 0
+      },
+      "modes": [
+        {
+          "mode": "bus",
+          "dormant": false,
+          "boarded": 0,
+          "done": 0,
+          "paid": 1.25,
+          "shifts": 0
+        }
+      ],
+      "bus": {
+        "confirmed": 0,
+        "boarded": 0,
+        "completed": 0
+      },
+      "freight": 0,
+      "errors": 0
+    },
+    {
+      "day": 600,
+      "pop": 141,
+      "infra": [
+        {
+          "town": 1,
+          "rail": true,
+          "source": 7.141679999999999,
+          "gridDemand": 21.75,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 2,
+          "rail": false,
+          "source": 7.141679999999999,
+          "gridDemand": 12.5,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 3,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 14.5,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 4,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 4.5,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        }
+      ],
+      "railTiles": 0,
+      "facilities": {
+        "townDays": 2397,
+        "powerTech": 903,
+        "zeroGen": 334,
+        "noStation": 183,
+        "noStaff": 351,
+        "noConnectedSource": 0,
+        "noMeteredLoad": 0,
+        "delivering": 35,
+        "fullGen": 3447.9749760000204,
+        "homeAndFirm": 213.39411199999998,
+        "industrialReserve": 1
+      },
+      "modes": [
+        {
+          "mode": "bus",
+          "dormant": false,
+          "boarded": 0,
+          "done": 0,
+          "paid": 21.25,
+          "shifts": 5
+        },
+        {
+          "mode": "bus",
+          "dormant": true,
+          "boarded": 0,
+          "done": 0,
+          "paid": 2.5,
+          "shifts": 2
+        }
+      ],
+      "bus": {
+        "confirmed": 5,
+        "boarded": 0,
+        "completed": 0
+      },
+      "freight": 0,
+      "errors": 0
+    }
+  ],
+  "errors": []
+}

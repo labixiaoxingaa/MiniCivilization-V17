@@ -1,0 +1,156 @@
+{
+  "H": {
+    "sourceSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+    "H": "9ab0ff0ab1fa03a9532782c26c160445d7f617e2f4f2a83bbe46db2cea3342e0",
+    "from": 2248,
+    "to": 2280,
+    "town": 2,
+    "supplierSite": 11260,
+    "receivingSite": 11247,
+    "note": "All physical domestic food shipments of this same firm site to this same treasury after the H inauguration date. Records both arrival-depart and weight × travel-days; same world and code except H. Does not prove fiscal profit.",
+    "modes": {
+      "cart": {
+        "tickets": 1,
+        "units": 2,
+        "unitDays": 6,
+        "ticketDays": 3,
+        "queuedDays": 0,
+        "loads": [
+          2
+        ],
+        "durations": [
+          3
+        ]
+      },
+      "train": {
+        "tickets": 21,
+        "units": 108,
+        "unitDays": 108,
+        "ticketDays": 21,
+        "queuedDays": 0,
+        "loads": [
+          8,
+          6,
+          2,
+          2,
+          2,
+          4,
+          4,
+          10,
+          6,
+          2,
+          2,
+          12,
+          8,
+          12,
+          8,
+          8,
+          2,
+          2,
+          2,
+          4,
+          2
+        ],
+        "durations": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "base": {
+    "sourceSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+    "H": null,
+    "from": 2248,
+    "to": 2280,
+    "town": 2,
+    "supplierSite": 11260,
+    "receivingSite": 11247,
+    "note": "All physical domestic food shipments of this same firm site to this same treasury after the H inauguration date. Records both arrival-depart and weight × travel-days; same world and code except H. Does not prove fiscal profit.",
+    "modes": {
+      "truck": {
+        "tickets": 5,
+        "units": 10,
+        "unitDays": 32,
+        "ticketDays": 16,
+        "queuedDays": 1,
+        "loads": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "durations": [
+          3,
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      "cart": {
+        "tickets": 16,
+        "units": 110,
+        "unitDays": 330,
+        "ticketDays": 48,
+        "queuedDays": 0,
+        "loads": [
+          6,
+          12,
+          2,
+          4,
+          8,
+          2,
+          8,
+          8,
+          12,
+          12,
+          2,
+          4,
+          10,
+          10,
+          4,
+          6
+        ],
+        "durations": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "profile": "F",
+  "results": {
+    "acuteFood": {
+      "ok": true,
+      "liveResult": [
+        "river bank found",
+        "fish option is available in isolation",
+        "real urgent route catches fish",
+        "actual habitat stock transferred only once",
+        "no second catch in a day",
+        "minimum age retained",
+        "walkable pair found",
+        "not an onsite sale before physical arrival",
+        "real urgent route walks to the affordable shop",
+        "food and cash transfer exactly once",
+        "no shipment or duplicate credit",
+        "no purchase without budget",
+        "no purchase in transit",
+        "no purchase without inventory",
+        "no long distance transfer"
+      ]
+    },
+    "education": {
+      "ok": true,
+      "liveResult": [
+        "unconverted council candidate only",
+        "foreign council ineligible",
+        "built annex eligible for class",
+        "annex not college or second project",
+        "no teacher no exam",
+        "under age no exam",
+        "zero units no exam",
+        "number of units cannot substitute for topic mastery",
+        "junior standard paper -> senior without author",
+        "senior standard -> college eligibility not diploma",
+        "real credential enters eligible civil research",
+        "same-field actual harvest with vs without irrigation 178 -> 194",
+        "valid university academy exists in isolated fixture",
+        "on-campus college registration does not grant diploma",
+        "eight real college lessons and assessment yield degree",
+        "manual mode waits until custom exam",
+        "custom replaces standard"
+      ]
+    },
+    "publicPipeline": {
+      "ok": true,
+      "liveResult": {
+        "target": 25,
+        "partialInTransit": 23.4,
+        "bought": 1,
+        "price": 1.85,
+        "oldShipmentReceived": 0,
+        "nominalDemandNotCredited": true
+      }
+    },
+    "corporateDispatch": {
+      "ok": true,
+      "liveResult": {
+        "oldBranch": false,
+        "town": 1,
+        "firm": 1,
+        "blocked": [
+          0,
+          0
+        ],
+        "depot": [
+          41,
+          34
+        ],
+        "route": [
+          41,
+          36
+        ],
+        "noRoute": {
+          "source": 8,
+          "atPayment": 0,
+          "wage": 0,
+          "firmSpend": 0,
+          "shifts": 0,
+          "orders": 0,
+          "dispatched": 0,
+          "blockedLogged": true
+        },
+        "sameSite": {
+          "source": 6,
+          "atPayment": 2,
+          "wage": 1.1,
+          "firmSpend": 1.1,
+          "shifts": 1,
+          "orders": 0,
+          "dispatched": 0,
+          "blockedLogged": false
+        },
+        "dispatchAndReceive": {
+          "source": 6,
+          "atPayment": 0,
+          "wage": 1.1,
+          "firmSpend": 1.1,
+          "shifts": 1,
+          "orders": 1,
+          "dispatched": 2,
+          "blockedLogged": false,
+          "atReceipt": 2,
+          "elapsed": 1,
+          "unloadedOnce": true
+        }
+      }
+    },
+    "passengerRail": {
+      "ok": true,
+      "liveResult": {
+        "fixture": "Controlled existing town, real map and production entry points. Demand, capital, jobs, technologies and directed labor are fixture inputs; no station, track, train or ticket is injected.",
+        "checks": [
+          "existing legal corridor found",
+          "starts with no rail and no passenger platforms",
+          "one observed day cannot justify stations",
+          "two dated observed commutes qualify a station proposal {\"rows\":[[3109,2634,3,2]],\"offer\":{\"kind\":\"transit10\",\"wood\":8,\"money\":8,\"labor\":6,\"line\":{\"a\":3109,\"b\":2634,\"mode\":\"platformWork211\",\"builds\":[{\"stop\":3109,\"type\":\"passengerStop211\",\"x\":36,\"y\":32},{\"stop\":2634,\"type\":\"passengerStop211\",\"x\":42,\"y\":28}],\"people\":3,\"asOf\":72,\"journeys\":[\"commute:32:71\",\"commute:50:71\",\"commute:51:71\",\"commute:32:72\",\"commute:50:72\",\"commute:51:72\"]},\"why\":\"近21日多日实名通勤；有 3 名在职乘客按预计票价与步行接驳可节时。申请公建 2 座客站；未铺轨、未开行。\"},\"preview\":[{\"path\":[3109,3110,3111,3015,2919,2823,2824,2825,2729,2633,2634],\"fit\":{\"covered\":3,\"willing\":3,\"unaffordable\":0,\"notFaster\":0,\"needsFood\":0},\"asOf\":72,\"demand\":[\"commute:32:71\",\"commute:50:71\",\"commute:51:71\",\"commute:32:72\",\"commute:50:72\",\"commute:51:72\"]}]}",
+          "two distinct legal station plots",
+          "road track tile cannot double as station land",
+          "zero-cost fabricated station offer rejected",
+          "no public cash => no platform proposal",
+          "station real public proposal",
+          "station voted {\"yes\":28,\"all\":28,\"people\":28,\"votersFor\":28}",
+          "station funded from inventory",
+          "station escrow debits",
+          "station workers actually paid {\"used\":6,\"tries\":8,\"labor\":6,\"worker\":12,\"at\":[42,27],\"target\":2634}",
+          "station formally closed",
+          "two commissioned identities",
+          "passenger stations are not freight hubs",
+          "stations are not tracks and not a train",
+          "real worker available to build track",
+          "no metal => no rail works",
+          "first-track authorised on passenger certificates",
+          "complete continuous greenfield rail {\"stage\":{\"day\":104,\"stage\":\"两端实际轨道已接通，列车经营另验\",\"note\":null},\"worker\":false,\"at\":2634}",
+          "metal and individual rail wages reconcile",
+          "connected rail not yet a passenger service",
+          "separate train operating project {\"kind\":\"transit10\",\"wood\":12,\"money\":20,\"labor\":8,\"line\":{\"a\":3109,\"b\":2634,\"mode\":\"train\",\"people\":3},\"why\":\"近期真实通勤记录中 3 人能从这条线路节省时间并负担票价；拟开办往返客运（不是已登车人数）\"}",
+          "train real public proposal",
+          "train voted {\"yes\":28,\"all\":28,\"people\":28,\"votersFor\":28}",
+          "train funded from inventory",
+          "train escrow debits",
+          "train workers actually paid {\"used\":8,\"tries\":10,\"labor\":8,\"worker\":12,\"at\":[42,27],\"target\":2634}",
+          "train formally closed",
+          "new line has zero fabricated riders",
+          "first queuing without driver",
+          "absent driver means no ride and no fare",
+          "real rider queues",
+          "physical passenger arrived {\"line\":\"到达终点\",\"boarded\":1,\"completed\":1,\"driver\":21,\"career\":\"transit\",\"fares\":0.45,\"waiting\":{\"32\":{\"id\":32,\"stop\":3109,\"target\":2634,\"final\":2634,\"firm\":99001,\"day\":119,\"first\":118}}}",
+          "fare, driver wages and town treasury balance",
+          "destroyed registration suspends service without inventing trips"
+        ],
+        "openingDay": 70,
+        "stops": [
+          3109,
+          2634
+        ],
+        "town": 1,
+        "platformProject": {
+          "id": 11,
+          "wood": 8,
+          "paid": 8,
+          "labor": 6,
+          "workers": {
+            "12": 6
+          }
+        },
+        "track": {
+          "newTiles": 11,
+          "wood": 11,
+          "metal": 5.5,
+          "wages": 8.8,
+          "evidence": 11,
+          "terminals": [
+            "passenger:23",
+            "passenger:24"
+          ]
+        },
+        "trainProject": {
+          "id": 12,
+          "wood": 12,
+          "paid": 20,
+          "labor": 8,
+          "workers": {
+            "12": 8
+          }
+        },
+        "passenger": {
+          "boarded": 1,
+          "arrived": 1,
+          "fare": 0.45,
+          "driverWages": 1.8,
+          "stop": 2634
+        },
+        "budgets": {
+          "woodUsed": 31,
+          "metalUsed": 5.5,
+          "cashChange": -38.150000000000034
+        },
+        "line": "pt1",
+        "reload": {
+          "day": 120,
+          "ids": [
+            "passenger:23",
+            "passenger:24"
+          ],
+          "completed": 1,
+          "fares": 0.45
+        }
+      }
+    },
+    "civicGridBusFreight": {
+      "ok": true,
+      "liveResult": {
+        "checks": [
+          "old placement accepts legal land without a generator",
+          "house requiring real power exists",
+          "new placement rejects generatorless catchment",
+          "real waterwheel site built in controlled catchment",
+          "eligible feeder with source and load is offered",
+          "eligible feeder reaches real source",
+          "eligible feeder reaches occupied home",
+          "real commissioned distribution building",
+          "unattended present source cannot deliver",
+          "same-day operator paid only once",
+          "metered end-load receives physically generated power",
+          "isolated flat test region found",
+          "two real industrial premises",
+          "road plan exists",
+          "physically valid initial untracked corridor {\"x0\":3,\"y0\":3,\"path\":[291,292,293,294,295,296,297,298,299],\"exp\":[291,292,293,294,295,296,297,298,299,300,301,302,303,304,305],\"checks\":[[291,true,null,1,1],[292,true,null,1,1],[293,true,null,1,1],[294,true,null,1,1],[295,true,null,1,1],[296,true,null,1,1],[297,true,null,1,1],[298,true,null,1,1],[299,true,null,1,1]],\"from\":387,\"to\":401}",
+          "real available builder",
+          "real shipment dispatched",
+          "physical freight pending",
+          "dated delivery receipt",
+          "first delivery by road cart",
+          "single receipt cannot open rail work",
+          "real shipment dispatched",
+          "physical freight pending",
+          "dated delivery receipt",
+          "second delivery by road cart",
+          "real cargo quantity conservation {\"wood0\":300,\"now\":300,\"receipts\":[{\"id\":\"l5\",\"day\":27,\"from\":\"audit sender\",\"to\":\"石原部落\",\"resource\":\"wood\",\"amount\":4,\"mode\":\"cart\",\"path\":[291,292,293,294,295,296,297,298,299],\"fromSite\":387,\"toSite\":401,\"originAccess\":[387,291],\"destinationAccess\":[299,396,397,398,399,400,401],\"depart\":25,\"rate\":4,\"trafficWaitDays\":0,\"trafficDetours\":0},{\"id\":\"l4\",\"day\":25,\"from\":\"audit sender\",\"to\":\"石原部落\",\"resource\":\"wood\",\"amount\":4,\"mode\":\"cart\",\"path\":[291,292,293,294,295,296,297,298,299],\"fromSite\":387,\"toSite\":401,\"originAccess\":[387,291],\"destinationAccess\":[299,396,397,398,399,400,401],\"depart\":23,\"rate\":4,\"trafficWaitDays\":0,\"trafficDetours\":0}]}",
+          "two different physical receipt dates",
+          "old rail cannot see a supply of initial legal terminals",
+          "cash floor denies initial transfer platforms",
+          "funded first-platform project opened without initial rail",
+          "not yet a real railway or a station",
+          "arrival and paid construction shift 0",
+          "partial station not registered",
+          "one worker not double booked 0",
+          "arrival and paid construction shift 1",
+          "one worker not double booked 1",
+          "arrival and paid construction shift 2",
+          "one worker not double booked 2",
+          "arrival and paid construction shift 3",
+          "one worker not double booked 3",
+          "two distinct freight-only platforms delivered",
+          "platform wages and materials conserved",
+          "original full-track escrow opens",
+          "paid physical laying shift 0",
+          "paid physical laying shift 1",
+          "paid physical laying shift 2",
+          "paid physical laying shift 3",
+          "paid physical laying shift 4",
+          "paid physical laying shift 5",
+          "paid physical laying shift 6",
+          "paid physical laying shift 7",
+          "paid physical laying shift 8",
+          "track is continuous in the real graph",
+          "full track budget conserved",
+          "real shipment dispatched",
+          "physical freight pending",
+          "dated delivery receipt",
+          "freight physically delivered by train",
+          "valid bus commute pair",
+          "unconfirmed waiting label not counted",
+          "old sampler misses verified waiting",
+          "confirmed queue counted once",
+          "record is not a completed ride"
+        ],
+        "powerSite": {
+          "old": {
+            "type": "substation",
+            "x": 44,
+            "y": 28,
+            "score": 7.212607383860756
+          },
+          "selected": {
+            "type": "substation",
+            "x": 43,
+            "y": 26,
+            "score": 8.552678066724715
+          },
+          "generator": 14,
+          "station": 15,
+          "actualGeneration": 7.141679999999999,
+          "metered": 7.141679999999999,
+          "pay": 1.1
+        },
+        "corridor": {
+          "actual": 9,
+          "ends": [
+            291,
+            299
+          ],
+          "from": 16,
+          "to": 17
+        },
+        "freight": {
+          "lineTiles": 9,
+          "platforms": 2,
+          "stationShifts": 4,
+          "laid": 9,
+          "wages": 10.4,
+          "lastArrival": 4
+        },
+        "bus": {
+          "qualified": 1,
+          "boardingsCreated": 0
+        }
+      }
+    },
+    "voluntaryService": {
+      "ok": true,
+      "liveResult": {
+        "checks": [
+          "real host, legal office, protected guest household and footpaths located",
+          "guardianship, peace, real contact, populations qualify",
+          "two household majorities pass at baseline",
+          "host has grain and cash reserve",
+          "political council building predicate unchanged",
+          "candidate resolves actual host office",
+          "no-office town not given a fake office",
+          "insufficient real reserve cannot register",
+          "lack of host majority vetoes actual proposal",
+          "separate recorded votes",
+          "production daily planner registers after refusal cooldown; same carrier and real office",
+          "cannot collect at home or mint cargo",
+          "walker physically reaches office; exactly 2 grain removed and carried",
+          "cannot deliver from host office",
+          "receipt from real home enables expiring public-service affiliation",
+          "physical grain conserved through delivery",
+          "real travel, no fabricated cash",
+          "no fabricated merger, people, titles or household move",
+          "expiry restores unaffiliated administration without altering sovereignty"
+        ],
+        "host": 1,
+        "guest": 5,
+        "office": 23,
+        "home": 1,
+        "moves": 4,
+        "pop": 80,
+        "grainRemoved": 2,
+        "grainDelivered": 2,
+        "cashDelta": 0
+      }
+    },
+    "industrialMaterials": {
+      "ok": true,
+      "liveResult": {
+        "routes": {
+          "openEdges": 1,
+          "firstPairLegal": false
+        },
+        "oneAffordable": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "oneNeeded": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "noSaleableInventory": true,
+        "noCash": true,
+        "empty": true,
+        "unreachable": true,
+        "alternate": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "receipt": {
+          "ledger": [
+            {
+              "day": 66,
+              "id": 1,
+              "from": 2,
+              "to": 1,
+              "goods": "steel",
+              "n": 1,
+              "price": 1.4,
+              "action": "签收"
+            },
+            {
+              "day": 65,
+              "id": 1,
+              "from": 2,
+              "to": 1,
+              "goods": "steel",
+              "n": 1,
+              "price": 1.4,
+              "action": "发货"
+            }
+          ],
+          "n": 1,
+          "sourceBefore": 4,
+          "sourceAfter": 3,
+          "buyerBefore": 0,
+          "buyerAfter": 1,
+          "sellerGain": 1.4000000000000004,
+          "duplicatePrevented": true
+        },
+        "production": {
+          "site": 21,
+          "buildShifts": 5,
+          "buildWages": 6.999999999999998,
+          "operatingWages": 2.799999999999997,
+          "siliconProduced": 4,
+          "chipsProduced": 1,
+          "endPower": 1.5,
+          "endWater": 0.5,
+          "chipScrap": 2,
+          "materialsAtOpening": {
+            "steel": 0,
+            "part": 0,
+            "wire": 0
+          }
+        }
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,166 @@
+{
+  "base": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "changes": {
+    "origins11.js": "957c40fdf50033bb28884a6974e7bd86a446d01f0059d216d1a1bde66b71fea6",
+    "agency12.js": "7ded1a76685270b37b40e31c5d97404dc630b198728f1a7914c98b5796a740f4"
+  },
+  "test": "人工压力初态存为临时样本，两臂均由同一份存档恢复、同日顺序；每步与终态比完整世界序列化指纹。不证明自然万人或成熟工业长期性能。",
+  "sizes": {
+    "1000": {
+      "runs": [
+        {
+          "kind": "G",
+          "ms": [
+            231.30000007152557,
+            362.89999997615814
+          ],
+          "states": [
+            {
+              "sha": "e6db689b438caa252d17b7985508760d348e741ff9354d81892aad453a5e0808",
+              "bytes": 7209654,
+              "day": 1,
+              "pop": 1000,
+              "rng": 3559874357
+            },
+            {
+              "sha": "21d6c12fcef989633cf184a770370cbb3909df3d6ee10fadf6131efed6a409e3",
+              "bytes": 8104702,
+              "day": 2,
+              "pop": 1000,
+              "rng": 3473864372
+            }
+          ]
+        },
+        {
+          "kind": "P",
+          "ms": [
+            209.60000002384186,
+            351.1999999284744
+          ],
+          "states": [
+            {
+              "sha": "e6db689b438caa252d17b7985508760d348e741ff9354d81892aad453a5e0808",
+              "bytes": 7209654,
+              "day": 1,
+              "pop": 1000,
+              "rng": 3559874357
+            },
+            {
+              "sha": "21d6c12fcef989633cf184a770370cbb3909df3d6ee10fadf6131efed6a409e3",
+              "bytes": 8104702,
+              "day": 2,
+              "pop": 1000,
+              "rng": 3473864372
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "startSHA": "49505997de2bc2b7a9e14e1112521c32f1a0d94efa13d7ae24e0b72005c8a48b",
+      "fullStateIdentical": true,
+      "GmedianTwoDayMs": 594.2000000476837,
+      "PmedianTwoDayMs": 560.7999999523163
+    },
+    "5000": {
+      "runs": [
+        {
+          "kind": "G",
+          "ms": [
+            1252.0999999046326,
+            3045.2999999523163
+          ],
+          "states": [
+            {
+              "sha": "c16f8f82a39d2ff3c2177bb9c3c23acd36ed60f4c4bef54548110f78c53ba2cb",
+              "bytes": 22200334,
+              "day": 1,
+              "pop": 5000,
+              "rng": 2173207338
+            },
+            {
+              "sha": "560517ecab7d766bbee10a784962b88f76c460c2f79aef6c4a8314f8b27f4d7b",
+              "bytes": 26466661,
+              "day": 2,
+              "pop": 5000,
+              "rng": 2624260925
+            }
+          ]
+        },
+        {
+          "kind": "P",
+          "ms": [
+            1333.3000000715256,
+            3145.5
+          ],
+          "states": [
+            {
+              "sha": "c16f8f82a39d2ff3c2177bb9c3c23acd36ed60f4c4bef54548110f78c53ba2cb",
+              "bytes": 22200334,
+              "day": 1,
+              "pop": 5000,
+              "rng": 2173207338
+            },
+            {
+              "sha": "560517ecab7d766bbee10a784962b88f76c460c2f79aef6c4a8314f8b27f4d7b",
+              "bytes": 26466661,
+              "day": 2,
+              "pop": 5000,
+              "rng": 2624260925
+            }
+          ]
+        },
+        {
+          "kind": "P",
+          "ms": [
+            1166.1000000238419,
+            3070.5
+          ],
+          "states": [
+            {
+              "sha": "c16f8f82a39d2ff3c2177bb9c3c23acd36ed60f4c4bef54548110f78c53ba2cb",
+              "bytes": 22200334,
+              "day": 1,
+              "pop": 5000,
+              "rng": 2173207338
+            },
+            {
+              "sha": "560517ecab7d766bbee10a784962b88f76c460c2f79aef6c4a8314f8b27f4d7b",
+              "bytes": 26466661,
+              "day": 2,
+              "pop": 5000,
+              "rng": 2624260925
+            }
+          ]
+        },
+        {
+          "kind": "G",
+          "ms": [
+            1248,
+            3149.100000023842
+          ],
+          "states": [
+            {
+              "sha": "c16f8f82a39d2ff3c2177bb9c3c23acd36ed60f4c4bef54548110f78c53ba2cb",
+              "bytes": 22200334,
+              "day": 1,
+              "pop": 5000,
+              "rng": 2173207338
+            },
+            {
+              "sha": "560517ecab7d766bbee10a784962b88f76c460c2f79aef6c4a8314f8b27f4d7b",
+              "bytes": 26466661,
+              "day": 2,
+              "pop": 5000,
+              "rng": 2624260925
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "startSHA": "505ad9785fba58193857518e611bc50d445e87a30922687f74af7f71f1e7f23a",
+      "fullStateIdentical": true,
+      "GmedianTwoDayMs": 4347.249999940395,
+      "PmedianTwoDayMs": 4357.700000047684
+    }
+  }
+}

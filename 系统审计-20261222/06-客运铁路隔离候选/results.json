@@ -1,0 +1,100 @@
+{
+  "fixture": "Controlled existing town, real map and production entry points. Demand, capital, jobs, technologies and directed labor are fixture inputs; no station, track, train or ticket is injected.",
+  "checks": [
+    "existing legal corridor found",
+    "starts with no rail and no passenger platforms",
+    "one observed day cannot justify stations",
+    "two dated observed commutes qualify a station proposal {\"rows\":[[3109,2634,3,2]],\"offer\":{\"kind\":\"transit10\",\"wood\":8,\"money\":8,\"labor\":6,\"line\":{\"a\":3109,\"b\":2634,\"mode\":\"platformWork211\",\"builds\":[{\"stop\":3109,\"type\":\"passengerStop211\",\"x\":36,\"y\":32},{\"stop\":2634,\"type\":\"passengerStop211\",\"x\":42,\"y\":28}],\"people\":3,\"asOf\":72,\"journeys\":[\"commute:32:71\",\"commute:50:71\",\"commute:51:71\",\"commute:32:72\",\"commute:50:72\",\"commute:51:72\"]},\"why\":\"近21日多日实名通勤；有 3 名在职乘客按预计票价与步行接驳可节时。申请公建 2 座客站；未铺轨、未开行。\"},\"preview\":[{\"path\":[3109,3110,3111,3015,2919,2823,2824,2825,2729,2633,2634],\"fit\":{\"covered\":3,\"willing\":3,\"unaffordable\":0,\"notFaster\":0,\"needsFood\":0},\"asOf\":72,\"demand\":[\"commute:32:71\",\"commute:50:71\",\"commute:51:71\",\"commute:32:72\",\"commute:50:72\",\"commute:51:72\"]}]}",
+    "two distinct legal station plots",
+    "road track tile cannot double as station land",
+    "zero-cost fabricated station offer rejected",
+    "no public cash => no platform proposal",
+    "station real public proposal",
+    "station voted {\"yes\":28,\"all\":28,\"people\":28,\"votersFor\":28}",
+    "station funded from inventory",
+    "station escrow debits",
+    "station workers actually paid {\"used\":6,\"tries\":8,\"labor\":6,\"worker\":12,\"at\":[42,27],\"target\":2634}",
+    "station formally closed",
+    "two commissioned identities",
+    "passenger stations are not freight hubs",
+    "stations are not tracks and not a train",
+    "real worker available to build track",
+    "no metal => no rail works",
+    "first-track authorised on passenger certificates",
+    "complete continuous greenfield rail {\"stage\":{\"day\":104,\"stage\":\"两端实际轨道已接通，列车经营另验\",\"note\":null},\"worker\":false,\"at\":2634}",
+    "metal and individual rail wages reconcile",
+    "connected rail not yet a passenger service",
+    "separate train operating project {\"kind\":\"transit10\",\"wood\":12,\"money\":20,\"labor\":8,\"line\":{\"a\":3109,\"b\":2634,\"mode\":\"train\",\"people\":3},\"why\":\"近期真实通勤记录中 3 人能从这条线路节省时间并负担票价；拟开办往返客运（不是已登车人数）\"}",
+    "train real public proposal",
+    "train voted {\"yes\":28,\"all\":28,\"people\":28,\"votersFor\":28}",
+    "train funded from inventory",
+    "train escrow debits",
+    "train workers actually paid {\"used\":8,\"tries\":10,\"labor\":8,\"worker\":12,\"at\":[42,27],\"target\":2634}",
+    "train formally closed",
+    "new line has zero fabricated riders",
+    "first queuing without driver",
+    "absent driver means no ride and no fare",
+    "real rider queues",
+    "physical passenger arrived {\"line\":\"到达终点\",\"boarded\":1,\"completed\":1,\"driver\":21,\"career\":\"transit\",\"fares\":0.45,\"waiting\":{\"32\":{\"id\":32,\"stop\":3109,\"target\":2634,\"final\":2634,\"firm\":99001,\"day\":119,\"first\":118}}}",
+    "fare, driver wages and town treasury balance",
+    "destroyed registration suspends service without inventing trips"
+  ],
+  "openingDay": 70,
+  "stops": [
+    3109,
+    2634
+  ],
+  "town": 1,
+  "platformProject": {
+    "id": 11,
+    "wood": 8,
+    "paid": 8,
+    "labor": 6,
+    "workers": {
+      "12": 6
+    }
+  },
+  "track": {
+    "newTiles": 11,
+    "wood": 11,
+    "metal": 5.5,
+    "wages": 8.8,
+    "evidence": 11,
+    "terminals": [
+      "passenger:23",
+      "passenger:24"
+    ]
+  },
+  "trainProject": {
+    "id": 12,
+    "wood": 12,
+    "paid": 20,
+    "labor": 8,
+    "workers": {
+      "12": 8
+    }
+  },
+  "passenger": {
+    "boarded": 1,
+    "arrived": 1,
+    "fare": 0.45,
+    "driverWages": 1.8,
+    "stop": 2634
+  },
+  "budgets": {
+    "woodUsed": 31,
+    "metalUsed": 5.5,
+    "cashChange": -38.150000000000034
+  },
+  "line": "pt1",
+  "saveReload": {
+    "day": 120,
+    "ids": [
+      "passenger:23",
+      "passenger:24"
+    ],
+    "completed": 1,
+    "fares": 0.45
+  },
+  "errors": []
+}

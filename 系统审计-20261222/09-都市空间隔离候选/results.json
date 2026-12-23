@@ -1,0 +1,104 @@
+{
+  "checks": [
+    "two separate legal test neighborhoods; remote job patch farther than existing vacancies",
+    "genuine touching, registered housing and workplace footprints",
+    "genuine touching, registered housing and workplace footprints",
+    "local workers, provider, applicant and builder available",
+    "remote neighborhoods existing legal beds fully occupied",
+    "two built components with same municipal registration are not one city by label",
+    "one day of real work still insufficient to join centers",
+    "three dated two-way commutes join two physically distinct employed centers",
+    "metro count equals unique housed members only, not world or municipal total",
+    "native planner recognizes an actual homeless applicant",
+    "work and buildings alone do not authorize new fringe land without past delivered spare water",
+    "real paid well shift actually delivered water and retains measurable spare capacity",
+    "existing automatic construction offer selects a legal job-center plot beyond old central radius",
+    "same remote parcel was unreachable by old candidate search",
+    "one standard paid house, not free apartment capacity",
+    "no treasury headroom: no infill",
+    "outside jurisdiction excluded even when real jobs and utility exist",
+    "original civic proposal accepted",
+    "real vote and public appropriation cleared",
+    "no housing capacity until all shifts performed",
+    "authorized onsite paid labor 0",
+    "authorized onsite paid labor 1",
+    "authorized onsite paid labor 2",
+    "authorized onsite paid labor 3",
+    "materials and wages cleared; four shifts produced exactly one municipally registered house",
+    "actual finish does not create phantom residents",
+    "original whole-household reservation succeeds",
+    "reservation or a distant household is not settled",
+    "occupied via real arrival with fee to local treasury; no newly invented citizen"
+  ],
+  "city": {
+    "id": 11,
+    "components": [
+      11,
+      14
+    ],
+    "municipalLand": [
+      1
+    ],
+    "lawfullyHoused": 25,
+    "occupiedHomes": 4,
+    "overcrowdingExcluded": 0,
+    "paidWorkSites": 2,
+    "employmentCenters": 2,
+    "verifiedCrossCenterWorkers": 4,
+    "directCommuterHouseholdResidents": 25,
+    "polycentric": true,
+    "registeredByTown": {
+      "1": 18,
+      "2": 2,
+      "3": 3,
+      "4": 2
+    },
+    "registeredBySovereign": {
+      "1": 18,
+      "2": 2,
+      "3": 3,
+      "4": 2
+    }
+  },
+  "newHome": {
+    "site": 18,
+    "beds": 8,
+    "occupants": 1,
+    "wood": 5,
+    "wages": 8,
+    "shifts": 4,
+    "fee": 0.6000000000000227,
+    "legacyRadius": 10,
+    "distanceFromSeat": 42
+  },
+  "water": {
+    "day": 21,
+    "site": 17,
+    "town": 1,
+    "person": 16,
+    "served": 8.8,
+    "spare": 3.1999999999999993
+  },
+  "population": 80,
+  "day": 28,
+  "naturalOpening": {
+    "day": 14,
+    "world": 80,
+    "developed": 0,
+    "largest": 0,
+    "polycentric": 0
+  },
+  "loadedAssetsSHA256": {
+    "politicalAccession25.js": "094fcda76a10fb736e98841ad5527791ad82da5b675cefe8cc5991408f46df91",
+    "evolution14.js": "b2af076dc06878f3adf434b84771afe1b44d50deeae16e0848475cf97d046b8c",
+    "metropolis17.js": "25a68cf6b02e4072c8c638271cd1c678c05b7e4297594c87e046703d90c4aa64"
+  },
+  "saveReload": {
+    "day": 28,
+    "home": [
+      20
+    ],
+    "size": 26
+  },
+  "pageErrors": []
+}

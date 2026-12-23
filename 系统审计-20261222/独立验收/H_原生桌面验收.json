@@ -1,0 +1,17 @@
+{
+  "freight": "object",
+  "title": "V17.0.0 · 微型文明 · 自主演化",
+  "day": 3,
+  "pop": 80,
+  "calendar": 360,
+  "grid": "function",
+  "industry": "object",
+  "city": "function",
+  "constitution": "function",
+  "farm": "object",
+  "profile": "H",
+  "frozenBundle": "a34efa04dc0936308e314f6399492d00c5485e166dc75d4c6f9c1d7833259ccc",
+  "stableUserPort": 49274,
+  "playerOriginalUntouched": true,
+  "smokeStorage": "disposable"
+}

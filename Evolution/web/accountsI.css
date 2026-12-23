@@ -1,0 +1,64 @@
+body .hud17 .hud-actions #accountsButtonI{margin-left:auto;background:#423723;color:#ffdc99;border-color:#896934}
+body .hud17 .hud-actions #metroOpen17{margin-left:0}
+#accountsI{--gold:#f3ca87;--aqua:#81dfc6;--ink:#e8eff1;--muted:#9fb5be;--edge:#304651;--tile:#162b36;
+ background:#0e202a;color:var(--ink);border:1px solid #45606b;border-radius:16px;
+ width:min(1100px,96vw);height:min(780px,93vh);padding:0;box-shadow:0 24px 80px #0008;
+ font:14px/1.65 "Microsoft Yahei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
+#accountsI::backdrop{background:#05121bc4;backdrop-filter:blur(3px)}
+#accountsI[open]{display:flex;flex-direction:column}
+#accountsI *{box-sizing:border-box}
+#accountsI .i-top,#accountsI .i-filter,#accountsI nav,#accountsI .i-title{display:flex;align-items:center;gap:12px}
+#accountsI .i-top{padding:20px 26px 15px;background:linear-gradient(105deg,#193542,#112632)}
+#accountsI .i-top>div{margin-right:auto}
+#accountsI h2,#accountsI h3,#accountsI p{margin:0;color:inherit}
+#accountsI h2{font-size:21px;letter-spacing:1px;line-height:1.4}
+#accountsI h3{font-size:15px;font-weight:600}
+#accountsI small,#accountsI .i-hint{font-size:12px;color:var(--muted)}
+#accountsI button,#accountsI select{appearance:auto;font:inherit;font-size:13px;width:auto;color:var(--ink);background:#1f3742;border:1px solid #3a5662;border-radius:7px;padding:6px 12px;cursor:pointer}
+#accountsI button:hover,#accountsI button:focus-visible{background:#2a4857;color:#fff}
+#accountsI nav{gap:22px;flex-shrink:0;border-bottom:1px solid var(--edge);padding:0 26px;overflow-x:auto}
+#accountsI nav button{padding:12px 2px 10px;white-space:nowrap;background:none;color:var(--muted);border:0;border-radius:0;border-bottom:3px solid transparent;font-size:14px}
+#accountsI nav button[aria-selected=true]{color:var(--gold);border-color:var(--gold)}
+#accountsI .i-body{padding:20px 26px 30px;overflow:auto;flex:1;scrollbar-color:#446572 #10232d}
+#accountsI .i-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+#accountsI .i-stat,#accountsI .i-section{background:var(--tile);border:1px solid var(--edge);border-radius:10px;padding:14px 18px;min-width:0}
+#accountsI .i-stat b{display:block;color:var(--ink);font-size:26px;line-height:1.5;font-weight:600;overflow-wrap:anywhere}
+#accountsI .i-stat:first-child b,#accountsI .i-gold{color:var(--gold)}
+#accountsI .i-section{margin-bottom:16px}
+#accountsI .i-title{margin-bottom:10px;justify-content:space-between;flex-wrap:wrap}
+#accountsI .i-scroll{overflow:auto}
+#accountsI table{background:transparent;border-spacing:0;border-collapse:collapse;width:100%;font-size:13px;margin:0;white-space:nowrap}
+#accountsI th,#accountsI td{border:0;border-bottom:1px solid #2b414c;background:transparent;color:var(--ink);text-align:right;padding:10px 9px}
+#accountsI th{font-weight:400;color:var(--muted);font-size:12px}
+#accountsI tr:last-child td{border:none}
+#accountsI :is(td,th):first-child{text-align:left;padding-left:0}
+#accountsI tbody tr:hover{background:#213c49}
+#accountsI .i-ok{color:var(--aqua)} #accountsI .i-warn{color:#ffaa8a}
+#accountsI .i-status{font-size:12px;white-space:nowrap}
+#accountsI .i-filter{justify-content:space-between;flex-wrap:wrap;margin:0 0 14px}
+#accountsI .i-filter label{font-size:13px;color:var(--muted)}
+#accountsI .i-empty{padding:19px 0;color:var(--muted);font-size:13px}
+#accountsI details{padding:0;margin:0;border:0;border-bottom:1px solid var(--edge);background:none;border-radius:0}
+#accountsI summary{display:grid;grid-template-columns:85px 120px minmax(145px,1fr) 1.5fr 18px;align-items:center;padding:11px 0;gap:12px;cursor:pointer}
+#accountsI summary::after{content:'＋';color:var(--aqua)}
+#accountsI details[open] summary::after{content:'−'}
+#accountsI details[open] summary,#accountsI summary:hover{color:var(--gold)}
+#accountsI .i-flow{padding:12px 16px;background:#10242e;line-height:1.95;border-radius:8px;margin:0 0 12px;overflow-wrap:anywhere}
+#accountsI .i-trend{height:120px;display:flex;gap:4px;align-items:flex-end;padding-top:14px;margin-bottom:4px;border-bottom:1px solid #44606b;background:linear-gradient(#34515b44 1px,transparent 1px) 0 0/100% 33.33%}
+#accountsI .i-col{height:100%;flex:1;display:flex;gap:2px;align-items:flex-end;justify-content:center;cursor:help}
+#accountsI .i-col i{display:block;max-width:40px;flex:1;background:#5bbcaa;border-radius:3px 3px 0 0}
+#accountsI .i-col i+i{background:#f0c67c}
+#accountsI .i-col:hover{background:#2b4d5c}
+#accountsI .i-between{display:flex;justify-content:space-between}
+#accountsI footer{padding:9px 26px;border-top:1px solid var(--edge);background:#112632;color:var(--muted);font-size:12px}
+@media(max-width:780px){
+ #accountsI .i-grid{grid-template-columns:1fr 1fr}
+ #accountsI .i-body,#accountsI .i-top{padding:12px}
+ #accountsI .i-top{flex-wrap:wrap;gap:6px}
+ #accountsI .i-top>div{width:100%}
+ #accountsI .i-stat,#accountsI .i-section{padding:10px}
+ #accountsI nav{gap:14px;padding:0 12px}
+ #accountsI summary{grid-template-columns:58px 90px 1fr 18px;font-size:12px;gap:6px}
+ #accountsI summary span:nth-child(4){display:none}
+ #accountsI footer{padding:6px 12px}
+}

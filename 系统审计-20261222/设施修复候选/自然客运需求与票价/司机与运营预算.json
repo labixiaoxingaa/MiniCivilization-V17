@@ -1,0 +1,268 @@
+{
+  "bundle": "a34efa04dc0936308e314f6399492d00c5485e166dc75d4c6f9c1d7833259ccc",
+  "rows": {
+    "1830": {
+      "day": 1830,
+      "sha": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+      "town": [
+        {
+          "town": 1,
+          "publicCash": 2.142917635979984,
+          "freeCash": 0
+        },
+        {
+          "town": 2,
+          "publicCash": 4.394975045197677,
+          "freeCash": 0
+        },
+        {
+          "town": 3,
+          "publicCash": 1.3200027046828047,
+          "freeCash": 0
+        },
+        {
+          "town": 4,
+          "publicCash": 0.6404404630866911,
+          "freeCash": 0
+        },
+        {
+          "town": 5,
+          "publicCash": 0.023148732706620708,
+          "freeCash": 0
+        }
+      ],
+      "fitted": []
+    },
+    "2190": {
+      "day": 2190,
+      "sha": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+      "town": [
+        {
+          "town": 1,
+          "publicCash": 0.8678985234342753,
+          "freeCash": 0
+        },
+        {
+          "town": 2,
+          "publicCash": 14.39848582068467,
+          "freeCash": 2.3984858206846695
+        },
+        {
+          "town": 3,
+          "publicCash": 2.1559290080238154,
+          "freeCash": 0
+        },
+        {
+          "town": 4,
+          "publicCash": 0.6044809445428149,
+          "freeCash": 0
+        },
+        {
+          "town": 5,
+          "publicCash": 1.9482819774440552,
+          "freeCash": 0
+        }
+      ],
+      "fitted": [
+        {
+          "town": 2,
+          "trainVal": {
+            "drivers": [
+              10,
+              20
+            ],
+            "treasuryCanPayOneShift": true,
+            "uncommittedCanPayOneShift": true,
+            "fare": 0.45,
+            "wage": 1.8,
+            "capital": {
+              "wood": 32,
+              "cash": 37.6,
+              "metal": 6,
+              "work": 26
+            },
+            "onlyGeometricOverlapWithLaterH2190Cargo": 0
+          },
+          "a": 10665,
+          "b": 11631,
+          "people": 7,
+          "days": 18,
+          "records": 35,
+          "realCurrentSameTown": 7,
+          "actualCrossEmployment": 0,
+          "route": {
+            "cause": "ok",
+            "len": 12,
+            "gap": 12
+          },
+          "platforms": [
+            false,
+            false
+          ],
+          "hasPlatformBudget": false,
+          "want": {
+            "covered": 7,
+            "willing": 3,
+            "unaffordable": 3,
+            "notFaster": 0,
+            "needsFood": 1
+          },
+          "trainStopsLegal": true,
+          "roadBusLength": 12,
+          "expectedTimeDifference": 0.22916666666666663,
+          "actualParallelBus": [
+            {
+              "id": "pt4",
+              "pastDone": 6,
+              "wages": 176.25,
+              "fares": 4.55
+            }
+          ],
+          "suiteEligible": false
+        }
+      ]
+    },
+    "3270": {
+      "day": 3270,
+      "sha": "75123a4f5be4710a90ecf13ff240251441aa27d6729e517a7e5ee15a4d002cc6",
+      "town": [
+        {
+          "town": 1,
+          "publicCash": 2,
+          "freeCash": 0
+        },
+        {
+          "town": 2,
+          "publicCash": 12.150883184950386,
+          "freeCash": 0.150883184950386
+        },
+        {
+          "town": 3,
+          "publicCash": 11.666034892230297,
+          "freeCash": 3.6660348922302965
+        },
+        {
+          "town": 4,
+          "publicCash": 2.8775938293675996,
+          "freeCash": 0
+        },
+        {
+          "town": 5,
+          "publicCash": 1.1705056195240748,
+          "freeCash": 0
+        },
+        {
+          "town": 6,
+          "publicCash": 0.7997384517298475,
+          "freeCash": 0
+        }
+      ],
+      "fitted": [
+        {
+          "town": 1,
+          "trainVal": {
+            "drivers": [
+              14,
+              12
+            ],
+            "treasuryCanPayOneShift": true,
+            "uncommittedCanPayOneShift": false,
+            "fare": 0.45,
+            "wage": 1.8,
+            "capital": {
+              "wood": 29,
+              "cash": 35.2,
+              "metal": 4.5,
+              "work": 23
+            },
+            "onlyGeometricOverlapWithLaterH2190Cargo": 0
+          },
+          "a": 11799,
+          "b": 12949,
+          "people": 3,
+          "days": 17,
+          "records": 27,
+          "realCurrentSameTown": 3,
+          "actualCrossEmployment": 0,
+          "route": {
+            "cause": "ok",
+            "len": 9,
+            "gap": 9
+          },
+          "platforms": [
+            false,
+            false
+          ],
+          "hasPlatformBudget": false,
+          "want": {
+            "covered": 3,
+            "willing": 2,
+            "unaffordable": 0,
+            "notFaster": 0,
+            "needsFood": 1
+          },
+          "trainStopsLegal": true,
+          "roadBusLength": 9,
+          "expectedTimeDifference": 0.16666666666666663,
+          "actualParallelBus": [
+            {
+              "id": "pt3",
+              "pastDone": 3,
+              "wages": 10,
+              "fares": 0.6000000000000001
+            },
+            {
+              "id": "pt5",
+              "pastDone": 15,
+              "wages": 31.25,
+              "fares": 5.249999999999999
+            }
+          ],
+          "suiteEligible": false
+        }
+      ]
+    },
+    "3780": {
+      "day": 3780,
+      "sha": "ca1da70733798ea3e2f4bcd1fd1e0126a18210d30453ac43f9daa985f5d16941",
+      "town": [
+        {
+          "town": 1,
+          "publicCash": 0.5841802975414069,
+          "freeCash": 0
+        },
+        {
+          "town": 2,
+          "publicCash": 8.126750231187758,
+          "freeCash": 0
+        },
+        {
+          "town": 3,
+          "publicCash": 5.855972054648449,
+          "freeCash": 0
+        },
+        {
+          "town": 4,
+          "publicCash": 4.9106732102583095,
+          "freeCash": 0
+        },
+        {
+          "town": 5,
+          "publicCash": 2,
+          "freeCash": 0
+        },
+        {
+          "town": 6,
+          "publicCash": 0.988190361575358,
+          "freeCash": 0
+        },
+        {
+          "town": 7,
+          "publicCash": 2,
+          "freeCash": 0
+        }
+      ],
+      "fitted": []
+    }
+  }
+}

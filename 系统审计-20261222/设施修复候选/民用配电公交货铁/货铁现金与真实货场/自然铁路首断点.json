@@ -1,0 +1,2556 @@
+{
+  "definitions": "无修改的已完成运输证据→至少两天且6单位→合法路径→最多12个缺格→两端可施工→两端已建可登场货主→全部钱材一次备齐→有可赴工职工；有交通或技术不是有铁路。",
+  "runs": [
+    {
+      "day": 1830,
+      "pop": 363,
+      "rail": 0,
+      "freight": {
+        "built": 0,
+        "available": 0,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 0,
+        "activeDemand": 3,
+        "workshops": 0,
+        "truckTrips": 0,
+        "truckUnits": 0,
+        "relayTrips": 0,
+        "relayUnits": 0,
+        "cartTrips": 3371,
+        "cartUnits": 15058.690196988096,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "rows": [
+        {
+          "id": 1,
+          "tech": true,
+          "cash": 2.142917635979984,
+          "free": 0,
+          "metal": 4.899507475813545,
+          "wood": 286.2910579966303,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 12,
+            "allGroups": 5,
+            "multiDayReceipts": 4,
+            "pathLegal": 4,
+            "shortMissingTrack": 4,
+            "localRoadEnds": 4,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 3,
+              "dates": 3,
+              "volume": 20,
+              "from": {
+                "k": 12950,
+                "at": 12949,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12377,
+                12569,
+                12570,
+                12762
+              ],
+              "legal": true,
+              "gap": 11,
+              "inScope": true,
+              "wholeCost": 12,
+              "affordable": false,
+              "availableWorkers": 10,
+              "latest": 1821
+            },
+            {
+              "n": 4,
+              "dates": 4,
+              "volume": 18,
+              "from": {
+                "k": 12950,
+                "at": 12949,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12568,
+                12569,
+                12761,
+                12762
+              ],
+              "legal": true,
+              "gap": 11,
+              "inScope": true,
+              "wholeCost": 12,
+              "affordable": false,
+              "availableWorkers": 10,
+              "latest": 1826
+            },
+            {
+              "n": 2,
+              "dates": 2,
+              "volume": 12,
+              "from": {
+                "k": 12950,
+                "at": 12949,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12568,
+                12760,
+                12761,
+                12762
+              ],
+              "legal": true,
+              "gap": 11,
+              "inScope": true,
+              "wholeCost": 12,
+              "affordable": false,
+              "availableWorkers": 10,
+              "latest": 1817
+            },
+            {
+              "n": 2,
+              "dates": 2,
+              "volume": 8,
+              "from": {
+                "k": 12950,
+                "at": 12949,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12377,
+                12378,
+                12570,
+                12762
+              ],
+              "legal": true,
+              "gap": 11,
+              "inScope": true,
+              "wholeCost": 12,
+              "affordable": false,
+              "availableWorkers": 10,
+              "latest": 1829
+            }
+          ],
+          "currentRail": {
+            "day": 1830,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l3390",
+              "day": 1828,
+              "kind": "cart",
+              "n": 6,
+              "from": 12950,
+              "to": 12762,
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12377,
+                12378,
+                12570,
+                12762
+              ]
+            },
+            {
+              "id": "l3392",
+              "day": 1829,
+              "kind": "cart",
+              "n": 2,
+              "from": 12950,
+              "to": 12762,
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12377,
+                12378,
+                12570,
+                12762
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cash": 4.394975045197677,
+          "free": 0,
+          "metal": 67.5,
+          "wood": 1230.7727039076617,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 29,
+            "allGroups": 4,
+            "multiDayReceipts": 4,
+            "pathLegal": 4,
+            "shortMissingTrack": 2,
+            "localRoadEnds": 2,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 10,
+              "dates": 10,
+              "volume": 44,
+              "from": {
+                "k": 13178,
+                "at": 12986,
+                "xy": [
+                  122,
+                  68
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 113,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 249,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:113",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12986,
+                12794,
+                12793,
+                12792,
+                12600,
+                12599,
+                12407,
+                12215,
+                12023,
+                11831,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 13,
+              "inScope": false,
+              "wholeCost": 13.600000000000001,
+              "affordable": false,
+              "availableWorkers": 2,
+              "latest": 1794
+            },
+            {
+              "n": 9,
+              "dates": 9,
+              "volume": 36,
+              "from": {
+                "k": 13178,
+                "at": 12986,
+                "xy": [
+                  122,
+                  68
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 113,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 249,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:113",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12986,
+                12794,
+                12793,
+                12792,
+                12791,
+                12599,
+                12407,
+                12215,
+                12023,
+                11831,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 13,
+              "inScope": false,
+              "wholeCost": 13.600000000000001,
+              "affordable": false,
+              "availableWorkers": 2,
+              "latest": 1822
+            },
+            {
+              "n": 4,
+              "dates": 3,
+              "volume": 18,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 2,
+              "latest": 1743
+            },
+            {
+              "n": 6,
+              "dates": 6,
+              "volume": 14,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11450,
+                11449,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 2,
+              "latest": 1774
+            }
+          ],
+          "currentRail": {
+            "day": 1830,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l3371",
+              "day": 1818,
+              "kind": "cart",
+              "n": 2,
+              "from": 13178,
+              "to": 11247,
+              "path": [
+                12986,
+                12794,
+                12793,
+                12792,
+                12791,
+                12599,
+                12407,
+                12215,
+                12023,
+                11831,
+                11639,
+                11638,
+                11637
+              ]
+            },
+            {
+              "id": "l3379",
+              "day": 1822,
+              "kind": "cart",
+              "n": 2,
+              "from": 13178,
+              "to": 11247,
+              "path": [
+                12986,
+                12794,
+                12793,
+                12792,
+                12791,
+                12599,
+                12407,
+                12215,
+                12023,
+                11831,
+                11639,
+                11638,
+                11637
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cash": 1.3200027046828047,
+          "free": 0,
+          "metal": 43,
+          "wood": 992.2830689740804,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": {
+            "day": 693,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": []
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cash": 0.6404404630866911,
+          "free": 0,
+          "metal": 32.409415041358365,
+          "wood": 564.0549487538066,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 16,
+            "allGroups": 3,
+            "multiDayReceipts": 3,
+            "pathLegal": 3,
+            "shortMissingTrack": 3,
+            "localRoadEnds": 3,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 7,
+              "dates": 7,
+              "volume": 26,
+              "from": {
+                "k": 16432,
+                "at": 16240,
+                "xy": [
+                  112,
+                  85
+                ],
+                "townCenter": false,
+                "owner": 4,
+                "claim": null,
+                "b": {
+                  "id": 29,
+                  "type": "farm",
+                  "owner": 4,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 390,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:29",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 15660,
+                "at": 15660,
+                "xy": [
+                  108,
+                  81
+                ],
+                "townCenter": true,
+                "owner": 4,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                16240,
+                16048,
+                15856,
+                15664,
+                15472,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ],
+              "legal": true,
+              "gap": 10,
+              "inScope": true,
+              "wholeCost": 11.200000000000001,
+              "affordable": false,
+              "availableWorkers": 8,
+              "latest": 1816
+            },
+            {
+              "n": 6,
+              "dates": 6,
+              "volume": 24,
+              "from": {
+                "k": 16432,
+                "at": 16240,
+                "xy": [
+                  112,
+                  85
+                ],
+                "townCenter": false,
+                "owner": 4,
+                "claim": null,
+                "b": {
+                  "id": 29,
+                  "type": "farm",
+                  "owner": 4,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 390,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:29",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 15660,
+                "at": 15660,
+                "xy": [
+                  108,
+                  81
+                ],
+                "townCenter": true,
+                "owner": 4,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                16240,
+                16048,
+                15856,
+                15855,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ],
+              "legal": true,
+              "gap": 10,
+              "inScope": true,
+              "wholeCost": 11.200000000000001,
+              "affordable": false,
+              "availableWorkers": 8,
+              "latest": 1819
+            },
+            {
+              "n": 3,
+              "dates": 3,
+              "volume": 12,
+              "from": {
+                "k": 16432,
+                "at": 16240,
+                "xy": [
+                  112,
+                  85
+                ],
+                "townCenter": false,
+                "owner": 4,
+                "claim": null,
+                "b": {
+                  "id": 29,
+                  "type": "farm",
+                  "owner": 4,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 390,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:29",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 15660,
+                "at": 15660,
+                "xy": [
+                  108,
+                  81
+                ],
+                "townCenter": true,
+                "owner": 4,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                16240,
+                16048,
+                15856,
+                15664,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ],
+              "legal": true,
+              "gap": 10,
+              "inScope": true,
+              "wholeCost": 11.200000000000001,
+              "affordable": false,
+              "availableWorkers": 8,
+              "latest": 1817
+            }
+          ],
+          "currentRail": {
+            "day": 1830,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l3369",
+              "day": 1817,
+              "kind": "cart",
+              "n": 8,
+              "from": 16432,
+              "to": 15660,
+              "path": [
+                16240,
+                16048,
+                15856,
+                15664,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ]
+            },
+            {
+              "id": "l3375",
+              "day": 1819,
+              "kind": "cart",
+              "n": 6,
+              "from": 16432,
+              "to": 15660,
+              "path": [
+                16240,
+                16048,
+                15856,
+                15855,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cash": 0.023148732706620708,
+          "free": 0,
+          "metal": 1.5,
+          "wood": 0.120000000000001,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": null,
+          "recentBeforeFilters": []
+        }
+      ],
+      "source": "系统审计-20261222\\万人自然阶梯\\D-s2026-w192-i120\\逐期完整世界\\世界-D0001830-52ce998f1.json.gz",
+      "sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae"
+    },
+    {
+      "day": 2190,
+      "pop": 418,
+      "rail": 0,
+      "freight": {
+        "built": 1,
+        "available": 0,
+        "inUse": 1,
+        "returning": 0,
+        "availableCapacity": 0,
+        "activeDemand": 4,
+        "workshops": 0,
+        "truckTrips": 19,
+        "truckUnits": 38,
+        "relayTrips": 19,
+        "relayUnits": 38,
+        "cartTrips": 3875,
+        "cartUnits": 17250.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "rows": [
+        {
+          "id": 1,
+          "tech": true,
+          "cash": 0.8678985234342753,
+          "free": 0,
+          "metal": 4.899507475813545,
+          "wood": 362.34667505697684,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 10,
+            "allGroups": 4,
+            "multiDayReceipts": 3,
+            "pathLegal": 3,
+            "shortMissingTrack": 3,
+            "localRoadEnds": 3,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 3,
+              "dates": 2,
+              "volume": 16,
+              "from": {
+                "k": 12950,
+                "at": 12949,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12568,
+                12569,
+                12761,
+                12762
+              ],
+              "legal": true,
+              "gap": 11,
+              "inScope": true,
+              "wholeCost": 12,
+              "affordable": false,
+              "availableWorkers": 1,
+              "latest": 2183
+            },
+            {
+              "n": 3,
+              "dates": 3,
+              "volume": 12,
+              "from": {
+                "k": 12950,
+                "at": 12949,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12377,
+                12569,
+                12570,
+                12762
+              ],
+              "legal": true,
+              "gap": 11,
+              "inScope": true,
+              "wholeCost": 12,
+              "affordable": false,
+              "availableWorkers": 1,
+              "latest": 2181
+            },
+            {
+              "n": 3,
+              "dates": 3,
+              "volume": 8,
+              "from": {
+                "k": 12950,
+                "at": 13141,
+                "xy": [
+                  86,
+                  67
+                ],
+                "townCenter": false,
+                "owner": 1,
+                "claim": null,
+                "b": {
+                  "id": 24,
+                  "type": "farm",
+                  "owner": 1,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 78,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:24",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 12762,
+                "at": 12762,
+                "xy": [
+                  90,
+                  66
+                ],
+                "townCenter": true,
+                "owner": 1,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                13141,
+                13333,
+                13525,
+                13526,
+                13527,
+                13528,
+                13529,
+                13530,
+                13338,
+                13146,
+                12954,
+                12762
+              ],
+              "legal": true,
+              "gap": 12,
+              "inScope": true,
+              "wholeCost": 12.8,
+              "affordable": false,
+              "availableWorkers": 1,
+              "latest": 2185
+            }
+          ],
+          "currentRail": {
+            "day": 2190,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l3923",
+              "day": 2183,
+              "kind": "cart",
+              "n": 2,
+              "from": 12950,
+              "to": 12762,
+              "path": [
+                12949,
+                12757,
+                12565,
+                12373,
+                12374,
+                12375,
+                12376,
+                12568,
+                12569,
+                12761,
+                12762
+              ]
+            },
+            {
+              "id": "l3926",
+              "day": 2185,
+              "kind": "cart",
+              "n": 4,
+              "from": 12950,
+              "to": 12762,
+              "path": [
+                13141,
+                13333,
+                13525,
+                13526,
+                13527,
+                13528,
+                13529,
+                13530,
+                13338,
+                13146,
+                12954,
+                12762
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cash": 14.39848582068467,
+          "free": 2.3984858206846695,
+          "metal": 81.5,
+          "wood": 1464.2439778679834,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 64,
+            "allGroups": 7,
+            "multiDayReceipts": 5,
+            "pathLegal": 5,
+            "shortMissingTrack": 3,
+            "localRoadEnds": 3,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 22,
+              "dates": 17,
+              "volume": 132,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 3,
+              "latest": 2190
+            },
+            {
+              "n": 24,
+              "dates": 16,
+              "volume": 116,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11450,
+                11449,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 3,
+              "latest": 2190
+            },
+            {
+              "n": 11,
+              "dates": 10,
+              "volume": 76,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11450,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 3,
+              "latest": 2182
+            },
+            {
+              "n": 2,
+              "dates": 2,
+              "volume": 8,
+              "from": {
+                "k": 13178,
+                "at": 12986,
+                "xy": [
+                  122,
+                  68
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 113,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:113",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                12986,
+                12794,
+                12793,
+                12792,
+                12791,
+                12599,
+                12407,
+                12215,
+                12023,
+                11831,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 13,
+              "inScope": false,
+              "wholeCost": 13.600000000000001,
+              "affordable": false,
+              "availableWorkers": 3,
+              "latest": 2157
+            },
+            {
+              "n": 3,
+              "dates": 3,
+              "volume": 6,
+              "from": {
+                "k": 9705,
+                "at": 9513,
+                "xy": [
+                  105,
+                  50
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 156,
+                  "type": "wood",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:156",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11254,
+                "at": 10098,
+                "xy": [
+                  118,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 40,
+                  "type": "workshop",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 499,
+                  "sector": "tools"
+                },
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": "site:40",
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                9513,
+                9514,
+                9515,
+                9516,
+                9517,
+                9518,
+                9519,
+                9711,
+                9712,
+                9713,
+                9714,
+                9906,
+                10098
+              ],
+              "legal": true,
+              "gap": 13,
+              "inScope": false,
+              "wholeCost": 13.600000000000001,
+              "affordable": false,
+              "availableWorkers": 3,
+              "latest": 2168
+            }
+          ],
+          "currentRail": {
+            "day": 2190,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l3931",
+              "day": 2190,
+              "kind": "cart",
+              "n": 2,
+              "from": 11260,
+              "to": 11247,
+              "path": [
+                11259,
+                11451,
+                11450,
+                11449,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ]
+            },
+            {
+              "id": "l3934",
+              "day": 2190,
+              "kind": "cart",
+              "n": 4,
+              "from": 11260,
+              "to": 11247,
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cash": 2.1559290080238154,
+          "free": 0,
+          "metal": 43,
+          "wood": 1164.9034103892927,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": {
+            "day": 693,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": []
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cash": 0.6044809445428149,
+          "free": 0,
+          "metal": 40,
+          "wood": 718.9371931053247,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 1,
+            "allGroups": 1,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": {
+            "day": 2190,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l3890",
+              "day": 2173,
+              "kind": "cart",
+              "n": 2,
+              "from": 16249,
+              "to": 15660,
+              "path": [
+                16056,
+                15864,
+                15672,
+                15480,
+                15479,
+                15287,
+                15286,
+                15285,
+                15284,
+                15283,
+                15282,
+                15281,
+                15280,
+                15279,
+                15278,
+                15277,
+                15276,
+                15468,
+                15660
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cash": 1.9482819774440552,
+          "free": 0,
+          "metal": 1.5,
+          "wood": 9.860012191788634,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": null,
+          "recentBeforeFilters": []
+        }
+      ],
+      "source": "系统审计-20261222\\万人自然阶梯\\D-s2026-w192-i120\\逐期完整世界\\世界-D0002190-84c3a791d.json.gz",
+      "sha256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb"
+    },
+    {
+      "day": 3630,
+      "pop": 593,
+      "rail": 0,
+      "freight": {
+        "built": 4,
+        "available": 4,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 96,
+        "activeDemand": 2,
+        "workshops": 0,
+        "truckTrips": 196,
+        "truckUnits": 392,
+        "relayTrips": 194,
+        "relayUnits": 388,
+        "cartTrips": 6713,
+        "cartUnits": 33999.79319224724,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "rows": [
+        {
+          "id": 1,
+          "tech": true,
+          "cash": 0.4754670835359161,
+          "free": 0,
+          "metal": 0.39950747581354484,
+          "wood": 597.215482004371,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": {
+            "day": 2882,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": []
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cash": 17.6544,
+          "free": 5.654399999999999,
+          "metal": 115,
+          "wood": 1547.2212639913225,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 13,
+            "allGroups": 2,
+            "multiDayReceipts": 2,
+            "pathLegal": 2,
+            "shortMissingTrack": 2,
+            "localRoadEnds": 2,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 11,
+              "dates": 10,
+              "volume": 80,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 9,
+              "latest": 3553
+            },
+            {
+              "n": 2,
+              "dates": 2,
+              "volume": 12,
+              "from": {
+                "k": 11260,
+                "at": 11259,
+                "xy": [
+                  124,
+                  58
+                ],
+                "townCenter": false,
+                "owner": 2,
+                "claim": 2,
+                "b": {
+                  "id": 83,
+                  "type": "farm",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 337,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:83",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 11247,
+                "at": 11637,
+                "xy": [
+                  111,
+                  58
+                ],
+                "townCenter": true,
+                "owner": 2,
+                "claim": null,
+                "b": {
+                  "id": 11,
+                  "type": "house",
+                  "owner": 2,
+                  "footprint": true
+                },
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 6,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                11259,
+                11451,
+                11450,
+                11449,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "legal": true,
+              "gap": 9,
+              "inScope": true,
+              "wholeCost": 10.4,
+              "affordable": false,
+              "availableWorkers": 9,
+              "latest": 3518
+            }
+          ],
+          "currentRail": {
+            "day": 3630,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l7083",
+              "day": 3552,
+              "kind": "truck",
+              "n": 2,
+              "from": 11260,
+              "to": 11247,
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ]
+            },
+            {
+              "id": "l7084",
+              "day": 3553,
+              "kind": "cart",
+              "n": 4,
+              "from": 11260,
+              "to": 11247,
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cash": 2,
+          "free": 0,
+          "metal": 58,
+          "wood": 1722.7076453815487,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": {
+            "day": 693,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": []
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cash": 2.1718252994850618,
+          "free": 0,
+          "metal": 51,
+          "wood": 1202.7220371144715,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 28,
+            "allGroups": 3,
+            "multiDayReceipts": 3,
+            "pathLegal": 3,
+            "shortMissingTrack": 3,
+            "localRoadEnds": 3,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [
+            {
+              "n": 11,
+              "dates": 10,
+              "volume": 80,
+              "from": {
+                "k": 16432,
+                "at": 16240,
+                "xy": [
+                  112,
+                  85
+                ],
+                "townCenter": false,
+                "owner": 4,
+                "claim": null,
+                "b": {
+                  "id": 29,
+                  "type": "farm",
+                  "owner": 4,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 588,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:29",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 15660,
+                "at": 15660,
+                "xy": [
+                  108,
+                  81
+                ],
+                "townCenter": true,
+                "owner": 4,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                16240,
+                16048,
+                15856,
+                15664,
+                15472,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ],
+              "legal": true,
+              "gap": 10,
+              "inScope": true,
+              "wholeCost": 11.200000000000001,
+              "affordable": false,
+              "availableWorkers": 4,
+              "latest": 3627
+            },
+            {
+              "n": 12,
+              "dates": 11,
+              "volume": 68,
+              "from": {
+                "k": 16432,
+                "at": 16240,
+                "xy": [
+                  112,
+                  85
+                ],
+                "townCenter": false,
+                "owner": 4,
+                "claim": null,
+                "b": {
+                  "id": 29,
+                  "type": "farm",
+                  "owner": 4,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 588,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:29",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 15660,
+                "at": 15660,
+                "xy": [
+                  108,
+                  81
+                ],
+                "townCenter": true,
+                "owner": 4,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                16240,
+                16048,
+                15856,
+                15855,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ],
+              "legal": true,
+              "gap": 10,
+              "inScope": true,
+              "wholeCost": 11.200000000000001,
+              "affordable": false,
+              "availableWorkers": 4,
+              "latest": 3630
+            },
+            {
+              "n": 5,
+              "dates": 5,
+              "volume": 28,
+              "from": {
+                "k": 16432,
+                "at": 16240,
+                "xy": [
+                  112,
+                  85
+                ],
+                "townCenter": false,
+                "owner": 4,
+                "claim": null,
+                "b": {
+                  "id": 29,
+                  "type": "farm",
+                  "owner": 4,
+                  "footprint": true
+                },
+                "firm": {
+                  "id": 588,
+                  "sector": "food"
+                },
+                "hasAccess": true,
+                "accessDist": 1,
+                "validSite": "site:29",
+                "realStation": null,
+                "land": true
+              },
+              "to": {
+                "k": 15660,
+                "at": 15660,
+                "xy": [
+                  108,
+                  81
+                ],
+                "townCenter": true,
+                "owner": 4,
+                "claim": null,
+                "b": null,
+                "firm": null,
+                "hasAccess": true,
+                "accessDist": 0,
+                "validSite": null,
+                "realStation": null,
+                "land": true
+              },
+              "path": [
+                16240,
+                16048,
+                15856,
+                15664,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ],
+              "legal": true,
+              "gap": 10,
+              "inScope": true,
+              "wholeCost": 11.200000000000001,
+              "affordable": false,
+              "availableWorkers": 4,
+              "latest": 3617
+            }
+          ],
+          "currentRail": {
+            "day": 3630,
+            "stage": "待合法、连续且实名的铁路两端",
+            "note": null
+          },
+          "recentBeforeFilters": [
+            {
+              "id": "l7131",
+              "day": 3629,
+              "kind": "cart",
+              "n": 2,
+              "from": 16432,
+              "to": 15660,
+              "path": [
+                16240,
+                16048,
+                15856,
+                15855,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ]
+            },
+            {
+              "id": "l7133",
+              "day": 3630,
+              "kind": "cart",
+              "n": 10,
+              "from": 16432,
+              "to": 15660,
+              "path": [
+                16240,
+                16048,
+                15856,
+                15855,
+                15663,
+                15471,
+                15470,
+                15469,
+                15468,
+                15660
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cash": 2,
+          "free": 0,
+          "metal": 3.488339931252204,
+          "wood": 56.69774107795226,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": null,
+          "recentBeforeFilters": []
+        },
+        {
+          "id": 6,
+          "tech": true,
+          "cash": 0.3694141218501634,
+          "free": 0,
+          "metal": 1,
+          "wood": 157.99444111551907,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": null,
+          "recentBeforeFilters": []
+        },
+        {
+          "id": 7,
+          "tech": true,
+          "cash": 7.063947450179586,
+          "free": 0,
+          "metal": 1.892695520590157,
+          "wood": 102.01370690353166,
+          "finishedRail": 0,
+          "funnel": {
+            "recent": 0,
+            "allGroups": 0,
+            "multiDayReceipts": 0,
+            "pathLegal": 0,
+            "shortMissingTrack": 0,
+            "localRoadEnds": 0,
+            "bothCargoSites": 0,
+            "cashAndMaterialsForEverything": 0,
+            "availableOnsiteOrReachableWorker": 0
+          },
+          "groups": [],
+          "currentRail": null,
+          "recentBeforeFilters": []
+        }
+      ],
+      "source": "系统审计-20261222\\万人自然阶梯\\D-s2026-w192-i120\\最近世界.json.gz",
+      "sha256": "56fbcf322a1db020c013b85548f6217719018ba709ecdcd448c2a775ca5625e2"
+    }
+  ]
+}

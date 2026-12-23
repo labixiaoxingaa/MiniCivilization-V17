@@ -1,0 +1,121 @@
+{
+  "scope": "controlled paid commercial/production rules, not natural growth",
+  "original_sha256": "23fe402c07c87928ad30646f9cbe65093e83febbf81b5777a45e3b718adedabc",
+  "candidate_sha256": "e3a9b54e2a0c1dd939f2c0b92c55376ff983a3d8932f1f69494c575d4a37f71d",
+  "variants": {
+    "baseline": {
+      "routes": {
+        "openEdges": 1,
+        "firstPairLegal": false
+      },
+      "oneAffordable": null,
+      "oneNeeded": {
+        "n": 2,
+        "price": 2.79,
+        "purpose": null,
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "noSaleableInventory": true,
+      "noCash": true,
+      "empty": true,
+      "unreachable": true,
+      "alternate": null,
+      "pageErrors": []
+    },
+    "candidate": {
+      "routes": {
+        "openEdges": 1,
+        "firstPairLegal": false
+      },
+      "oneAffordable": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "oneNeeded": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "noSaleableInventory": true,
+      "noCash": true,
+      "empty": true,
+      "unreachable": true,
+      "alternate": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "fullReversalBeforeTravel": true,
+      "receipt": {
+        "ledger": [
+          {
+            "day": 12,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "签收"
+          },
+          {
+            "day": 11,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "发货"
+          }
+        ],
+        "n": 1,
+        "sourceBefore": 4,
+        "sourceAfter": 3,
+        "buyerBefore": 0,
+        "buyerAfter": 1,
+        "sellerGain": 1.3999999999999986,
+        "duplicatePrevented": true
+      },
+      "production": {
+        "site": 11,
+        "buildShifts": 5,
+        "buildWages": 7,
+        "operatingWages": 2.8000000000000007,
+        "siliconProduced": 4,
+        "chipsProduced": 1,
+        "endPower": 4.5,
+        "endWater": 2.5,
+        "chipScrap": 2,
+        "materialsAtOpening": {
+          "steel": 0,
+          "part": 0,
+          "wire": 0
+        }
+      },
+      "sale": {
+        "manufactured": 5,
+        "delivered": 1,
+        "paid": 3.59,
+        "sellerRemaining": 4,
+        "buyerChip": 1,
+        "payrollAllProduction": 5.600000000000001,
+        "electricityUsed": 5.5,
+        "coolingUsed": 3.5,
+        "rareConsumed": 3,
+        "chipScrap": 4,
+        "saleType": "civic treasury (not private company profit)",
+        "noPowerOrCoolingBlocksProduction": true
+      },
+      "pageErrors": []
+    }
+  }
+}

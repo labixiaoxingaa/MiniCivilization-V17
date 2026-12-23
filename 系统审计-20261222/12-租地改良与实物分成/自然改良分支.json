@@ -1,0 +1,71 @@
+{
+  "origin": 3780,
+  "days": 42,
+  "samples": [
+    {
+      "day": 3780,
+      "pop": 633,
+      "births": 306,
+      "deaths": 0,
+      "newcomers": 207,
+      "agreements": {},
+      "plots": {},
+      "account": {},
+      "publicClaim": 0,
+      "rentPaid": 0
+    },
+    {
+      "day": 3783,
+      "pop": 636,
+      "births": 306,
+      "deaths": 0,
+      "newcomers": 210,
+      "agreements": {},
+      "plots": {},
+      "account": {},
+      "publicClaim": 0,
+      "rentPaid": 0
+    },
+    {
+      "day": 3792,
+      "pop": 636,
+      "births": 306,
+      "deaths": 0,
+      "newcomers": 210,
+      "agreements": {},
+      "plots": {},
+      "account": {},
+      "publicClaim": 0,
+      "rentPaid": 0
+    },
+    {
+      "day": 3816,
+      "pop": 642,
+      "births": 306,
+      "deaths": 0,
+      "newcomers": 216,
+      "agreements": {},
+      "plots": {},
+      "account": {},
+      "publicClaim": 0,
+      "rentPaid": 0
+    },
+    {
+      "day": 3822,
+      "pop": 642,
+      "births": 306,
+      "deaths": 0,
+      "newcomers": 216,
+      "agreements": {},
+      "plots": {},
+      "account": {},
+      "publicClaim": 0,
+      "rentPaid": 0
+    }
+  ],
+  "scope": "Actual post-load branch; intact real D3780 world under G+lease candidate, no manual actions, relocation, funds, crops or conditions after load; not a from-zero H world.",
+  "pageErrors": [],
+  "source": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "snapshot": "ca1da70733798ea3e2f4bcd1fd1e0126a18210d30453ac43f9daa985f5d16941",
+  "candidate": "87b1103967a8ce3647769f5847a7091df291713c5f5c628b53f726d01504a8af"
+}

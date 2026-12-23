@@ -1,0 +1,91 @@
+{
+  "checks": [
+    "mature host and legal office 1",
+    "available officer 1",
+    "mature host and legal office 2",
+    "available officer 2",
+    "two actual home-origin employees located",
+    "no actual trade or paid commute cannot propose",
+    "actual employer wage and goods leave firm for 2 D71",
+    "actual employer wage and goods leave firm for 6 D71",
+    "actual employer wage and goods leave firm for 2 D72",
+    "actual employer wage and goods leave firm for 6 D72",
+    "actual employer wage and goods leave firm for 2 D73",
+    "actual employer wage and goods leave firm for 6 D73",
+    "actual two workers and three dated workdays constitute an auditable link",
+    "insolvent local cannot propose",
+    "diplomatic distrust cannot propose",
+    "bilateral plan from funded competent towns",
+    "officer cannot sign another towns office",
+    "first local household majority authorized by real officer",
+    "second majority rejected; no union, nor fee",
+    "actual employer wage and goods leave firm for 2 D110",
+    "actual employer wage and goods leave firm for 6 D110",
+    "actual employer wage and goods leave firm for 2 D111",
+    "actual employer wage and goods leave firm for 6 D111",
+    "actual employer wage and goods leave firm for 2 D112",
+    "actual employer wage and goods leave firm for 6 D112",
+    "actual daily planner reopens after cooling off",
+    "normal resident turn offers ratification",
+    "normal resident turn offers ratification",
+    "even unanimous proposals do not create sovereignty before service",
+    "actual employer wage and goods leave firm for 2 D121",
+    "withheld service if either treasury below protected floor",
+    "work town has a real residential address",
+    "actual employer wage and goods leave firm for 2 D122",
+    "different passport while home and workplace share town cannot activate public commuter benefit",
+    "actual employer wage and goods leave firm for 2 D123",
+    "charter activates after service only; same federal but distinct municipal sovereignty",
+    "each member pays .25; worker receives .50 in addition to actual employer wage; cash conserved",
+    "auditable grant with identities, allocation and amount",
+    "same signed shift cannot pay again",
+    "member government cannot declare internal conflict",
+    "no legacy imperial 7% remittance between consenting peers",
+    "federal roll is sum of unique member registers",
+    "metro counts only actually connected worker households, not both whole town rolls",
+    "actual employer wage and goods leave firm for 7 D123",
+    "new domestic-only payroll must not inflate a cross-center catchment",
+    "no birth, reassignment, house transfer or disappearance"
+  ],
+  "ids": [
+    1,
+    2
+  ],
+  "day": 123,
+  "union": "f1",
+  "seat": 1,
+  "sovereign": 60,
+  "metro": {
+    "centers": [
+      1,
+      2
+    ],
+    "verifiedHomeHouseholds": 2,
+    "workers": 2,
+    "servedResidents": 14
+  },
+  "paid": 0.5,
+  "receipt": {
+    "day": 123,
+    "union": "f1",
+    "person": 2,
+    "firm": 99872,
+    "from": 1,
+    "to": 2,
+    "left": 0.25,
+    "right": 0.25,
+    "received": 0.5
+  },
+  "people": 80,
+  "persistenceExit": {
+    "restored": true,
+    "majorityExit": true,
+    "idleDissolution": true,
+    "localTreasuriesUnchanged": true,
+    "baseSovereigns": [
+      1,
+      2
+    ]
+  },
+  "pageErrors": []
+}

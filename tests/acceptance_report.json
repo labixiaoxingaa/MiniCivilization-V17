@@ -1,0 +1,332 @@
+{
+  "seed": 2026,
+  "initial": 80,
+  "target": 800,
+  "snapshots": [
+    {
+      "day": 102,
+      "pop": 80,
+      "registry": 80,
+      "births": 0,
+      "deaths": 0,
+      "tech": 13,
+      "tribesN": 4,
+      "wars": 0,
+      "battles": 0,
+      "food": 367.4,
+      "perCapFood": 4.59,
+      "shortages": 4,
+      "gini": 0.6803,
+      "avgMood": 0.616,
+      "money": 550.6,
+      "m0": 654.1,
+      "perCapMoney": 8.177,
+      "deposits": 0,
+      "bankLoss": 0,
+      "bankMoney": 0,
+      "starved": 0,
+      "cropHouses": 10,
+      "farmInputsMade": 0,
+      "farmInputsSold": 0,
+      "farmInputsApplied": 0,
+      "freightTrips": 33,
+      "noRouteFirms": 0,
+      "crCreated": 0,
+      "crVerified": 0,
+      "crShared": 0,
+      "nanCount": 0,
+      "borderTransfers": 0,
+      "settlements": 0,
+      "tributary": 0,
+      "wall": 9.2
+    },
+    {
+      "day": 302,
+      "pop": 81,
+      "registry": 81,
+      "births": 1,
+      "deaths": 0,
+      "tech": 27,
+      "tribesN": 4,
+      "wars": 2,
+      "battles": 30,
+      "food": 290.7,
+      "perCapFood": 3.59,
+      "shortages": 4,
+      "gini": 0.7641,
+      "avgMood": 0.565,
+      "money": 865.2,
+      "m0": 1245.1,
+      "perCapMoney": 15.372,
+      "deposits": 18.7,
+      "bankLoss": 28,
+      "bankMoney": 8.7,
+      "starved": 0,
+      "cropHouses": 11,
+      "farmInputsMade": 0,
+      "farmInputsSold": 0,
+      "farmInputsApplied": 0,
+      "freightTrips": 232,
+      "noRouteFirms": 0,
+      "crCreated": 0,
+      "crVerified": 0,
+      "crShared": 0,
+      "nanCount": 0,
+      "borderTransfers": 1,
+      "settlements": 2,
+      "tributary": 0,
+      "wall": 30.0
+    },
+    {
+      "day": 502,
+      "pop": 90,
+      "registry": 91,
+      "births": 5,
+      "deaths": 1,
+      "tech": 42,
+      "tribesN": 4,
+      "wars": 10,
+      "battles": 127,
+      "food": 431.4,
+      "perCapFood": 4.79,
+      "shortages": 0,
+      "gini": 0.8413,
+      "avgMood": 0.591,
+      "money": 1087.2,
+      "m0": 1316.4,
+      "perCapMoney": 14.627,
+      "deposits": 316.4,
+      "bankLoss": 94.3,
+      "bankMoney": 301.1,
+      "starved": 0,
+      "cropHouses": 18,
+      "farmInputsMade": 0,
+      "farmInputsSold": 0,
+      "farmInputsApplied": 0,
+      "freightTrips": 475,
+      "noRouteFirms": 0,
+      "crCreated": 0,
+      "crVerified": 0,
+      "crShared": 0,
+      "nanCount": 0,
+      "borderTransfers": 4,
+      "settlements": 5,
+      "tributary": 0,
+      "wall": 52.0
+    },
+    {
+      "day": 702,
+      "pop": 106,
+      "registry": 109,
+      "births": 11,
+      "deaths": 3,
+      "tech": 60,
+      "tribesN": 4,
+      "wars": 14,
+      "battles": 188,
+      "food": 371.3,
+      "perCapFood": 3.5,
+      "shortages": 20,
+      "gini": 0.9112,
+      "avgMood": 0.57,
+      "money": 242.6,
+      "m0": 759,
+      "perCapMoney": 7.16,
+      "deposits": 1267.3,
+      "bankLoss": 269.1,
+      "bankMoney": 1201.4,
+      "starved": 0,
+      "cropHouses": 18,
+      "farmInputsMade": 0,
+      "farmInputsSold": 0,
+      "farmInputsApplied": 0,
+      "freightTrips": 801,
+      "noRouteFirms": 0,
+      "crCreated": 0,
+      "crVerified": 0,
+      "crShared": 0,
+      "nanCount": 0,
+      "borderTransfers": 4,
+      "settlements": 5,
+      "tributary": 0,
+      "wall": 77.2
+    },
+    {
+      "day": 802,
+      "pop": 109,
+      "registry": 114,
+      "births": 13,
+      "deaths": 5,
+      "tech": 61,
+      "tribesN": 4,
+      "wars": 17,
+      "battles": 230,
+      "food": 482.1,
+      "perCapFood": 4.42,
+      "shortages": 5,
+      "gini": 0.9095,
+      "avgMood": 0.598,
+      "money": 295.8,
+      "m0": 678.8,
+      "perCapMoney": 6.228,
+      "deposits": 1508.3,
+      "bankLoss": 294.9,
+      "bankMoney": 1415.3,
+      "starved": 0,
+      "cropHouses": 18,
+      "farmInputsMade": 0,
+      "farmInputsSold": 0,
+      "farmInputsApplied": 0,
+      "freightTrips": 943,
+      "noRouteFirms": 0,
+      "crCreated": 0,
+      "crVerified": 0,
+      "crShared": 0,
+      "nanCount": 0,
+      "borderTransfers": 4,
+      "settlements": 5,
+      "tributary": 0,
+      "wall": 90.3
+    },
+    {
+      "day": 802,
+      "pop": 109,
+      "registry": 114,
+      "births": 13,
+      "deaths": 5,
+      "tech": 61,
+      "tribesN": 4,
+      "wars": 17,
+      "battles": 230,
+      "food": 482.1,
+      "perCapFood": 4.42,
+      "shortages": 5,
+      "gini": 0.9095,
+      "avgMood": 0.598,
+      "money": 295.8,
+      "m0": 678.8,
+      "perCapMoney": 6.228,
+      "deposits": 1508.3,
+      "bankLoss": 294.9,
+      "bankMoney": 1415.3,
+      "starved": 0,
+      "cropHouses": 18,
+      "farmInputsMade": 0,
+      "farmInputsSold": 0,
+      "farmInputsApplied": 0,
+      "freightTrips": 943,
+      "noRouteFirms": 0,
+      "crCreated": 0,
+      "crVerified": 0,
+      "crShared": 0,
+      "nanCount": 0,
+      "borderTransfers": 4,
+      "settlements": 5,
+      "tributary": 0,
+      "wall": 91.2
+    }
+  ],
+  "inject": {
+    "cropFactor": {
+      "base": 1,
+      "withFarm": 1.1,
+      "withIrrig": 1.2,
+      "withAll": 1.4
+    },
+    "farmInputsCert": [
+      true,
+      true,
+      false
+    ],
+    "disasterMitigation": {
+      "greenhouseDrought": 0.75,
+      "irrigationDrought": 0.35,
+      "noneDrought": 0,
+      "greenhouseFrost": 0.75
+    },
+    "coupleChild": 2,
+    "researchDamp": 0.5
+  },
+  "errors": [],
+  "server_checks": {
+    "MAX_JOURNAL_LINES": 20000,
+    "trimmed_to": 20000
+  },
+  "final_day": 802,
+  "stalled": 0,
+  "wall_seconds": 90.9,
+  "nan_live": 0,
+  "save_status": {
+    "len": 14,
+    "hasNaN": false
+  },
+  "verdict": {
+    "veto": [
+      [
+        "PASS",
+        "无 pageerror、无 4xx/5xx"
+      ],
+      [
+        "PASS",
+        "人口 109 ∈ (0,20000)"
+      ],
+      [
+        "PASS",
+        "step 正常推进至 802 天"
+      ],
+      [
+        "PASS",
+        "money/food 全为有限数"
+      ]
+    ],
+    "chain": [
+      [
+        "PASS",
+        "cropFactor16 读 farming：1.000 → 1.100 (+10%)"
+      ],
+      [
+        "PASS",
+        "人均食物 day102=4.59 → day802=4.42（无倒退）"
+      ]
+    ],
+    "deadfunc": [
+      [
+        "PASS",
+        "farmInputsCertified22 认证 chemistry=True biology=True none=False（biology 放闸）"
+      ],
+      [
+        "WARN",
+        "800天内农资未自然产出 made=0（接线已通过认证注入验证）"
+      ],
+      [
+        "PASS",
+        "货运 trip 总数=943"
+      ],
+      [
+        "WARN",
+        "800天内无转种（需要 farming+irrigation+education 且多季湿田，接线在 cropResearch20.js 已确认）"
+      ],
+      [
+        "PASS",
+        "温室减灾 greenhouse→drought=0.75 frost=0.75（irrigation→drought=0.35）"
+      ]
+    ],
+    "war": [
+      [
+        "PASS",
+        "出现 border_transfer 和约 4 次（共 5 次停战）"
+      ]
+    ],
+    "money": [
+      [
+        "PASS",
+        "人均 M0 未指数增长：['8.18', '15.37', '14.63', '7.16', '6.23', '6.23']"
+      ],
+      [
+        "PASS",
+        "坏账核销 bank.loss=294.9 > 0"
+      ]
+    ],
+    "overall": "PASS"
+  }
+}

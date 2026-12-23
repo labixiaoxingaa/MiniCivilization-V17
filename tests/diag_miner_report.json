@@ -1,0 +1,541 @@
+{
+  "seed": 2029,
+  "target": 400,
+  "snaps": [
+    {
+      "day": 27,
+      "pop": 80,
+      "tech": 7,
+      "metalTribes": 0,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        }
+      ],
+      "miners": 0,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 0,
+      "bestMinerScore": -99,
+      "bestMiner": null,
+      "avgCurRoleScore": 0,
+      "wouldSwitch": 0,
+      "roleCounts": {
+        "0": 27,
+        "1": 27,
+        "2": 26
+      }
+    },
+    {
+      "day": 77,
+      "pop": 80,
+      "tech": 22,
+      "metalTribes": 1,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        }
+      ],
+      "miners": 0,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 0,
+      "bestMinerScore": 0.68,
+      "bestMiner": {
+        "name": "阿禾 41",
+        "role": 1,
+        "age": 90,
+        "ambition": 0.79,
+        "kind": 0.05,
+        "skill": 0.95
+      },
+      "avgCurRoleScore": 0.16,
+      "wouldSwitch": 3,
+      "roleCounts": {
+        "0": 27,
+        "1": 27,
+        "2": 26
+      }
+    },
+    {
+      "day": 127,
+      "pop": 80,
+      "tech": 33,
+      "metalTribes": 1,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        }
+      ],
+      "miners": 0,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 0,
+      "bestMinerScore": 0.68,
+      "bestMiner": {
+        "name": "阿禾 41",
+        "role": 1,
+        "age": 90,
+        "ambition": 0.79,
+        "kind": 0.05,
+        "skill": 1.03
+      },
+      "avgCurRoleScore": 0.17,
+      "wouldSwitch": 3,
+      "roleCounts": {
+        "0": 27,
+        "1": 27,
+        "2": 26
+      }
+    },
+    {
+      "day": 177,
+      "pop": 83,
+      "tech": 37,
+      "metalTribes": 2,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘国",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 1,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0.5,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        }
+      ],
+      "miners": 0,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 1,
+      "bestMinerScore": 0.7,
+      "bestMiner": {
+        "name": "宁宁 82",
+        "role": 1,
+        "age": 41,
+        "ambition": 0.84,
+        "kind": 0.06,
+        "skill": 0
+      },
+      "avgCurRoleScore": 0.31,
+      "wouldSwitch": 4,
+      "roleCounts": {
+        "0": 29,
+        "1": 22,
+        "2": 18,
+        "5": 5,
+        "6": 1,
+        "7": 4,
+        "8": 3,
+        "9": 1
+      }
+    },
+    {
+      "day": 227,
+      "pop": 83,
+      "tech": 42,
+      "metalTribes": 3,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘国",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 1,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": false,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.8,
+          "stockTools": 0
+        }
+      ],
+      "miners": 2,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 2,
+      "bestMinerScore": 0.7,
+      "bestMiner": {
+        "name": "宁宁 82",
+        "role": 1,
+        "age": 41,
+        "ambition": 0.84,
+        "kind": 0.06,
+        "skill": 0.32
+      },
+      "avgCurRoleScore": 0.48,
+      "wouldSwitch": 4,
+      "roleCounts": {
+        "0": 29,
+        "1": 20,
+        "2": 15,
+        "3": 2,
+        "5": 5,
+        "6": 2,
+        "7": 4,
+        "8": 5,
+        "9": 1
+      }
+    },
+    {
+      "day": 277,
+      "pop": 82,
+      "tech": 45,
+      "metalTribes": 4,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘国",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 0.9,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.2,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        }
+      ],
+      "miners": 3,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 2,
+      "bestMinerScore": 0.74,
+      "bestMiner": {
+        "name": "林溪 67",
+        "role": 0,
+        "age": 94,
+        "ambition": 0.97,
+        "kind": 0.15,
+        "skill": 5.14
+      },
+      "avgCurRoleScore": 0.61,
+      "wouldSwitch": 6,
+      "roleCounts": {
+        "0": 30,
+        "1": 18,
+        "2": 15,
+        "3": 3,
+        "5": 5,
+        "6": 2,
+        "7": 4,
+        "8": 4,
+        "9": 1
+      }
+    },
+    {
+      "day": 327,
+      "pop": 91,
+      "tech": 45,
+      "metalTribes": 4,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘国",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 0.9,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.8,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        }
+      ],
+      "miners": 4,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 2,
+      "bestMinerScore": 0.74,
+      "bestMiner": {
+        "name": "林溪 67",
+        "role": 0,
+        "age": 94,
+        "ambition": 0.97,
+        "kind": 0.15,
+        "skill": 5.68
+      },
+      "avgCurRoleScore": 0.59,
+      "wouldSwitch": 6,
+      "roleCounts": {
+        "0": 35,
+        "1": 20,
+        "2": 16,
+        "3": 4,
+        "5": 5,
+        "6": 2,
+        "7": 4,
+        "8": 4,
+        "9": 1
+      }
+    },
+    {
+      "day": 377,
+      "pop": 85,
+      "tech": 50,
+      "metalTribes": 4,
+      "oreInfo": [
+        {
+          "id": 1,
+          "name": "玄丘国",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 0,
+          "stockMetal": 0.9,
+          "stockTools": 0
+        },
+        {
+          "id": 2,
+          "name": "金峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 21,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        },
+        {
+          "id": 3,
+          "name": "云禾部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.8,
+          "stockTools": 0
+        },
+        {
+          "id": 4,
+          "name": "枫峰部落",
+          "metal": true,
+          "ore": 141,
+          "nearOre": 22,
+          "stockMetal": 0.7,
+          "stockTools": 0
+        }
+      ],
+      "miners": 3,
+      "minersMining": 0,
+      "metalToolsFlow": 0,
+      "metalFlow": 2,
+      "bestMinerScore": 0.74,
+      "bestMiner": {
+        "name": "林溪 67",
+        "role": 0,
+        "age": 95,
+        "ambition": 0.97,
+        "kind": 0.15,
+        "skill": 5.83
+      },
+      "avgCurRoleScore": 0.63,
+      "wouldSwitch": 6,
+      "roleCounts": {
+        "0": 34,
+        "1": 18,
+        "2": 14,
+        "3": 3,
+        "5": 7,
+        "6": 2,
+        "7": 3,
+        "8": 4
+      }
+    }
+  ],
+  "errors": [],
+  "wall": 67.4
+}

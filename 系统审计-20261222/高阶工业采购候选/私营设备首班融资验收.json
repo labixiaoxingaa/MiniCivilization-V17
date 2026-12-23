@@ -1,0 +1,164 @@
+{
+  "world_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "advance_sha256": "af911fdf38cfc4f7775e07845cdac77226eb024af592c5370fafa4f083dbfee1",
+  "scope": "Controlled eligible private buyer in matched initial conditions; not natural profitability, tax or growth.",
+  "paidConstruction": {
+    "fixedDay": 1830,
+    "steelOrder": 1,
+    "steelPrice": 1.4,
+    "steelSigned": 1,
+    "realPartsUsed": 1,
+    "realWireUsed": 2,
+    "source": 142,
+    "station": 223,
+    "newPlant": 236,
+    "sourceToStation": 19,
+    "stationToNewBuiltPlant": 15,
+    "crew": 3,
+    "shifts": 5,
+    "wages": 7.000000000000001,
+    "oldSiteUnmoved": true,
+    "industrialEnergyInjected": 0,
+    "siliconProducedByFixture": 0,
+    "boundary": "planned import, physical construction and reachability; current site staffing, electricity delivered and production are not claimed"
+  },
+  "baseline": {
+    "nativeBuyerCount": 0,
+    "publicFunding": null,
+    "sourcePath": 13,
+    "sitePath": 15,
+    "plant": 236,
+    "firstShift": false,
+    "stockSi": 0,
+    "treasuryChangeForProduction": 0,
+    "buyerBalance": 35,
+    "bills": [
+      {
+        "day": 1842,
+        "generated": 12,
+        "fuelBurnt": 1,
+        "station": 223,
+        "stationOnSite": 14,
+        "ordinaryKwhKeptOutOfIndustrialPool": 6.64168,
+        "facilityBudget": 1,
+        "stationCapacity": 9,
+        "maintenanceWood": 0
+      }
+    ]
+  },
+  "candidate": {
+    "nativeBuyerCount": 0,
+    "buyerIsControlled": true,
+    "publicFunding": null,
+    "privateCost": 5.4,
+    "prepaid": 5.4,
+    "setupRepairInput": 1,
+    "setupRepairWage": 1.4,
+    "stationWagesPaidSeparately": 2.1999999999999997,
+    "workerCashGained": 2.8,
+    "treasuryWagesForIndustrialContract": 0,
+    "signedReceipt": 2.6,
+    "realFirmCapitalUses": 30,
+    "sourcePath": 13,
+    "sitePath": 15,
+    "materialUse": {
+      "sand": 2,
+      "rare": 1,
+      "part": 1,
+      "processCoal": 1,
+      "cooling": 1.5
+    },
+    "bills": [
+      {
+        "day": 1842,
+        "generated": 12,
+        "fuelBurnt": 1,
+        "station": 223,
+        "stationOnSite": 14,
+        "ordinaryKwhKeptOutOfIndustrialPool": 6.64168,
+        "facilityBudget": 1,
+        "stationCapacity": 9,
+        "maintenanceWood": 0
+      },
+      {
+        "day": 1843,
+        "generated": 12,
+        "fuelBurnt": 1,
+        "station": 223,
+        "stationOnSite": 14,
+        "ordinaryKwhKeptOutOfIndustrialPool": 6.64168,
+        "facilityBudget": 1.5,
+        "stationCapacity": 9,
+        "maintenanceWood": 0
+      }
+    ],
+    "firstShift": true,
+    "manufacturedSi": 4,
+    "physicalOrderReceived": 1,
+    "negativeGuards": {
+      "poorBuyer": true,
+      "noSales": true,
+      "debtor": true,
+      "noUsablePower": true,
+      "unworkedCancelRefund": true
+    }
+  },
+  "interrupted": {
+    "nativeBuyerCount": 0,
+    "buyerIsControlled": true,
+    "publicFunding": null,
+    "privateCost": 5.4,
+    "prepaid": 5.4,
+    "setupRepairInput": 1,
+    "setupRepairWage": 1.4,
+    "stationWagesPaidSeparately": 2.1999999999999997,
+    "workerCashGained": 2.8,
+    "treasuryWagesForIndustrialContract": 0,
+    "signedReceipt": 2.6,
+    "realFirmCapitalUses": 30,
+    "sourcePath": 13,
+    "sitePath": 15,
+    "materialUse": {
+      "sand": 2,
+      "rare": 1,
+      "part": 1,
+      "processCoal": 1,
+      "cooling": 1.5
+    },
+    "bills": [
+      {
+        "day": 1842,
+        "generated": 12,
+        "fuelBurnt": 1,
+        "station": 223,
+        "stationOnSite": 14,
+        "ordinaryKwhKeptOutOfIndustrialPool": 6.64168,
+        "facilityBudget": 1,
+        "stationCapacity": 9,
+        "maintenanceWood": 0
+      },
+      {
+        "day": 1843,
+        "generated": 12,
+        "fuelBurnt": 1,
+        "station": 223,
+        "stationOnSite": 14,
+        "ordinaryKwhKeptOutOfIndustrialPool": 6.64168,
+        "facilityBudget": 1.5,
+        "stationCapacity": 9,
+        "maintenanceWood": 0
+      }
+    ],
+    "firstShift": true,
+    "manufacturedSi": 4,
+    "physicalOrderReceived": 1,
+    "negativeGuards": {
+      "poorBuyer": true,
+      "noSales": true,
+      "debtor": true,
+      "noUsablePower": true,
+      "unworkedCancelRefund": true,
+      "interruptedRefundAndTitle": true
+    }
+  }
+}

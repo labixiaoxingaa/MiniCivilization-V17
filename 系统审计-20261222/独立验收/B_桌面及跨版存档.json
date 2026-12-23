@@ -1,0 +1,13 @@
+{
+  "browser": {
+    "exit": 0,
+    "stdout": "old=>new {\"pre\": {\"ui\": \"已保存 · 第 350 天\", \"mode\": \"IndexedDB\", \"damaged\": false}, \"old\": {\"day\": 350, \"pop\": 103, \"registered\": 103, \"births\": 5, \"deaths\": 0, \"newcomers\": 18, \"treasury\": [[1, 9.290471], [2, 9.184274], [3, 0.19512], [4, 13.407838]], \"seed\": \"2027\", \"grid\": [96, 64], \"families\": 5, \"seats\": 802, \"first\": [1, 2, 3, 4]}, \"restored\": {\"day\": 350, \"pop\": 103, \"registered\": 103, \"births\": 5, \"deaths\": 0, \"newcomers\": 18, \"treasury\": [[1, 9.290471], [2, 9.184274], [3, 0.19512], [4, 13.407838]], \"seed\": \"2027\", \"grid\": [96, 64], \"families\": 5, \"seats\": 802, \"first\": [1, 2, 3, 4]}}\ncontinued {\"state\": {\"day\": 360, \"pop\": 106, \"registered\": 106, \"births\": 5, \"deaths\": 0, \"newcomers\": 21, \"treasury\": [[1, 8.320512], [2, 10.701116], [3, 0.778821], [4, 4.815512]], \"seed\": \"2027\", \"grid\": [96, 64], \"families\": 5, \"seats\": 823, \"first\": [1, 2, 3, 4]}, \"controls\": {\"day\": 360, \"save\": \"已保存 · 第 360 天\", \"crash\": false, \"mode\": \"IndexedDB\"}, \"widths\": {\"1280\": 1280, \"960\": 960, \"390\": 390}, \"errors\": []}\n",
+    "stderr": ""
+  },
+  "desktop": {
+    "entry": "Start.cmd --smoke",
+    "exit": 0,
+    "day": 2,
+    "title": "V17.0.0 · 微型文明 · 自主演化"
+  }
+}

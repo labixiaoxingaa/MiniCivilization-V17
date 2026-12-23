@@ -1,0 +1,1324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="industry15.css">
+<link rel="stylesheet" href="modern16.css">
+<title>V17.0.0 · 微型文明 · 自主演化</title>
+<style>
+:root{color-scheme:dark;--bg:#101613;--panel:#1a241e;--line:#34473a;--text:#e9eee4;--sub:#a5b5a9;--green:#c3e59e;--amber:#efbe79;--cyan:#7fcdc5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"Microsoft YaHei",system-ui,sans-serif;font-size:14px}button,input,select{font:inherit}button{border:1px solid var(--line);border-radius:9px;padding:9px 13px;background:#26362a;color:var(--text);cursor:pointer}button:hover{background:#38513d}button.primary{background:var(--green);color:#152419;font-weight:700}button.danger{color:#ffbda8}input[type=range]{accent-color:var(--green);width:100%}input[type=number],select{background:#111c16;color:var(--text);border:1px solid var(--line);border-radius:7px;padding:7px;width:100%}header{max-width:1500px;margin:auto;padding:28px 24px 16px;display:flex;align-items:end;justify-content:space-between;gap:20px}h1{margin:5px 0;font-size:34px;letter-spacing:-1px}h2{font-size:17px;margin:0 0 12px}p{margin:0;color:var(--sub);line-height:1.6}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--green);font-weight:bold}.status{display:flex;align-items:center;gap:8px;color:var(--green);white-space:nowrap}.status i{width:9px;height:9px;border-radius:50%;background:var(--green)}main{max-width:1500px;margin:auto;padding:0 24px 32px}.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:12px}.metric,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.metric span{color:var(--sub);font-size:12px}.metric b{display:block;font-size:27px;font-variant-numeric:tabular-nums;margin:5px 0 2px}.metric small{color:#aebdac}.grid{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:12px}.world{padding:14px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}.toolbar h2{margin:0}.actions{display:flex;gap:6px;flex-wrap:wrap}.mapwrap{position:relative;background:#0d1712;border-radius:9px;overflow:hidden;border:1px solid #364b3a}canvas{display:block;width:100%;height:auto}#map{aspect-ratio:96/64;cursor:crosshair}.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--sub);font-size:12px;margin-top:10px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.side{display:grid;align-content:start;gap:12px}.control{margin:11px 0}.control label{display:flex;justify-content:space-between;color:var(--sub);margin-bottom:3px}.control strong{color:#e5eadf}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two button{width:100%}.divider{border-top:1px solid var(--line);margin:13px 0}.lower{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.chart{height:185px}.logs{height:184px;overflow:auto;font-size:12px;line-height:1.7}.log{padding:6px 0;border-bottom:1px solid #2c3b30}.log span{color:var(--amber);margin-right:6px}.log.major{background:#f0cf8a14;border-left:3px solid var(--amber);padding-left:8px;border-radius:4px}.log.major span{color:#ffd98a;font-weight:700}.details{min-height:95px;font-size:13px}.person{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.person div{padding:8px;background:#141e17;border-radius:7px;color:var(--sub)}.person b{display:block;color:var(--text);font-size:17px}.hint{font-size:12px;color:var(--sub)}details{margin-top:12px}summary{cursor:pointer;color:var(--green)}.rules{line-height:1.8;font-size:13px;margin:8px 0 0;padding-left:20px;color:var(--sub)}@media(max-width:850px){header{padding:20px 12px}main{padding:0 12px 24px}.grid,.lower{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.metric:last-child{grid-column:span 2}.side{grid-template-columns:1fr 1fr}h1{font-size:27px}}@media(max-width:500px){.side{grid-template-columns:1fr}.status{display:none}.metric b{font-size:22px}}
+
+body{background:#202b24}header{padding-top:18px;align-items:center}.eyebrow{color:#e4ba79}h1{font-size:32px;letter-spacing:1px}.panel,.metric{background:#29382e;border-color:#435847;box-shadow:0 3px 0 #18241c}.metrics{gap:8px}.metric{padding:10px 14px}.metric b{font-size:25px}.world{padding:10px}#map{image-rendering:pixelated;aspect-ratio:96/64}.mapwrap{border:3px solid #6b7653;box-shadow:0 3px 0 #151f17}.town-label{position:absolute;top:12px;left:12px;background:#192b23ee;border:2px solid #d5c18a;padding:7px 11px;border-radius:6px;pointer-events:none;font-size:16px;font-weight:700;box-shadow:0 3px 0 #263722}.town-label small{display:block;font-size:11px;color:#c3d8be;font-weight:400}.buildbar{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:9px;padding:9px;background:#1e2d22;border:1px solid #4d614f;border-radius:8px}.buildbar button{padding:7px 9px;background:#374a37;border-color:#617b56;font-size:12px}.buildbar button.active{background:#e1be80;color:#263221;border-color:#ffdd9e;font-weight:bold}.buildbar b{color:#efc584;font-size:13px;margin-right:auto}.buildbar small{color:#c0cfae}.town-readout{position:absolute;bottom:8px;right:8px;background:#1a2822d9;padding:6px 9px;border:1px solid #c1b27e;border-radius:5px;font-size:11px;pointer-events:none}.details h2{color:#efc584}.panel h2{font-size:16px}.legend{gap:10px}.primary{box-shadow:0 2px 0 #869e6a}.townstat{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;margin-top:7px;color:#d2ddbf}.townstat span{background:#1e2d22;border-radius:5px;padding:5px 8px}.world .hint{font-size:12px}.buildbar .disabled{opacity:.5}.status i{box-shadow:0 0 9px #b0d798}@media(max-width:650px){.town-label{font-size:11px;top:4px;left:4px;padding:4px 6px}.town-label small,.town-readout{display:none}.buildbar{gap:4px}.buildbar button{padding:6px}}
+
+.profile{display:flex;align-items:center;gap:10px}.profile b{font-size:19px}.portrait{height:43px;width:43px;display:grid;place-items:center;background:var(--personColor);border-radius:9px;color:#24382c;font-size:31px;box-shadow:inset -4px -4px #0002}.goalbox{background:#1d3025;border:1px solid #70865c;border-radius:8px;padding:10px;margin-top:12px}.goalbox>span{display:block;color:#b7c6a8;font-size:11px}.goalbox strong{display:block;font-size:19px;color:#e7c68c;margin:4px 0}.goalbox small{color:#c4b99d;display:block;line-height:1.5}.details h3{font-size:12px;color:#d4bd8c;margin:14px 0 6px;border-bottom:1px solid #445b47;padding-bottom:5px}.need{display:flex;gap:7px;align-items:center;font-size:11px;margin:6px 0}.need span{width:28px;color:#becbb9}.need i{display:block;flex:1;height:7px;background:#425445;border-radius:6px;overflow:hidden}.need em{height:100%;display:block;background:#a6c87f;border-radius:6px}.need b{width:32px;text-align:right;font-weight:500}.traits{display:grid;grid-template-columns:repeat(2,1fr);gap:5px;font-size:11px}.traits span{padding:5px;background:#203026;border-radius:4px}.personLinks{display:grid;gap:4px;max-height:140px;overflow:auto}.personLink{display:flex;justify-content:space-between;gap:5px;text-align:left;padding:6px 8px;font-size:11px;background:#25392c;border-color:#4e644e}.personLink:hover{background:#405a3e}.diary{max-height:150px;overflow:auto;line-height:1.65;font-size:11px;color:#cbd7c2}.diary div{border-bottom:1px solid #405041;padding:5px 0}.diary span{color:#dfc18c}.details{max-height:535px;overflow:auto}.side{position:relative}.side .panel:first-child{min-width:0}
+
+.ai-panel{background:#203229;border:1px solid #5e7957;border-radius:10px;padding:11px;margin-bottom:9px}.ai-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.ai-head>div{display:flex;gap:9px;align-items:center}.ai-head b{font-size:15px;color:#e4c598}.ai-head span{font-size:11px;border-radius:20px;padding:4px 8px;background:#40543e;color:#e6e9c5}.ai-head button{padding:7px 10px;font-size:12px}.ai-form{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:8px}.ai-form input[type=password]{min-width:220px;flex:1;border:1px solid #597459;border-radius:7px;background:#16261c;padding:8px;color:#e9eee4}.ai-form label{display:flex;align-items:center;gap:5px;font-size:11px;color:#c2d3b6}.ai-form select{width:auto}.ai-progress{height:5px;margin:10px 0 5px;background:#394f3e;border-radius:10px;overflow:hidden}.ai-progress i{display:block;height:100%;width:0;background:#d5dc91;transition:width .2s}.ai-info{font-size:11px;color:#aebeaa;margin-top:5px}.model-tag{display:inline-block;background:#688d5b;color:#f4f9e7;border-radius:4px;font-size:10px;padding:3px 6px;margin-top:4px}.chat-line{background:#283c31;border-left:3px solid #a9c578;margin:6px 0;padding:6px 8px;border-radius:5px;font-size:12px;line-height:1.5}.chat-line.in{border-color:#7fcac5}.chat-line strong{display:block;color:#d3ddc8;font-size:11px}.chat-line p{color:#f0efdf;overflow-wrap:anywhere}.chat-log{height:190px;overflow:auto}.chat-log .chat-line{margin-right:6px}.ai-panel button:disabled{opacity:.5;cursor:not-allowed}
+
+.civ-panel,.monitor{margin-top:12px}.civ-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px}.tribe-card{padding:12px;border:1px solid #52644b;border-left:4px solid var(--tribe-color);border-radius:9px;background:#213026}.tribe-top{display:flex;justify-content:space-between;gap:7px;align-items:center;color:var(--tribe-color)}.tribe-top b{font-size:16px}.tribe-top span{font-size:12px}.tribe-mini{color:#ced5bf;font-size:11px;line-height:1.65;margin-top:3px}.tech-strip{display:flex;gap:4px;flex-wrap:wrap;margin:7px 0}.tech-chip{border:1px solid #6f8d64;color:#cae1b7;border-radius:4px;font-size:10px;padding:2px 5px;background:#304831}.tech-progress{display:grid;gap:4px;color:#e8c98e;font-size:10px}.tech-progress i{height:6px;background:#344939;display:block;border-radius:5px;overflow:hidden}.tech-progress em{display:block;background:var(--tribe-color);height:100%}.dip-list{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.dip{padding:3px 5px;border:1px solid #556a53;border-radius:4px;font-size:10px;color:#becbc0}.dip.war{border-color:#e98376;color:#ffc0ae;background:#49322d}.dip.ally{border-color:#94c77c;color:#b9e1a8;background:#314b36}.heritage{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;color:#d0d9c7;font-size:11px}.civ-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.tech-tree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.tech-node{padding:8px;border:1px solid #4b6147;border-radius:6px;background:#203125}.tech-node b{color:#b6d69b;display:block;font-size:13px}.tech-node span,.tech-node small{display:block;color:#c3cfb9;font-size:11px;line-height:1.5}.tech-node small{color:#9cad9b;font-size:10px}.civ-timeline{max-height:265px;overflow:auto}.monitor-tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:7px 0 10px}.monitor-tools input,.monitor-tools select{width:auto;max-width:180px;background:#17251d;color:#e4e9dc;border:1px solid #526c52;border-radius:6px;padding:7px;font-size:12px}.monitor-person{border:1px solid #405541;border-radius:9px;overflow:auto;max-height:295px}.monitor-person table{width:100%;border-collapse:collapse;font-size:12px}.monitor-person th{position:sticky;top:0;background:#344738;color:#e2d5ab;text-align:left;padding:8px;z-index:1;white-space:nowrap}.monitor-person td{padding:7px 8px;border-bottom:1px solid #3e5042;color:#e0e8d8;vertical-align:top}.monitor-person td small{display:block;color:#acbea6;font-size:10px;line-height:1.5;max-width:330px}.monitor-person tr:hover,.selected-row{background:#3b4f3a;cursor:pointer}.thinking-row{background:#4a4931!important}.mini-tribe{border-left:3px solid;padding-left:5px;font-size:11px}.resident-civ{border-left:3px solid var(--tribe-color);padding:9px;margin-top:9px;background:#223226;border-radius:5px;display:grid;gap:4px}.resident-civ b{font-size:13px;color:var(--tribe-color)}.resident-civ span{font-size:11px;color:#c1ceba}.activity-reason{display:block;padding-left:7px;color:#9db498;font-size:11px}.activity-live{height:210px;overflow:auto}.toolbar .save-tag{font-size:11px;color:#cadaad}.map-mode{width:auto;padding:5px;font-size:11px;background:#26372a;color:#dbe6c9;border-color:#69835d}.save-controls{display:flex;gap:5px;align-items:center}.civ-status{display:flex;flex-wrap:wrap;gap:5px;justify-content:space-between;align-items:center}.map-readout{max-width:260px}@media(max-width:700px){.civ-two{grid-template-columns:1fr}.monitor-person table{min-width:650px}.civ-grid{grid-template-columns:1fr}.tech-tree{grid-template-columns:1fr}.save-controls{gap:3px}}
+.war-panel{margin:9px 0;padding:12px;background:#252c26;border:1px solid #584334;border-radius:9px}.war-panel .toolbar{gap:8px;flex-wrap:wrap}.war-panel h2{font-size:15px;color:#f4d8ae;margin:0}.war-title{display:flex;justify-content:space-between;gap:8px;color:#f5dbaf;font-size:13px;margin:8px 0}.war-title span{color:#e9a28a}.war-stages,.war-metrics{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}.war-stages span,.war-metrics span{background:#343a30;padding:4px 7px;border:1px solid #4a5346;border-radius:5px;font-size:11px;color:#b3b6a4}.war-stages .active{background:#713f2d;border-color:#df956e;color:#ffe8c6}.war-events{max-height:112px;overflow:auto;font-size:11px;line-height:1.6;color:#d0c6b5}.war-events div{border-top:1px solid #404438;padding:3px 0}
+</style>
+<style id="hud-style">
+:root{--bg:#0b110e;--panel:rgba(24,34,27,.94);--line:#3c5241;--line-bright:#5d7a5e;--text:#eaf0e4;--sub:#a7b6a8;--green:#c3e59e;--amber:#efbe79;--cyan:#7fcdc5;--gold:#e4c88f}
+html,body{height:100%;overflow:hidden}
+body{margin:0;background:radial-gradient(1200px 700px at 70% -10%,#203327 0%,transparent 60%),radial-gradient(900px 600px at 10% 110%,#1b2c22 0%,transparent 55%),var(--bg);color:var(--text);font-family:"Microsoft YaHei",system-ui,sans-serif;font-size:14px}
+*{box-sizing:border-box}
+button,input,select{font:inherit}
+button{border:1px solid var(--line);border-radius:8px;padding:7px 11px;background:#26372a;color:var(--text);cursor:pointer;transition:transform .04s,background .15s,border-color .15s}
+button:hover{background:#38513d;border-color:var(--line-bright)}
+button:active{transform:translateY(1px)}
+button.primary{background:linear-gradient(#cfe7a0,#a9ce7c);color:#172217;font-weight:700;border-color:#d9edb4;box-shadow:0 2px 0 #5f7a45}
+button.danger{color:#ffbda8;border-color:#7c4a3e}
+input[type=range]{accent-color:var(--green)}
+input[type=number],select,input[type=search]{background:#101b14;color:var(--text);border:1px solid var(--line);border-radius:7px;padding:7px}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:#4a614d;border-radius:9px;border:2px solid #18241c}::-webkit-scrollbar-track{background:#141f18}
+
+header.hud-top{position:relative;z-index:20;display:flex;align-items:center;gap:14px;padding:8px 14px;max-width:none;margin:0;background:linear-gradient(#1b271d,#141f17);border-bottom:2px solid #3d5541;box-shadow:0 3px 0 #0c130e;height:58px}
+.hud-brand{display:flex;align-items:baseline;gap:12px;white-space:nowrap}
+.hud-brand .eyebrow{font-size:11px;letter-spacing:2px;color:var(--gold)}
+.hud-brand h1{margin:0;font-size:22px;letter-spacing:1px;color:#f1e6c8;text-shadow:0 2px 0 #1a241c}
+.hud-stats{display:flex;gap:6px;flex:1;justify-content:center;min-width:0}
+.hud-stats .metric{flex:0 1 140px;display:flex;flex-direction:column;align-items:center;padding:4px 10px;background:rgba(14,22,16,.6);border:1px solid var(--line);border-radius:8px;box-shadow:none}
+.hud-stats .metric span{font-size:11px;color:var(--sub)}
+.hud-stats .metric b{font-size:19px;line-height:1.1;margin:1px 0}
+.hud-stats .metric small{font-size:10px;color:#8fa08e;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hud-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.hud-actions select{width:auto;padding:6px}
+.status{display:flex;align-items:center;gap:7px;color:var(--green);white-space:nowrap;font-size:13px}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 9px #b0d798;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.4}}
+
+main#stage{display:flex;height:calc(100vh - 58px);overflow:hidden;max-width:none;margin:0;padding:0}
+.map-area{flex:1;position:relative;min-width:0}
+.mapwrap{position:absolute;inset:0;z-index:0;background:#0b1510;overflow:hidden;border:none;border-radius:0;box-shadow:none}
+#map{width:100%;height:100%;display:block;image-rendering:pixelated;cursor:crosshair;aspect-ratio:auto}
+.town-label{position:absolute;top:12px;left:12px;z-index:6;background:#192b23ee;border:2px solid #d5c18a;padding:6px 10px;border-radius:7px;pointer-events:none;font-size:15px;font-weight:700;box-shadow:0 3px 0 #263722}
+.town-label small{display:block;font-size:11px;color:#c3d8be;font-weight:400}
+.town-readout{position:absolute;top:12px;right:12px;z-index:6;background:#1a2822d9;padding:6px 9px;border:1px solid #c1b27e;border-radius:5px;font-size:11px;pointer-events:none;max-width:300px}
+.townstat{position:absolute;left:12px;bottom:12px;z-index:6;display:flex;gap:6px;flex-wrap:wrap;font-size:11px;color:#d2ddbf;max-width:calc(100% - 24px)}
+.townstat span{background:#1e2d22ee;border-radius:5px;padding:4px 8px}
+.map-legend{position:absolute;left:12px;bottom:44px;z-index:6;background:#162219ee;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:11px;color:var(--sub);max-width:calc(100% - 24px)}
+.map-legend summary{cursor:pointer;color:#c3d8be;font-weight:700}
+.map-legend .legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;max-width:520px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--sub);font-size:11px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+.action-live{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:6;background:#1a2b21e8;border:1px solid #547a55;border-radius:20px;padding:5px 14px;font-size:12px;color:#e8e6b5;box-shadow:0 2px 0 #132018;white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis}
+.action-live #archiveStatus{float:none;margin-left:10px;color:#9dd4af}
+
+.build-dock{position:absolute;left:12px;bottom:12px;z-index:12;max-width:min(780px,calc(100% - 24px))}
+.buildbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px;background:#1e2d22e8;border:1px solid #4d614f;border-radius:8px;backdrop-filter:blur(2px)}
+.buildbar button{padding:6px 9px;font-size:12px;background:#374a37;border-color:#617b56}
+.buildbar button.active{background:#e1be80;color:#263221;border-color:#ffdd9e;font-weight:bold}
+.buildbar b{color:#efc584;font-size:13px;margin-right:auto}
+.buildbar small{color:#c0cfae}
+.buildbar .map-mode{width:auto;padding:6px;font-size:11px}
+.path-toggle{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#c2d3b6}
+.save-controls{display:flex;gap:5px;align-items:center;margin-top:6px}
+.save-tag{font-size:11px;color:#cadaad}
+
+.console{width:400px;flex-shrink:0;display:flex;flex-direction:column;background:#131d16;border-left:2px solid #3d5541;z-index:10}
+.tabs{display:flex;gap:4px;padding:8px;background:#1b271d;border-bottom:1px solid #3d5541}
+.tab{flex:1;padding:8px 4px;font-size:13px;background:#26372a;border:1px solid var(--line);border-radius:8px;color:#c6d3c6}
+.tab.active{background:linear-gradient(#cfe7a0,#a9ce7c);color:#172217;font-weight:700;border-color:#d9edb4}
+.tab-body{flex:1;overflow:hidden;display:flex;flex-direction:column}
+.tab-pane{display:none;flex:1;overflow:auto;padding:12px;flex-direction:column;gap:12px}
+.tab-pane.active{display:flex}
+.panel{background:#1a241e;border:1px solid var(--line);border-radius:10px;padding:12px;margin:0}
+.panel h2{color:var(--gold);font-size:15px;margin:0 0 8px}
+
+.ai-chip{flex-shrink:0;margin:0;padding:8px 12px;background:#1c2c21;border-top:1px solid #3d5541}
+.ai-chip .ai-head{display:flex;gap:8px;align-items:center;margin-bottom:3px}
+.ai-chip b{font-size:12px;color:#e4c598}
+.ai-chip span{font-size:11px;border-radius:20px;padding:2px 8px;background:#40543e;color:#e6e9c5}
+.ai-chip .hint{font-size:11px;color:#aebeaa}
+.ai-progress{height:3px;margin:4px 0 3px;background:#394f3e;border-radius:10px;overflow:hidden}
+.ai-progress i{display:block;height:100%;width:0;background:#d5dc91}
+
+#chart{width:100%;height:auto;max-height:150px}
+.rules-panel{position:fixed;left:12px;bottom:12px;z-index:20;max-width:360px;background:#141f18ee;border:1px solid var(--line);border-radius:9px;padding:8px 12px}
+.rules-panel summary{cursor:pointer;color:var(--green);font-weight:700}
+.rules{line-height:1.7;font-size:12px;margin:8px 0 0;padding-left:20px;color:var(--sub);max-height:26vh;overflow:auto}
+
+@media(max-width:1100px){
+html,body{overflow:auto;height:auto}
+header.hud-top{position:sticky;top:0;height:auto;flex-wrap:wrap;gap:8px}
+main#stage{position:static;height:auto;overflow:visible;display:block}
+.map-area{position:relative;height:54vh;min-height:360px}
+.console{width:auto;border-left:none;border-top:2px solid #3d5541}
+.tab-body{max-height:64vh}
+.rules-panel{position:static;max-width:none}
+}
+
+/* 观察台 */
+.town-readout{bottom:auto;top:56px;max-width:45%;border:none}
+#nameMode{position:absolute;right:12px;top:12px;background:#16271fee;font-size:12px}
+#nameMode.on,.tab.active{background:#a6ead0;color:#102a24;border-color:#a6ead0}
+.tab-pane>*{flex-shrink:0}
+.details{max-height:none;overflow:visible}
+.monitor-tools{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.monitor-tools>*{min-width:0;width:100%;font-size:13px}
+#residentSearch{grid-column:1/-1;max-width:none}
+#pane-residents .toolbar{display:flex;align-items:center;justify-content:space-between}
+#pane-residents h2{margin:0;font-size:16px}
+#activityRows{display:grid;gap:7px;overflow:auto;flex:1;min-height:250px;align-content:start}
+.citizen,.ledger{display:grid;grid-template-columns:1fr auto;gap:4px 8px;background:#1a2c26;border:1px solid #30493e;border-radius:10px;text-align:left;padding:11px 13px;line-height:1.55;font-size:13px;color:#edf6ef;white-space:normal}
+.citizen:hover,.chosen{background:#254037;border-color:#77c4a6}
+.citizen small,.ledger small{font-size:12px;color:#b2c7bb;font-weight:400}
+.citizen em,.ledger b{color:#97e3c5;font-style:normal}
+.citizen span,.citizen>small,.ledger>small,.ledger h3,.ledger svg{grid-column:1/-1}
+.citizen span{color:#ffda9b}
+.citizen .risk{color:#ff9c82}
+#liveActivity{display:none}
+.ledger{margin-bottom:10px;gap:8px}
+.ledger h3{color:#f8d498;margin:0;font-size:15px}
+.ledger button{font-size:12px;padding:5px 10px}
+.ledger svg{width:100%;height:54px}
+#accounts{font-variant-numeric:tabular-nums}
+.tab-pane{scrollbar-width:thin}
+#stage .map-area{display:flex;flex-direction:column}
+#stage .mapwrap{position:relative;flex:1;min-height:0}
+#stage .build-dock{position:static;max-width:none;padding:7px 12px;background:#15251e}
+.buildbar{border:none;padding:0;background:none}
+.rules-panel{left:auto;right:14px;bottom:8px;max-width:350px}
+.ai-chip{display:none}
+.console{padding-bottom:45px}
+.townstat{pointer-events:none}
+.map-legend{bottom:68px}
+@media(max-width:1250px){header.hud-top{height:auto;flex-wrap:wrap}.hud-actions{flex-wrap:wrap}}
+@media(max-width:1100px){.map-area{min-height:590px}.tab-body{height:620px;flex:auto}.rules-panel{position:static}.console{padding-bottom:0}}
+@media(max-width:650px){.hud-stats{flex-wrap:wrap}.townstat,.action-live{display:none}.map-legend{bottom:10px}header.hud-top{position:static}.hud-actions{white-space:normal}.map-area{min-height:540px}}
+
+@media(min-width:1101px){
+ body{display:flex;flex-direction:column;height:100vh}
+ header.hud-top{height:auto;min-height:64px;padding:4px 12px;flex-shrink:0}
+ main#stage{flex:1;min-height:0;height:auto}
+}
+.hud-stats .metric{min-width:0;padding:3px 4px}
+.hud-stats .metric small{max-width:100%}
+.hud-stats .metric b{white-space:nowrap;font-size:17px}
+@media(max-width:1350px){.hud-brand .eyebrow{display:none}.hud-actions .status{display:none}}
+@media(max-width:950px){.hud-actions{width:100%;justify-content:center}}
+@media(max-width:650px){
+ .hud-stats{flex:1 1 100%;flex-wrap:nowrap;gap:2px}
+ .hud-stats .metric small{display:none}
+ .hud-stats .metric b{font-size:14px}
+ .hud-actions button,.hud-actions select{font-size:12px;padding:5px}
+ .hud-brand h1{font-size:17px}
+ .town-readout{display:none}
+ .hud-actions{gap:3px}
+}
+</style>
+<link rel="stylesheet" href="valley.css"><link rel="stylesheet" href="life.css"><link rel="stylesheet" href="trafficView.css"><link rel="stylesheet" href="cityDesk9.css"><link rel="stylesheet" href="cityAtlas10.css"><link rel="stylesheet" href="chronicle11.css"><link rel="stylesheet" href="worldDesk12.css"><style>.civilClockHud169{position:absolute;z-index:10;pointer-events:none;left:50%;top:65px;transform:translateX(-50%);background:rgba(10,25,34,.9);color:#f2e6c1;white-space:nowrap;border:1px solid rgba(190,220,207,.24);box-shadow:0 2px 9px #14293455;padding:5px 12px;border-radius:5px;font:600 12px Microsoft YaHei,sans-serif;letter-spacing:.25px;font-variant-numeric:tabular-nums}.civilClockHud169:empty{display:none}@media(max-width:1050px){.civilClockHud169{top:74px;font-size:11px;padding:4px 8px}}</style>
+<style>
+body .hud-top.hud17{display:grid!important;grid-template-columns:max-content minmax(330px,1fr) max-content;grid-template-areas:"brand stats clock" "actions actions actions";gap:0 14px;padding:7px 13px 5px;height:auto;min-height:0;align-items:center}
+body .hud17 .hud-brand{grid-area:brand;min-width:136px;border-right:1px solid #314654;padding-right:14px}
+body .hud17 .hud-stats{grid-area:stats;display:grid;grid-template-columns:repeat(4,minmax(74px,1fr));width:auto;min-width:0;gap:6px}
+body .hud17 .hud-stats .metric{width:auto;min-width:0;white-space:nowrap;justify-self:stretch;padding:3px 9px;border:1px solid #2f414c;border-radius:5px;box-shadow:none;background:#132532}
+body .hud17 .hud-stats .metric span,body .hud17 .hud-stats .metric small{white-space:nowrap;max-width:none;line-height:1.15}
+body .hud17 .hud-stats .metric b{font-size:20px;line-height:1.15}
+body .hud17 .hud-clock17{grid-area:clock;font-size:13px;font-weight:650;white-space:nowrap;border:1px solid #43545c;background:#233746;color:#f4e7b9;padding:8px 10px;border-radius:6px;font-variant-numeric:tabular-nums}
+body .hud17 .hud-actions{grid-area:actions;display:flex;justify-content:flex-start;align-items:center;gap:6px;border-top:1px solid #273744;margin-top:5px;padding-top:5px;flex-wrap:wrap;max-width:none}
+body .hud17 .hud-actions button,body .hud17 .hud-actions select,body .hud17 .hud-actions summary{min-height:31px;white-space:nowrap}
+body .hud17 .status{margin-left:auto}
+body .hud17 .hudMore17{margin:0;padding:0;position:relative;display:flex;align-items:center}
+body .hud17 .hudMore17 summary{display:block;margin:0}
+@media(min-width:960px) and (max-width:1100px) and (min-height:550px){
+ html,body{overflow:hidden;height:100%}
+ body{display:flex;flex-direction:column}
+ body header.hud-top.hud17{flex:none}
+ body main#stage{display:flex;flex:1;height:auto;min-height:0;overflow:hidden}
+ #stage .map-area{height:auto;min-height:0}
+ #stage .console{width:35%;min-height:0;border-top:none;border-left:1px solid #354959}
+ #stage .console .tab-body{min-height:0;max-height:none}
+ #stage .tabs .tab{padding:7px 1px;gap:3px}
+ #stage .tab-pane{padding:10px}
+ #stage #mapStatus{display:none}
+ #stage #mapTools{gap:2px;left:8px;top:8px}
+ #stage #mapTools :is(button,select){padding-inline:6px}
+ #stage #quick{bottom:60px;width:65%;padding:8px}
+ #stage #mapReadout{bottom:58px;max-width:30%}
+ #stage .save-tag{font-size:10px;max-width:82px}
+ #stage .build-dock{padding:5px;gap:4px}
+ #stage #commandBar button,#stage .save-controls button{padding:5px}
+}
+@media(max-width:820px){
+ body .hud-top.hud17{grid-template-columns:1fr auto;grid-template-areas:"brand clock" "stats stats" "actions actions";gap:5px;padding:6px}
+ body .hud17 .hud-brand{min-width:0;border:0;padding:0}
+ body .hud17 .hud-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+ body .hud17 .hud-stats .metric{display:flex;flex-direction:column;align-items:center;padding:3px 0}
+ body .hud17 .hud-stats .metric b{font-size:16px}
+ body .hud17 .hud-stats .metric small,body .hud17 .hud-stats .metric span{font-size:10px}
+ body .hud17 .hud-actions{gap:4px;margin:0}
+ body .hud17 .hudMore17 .hudMorePanel17{position:fixed;top:30vh;right:10px}
+}
+@media(max-width:480px){
+ body .hud17 .hud-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body .hud17 .hud-stats .metric{display:grid;grid-template-columns:auto auto;justify-content:center;column-gap:6px}
+ body .hud17 .hud-stats .metric small{grid-column:1/-1;display:block}
+ body .hud17 .hud-stats .metric{grid-column:auto!important}
+ body #zoomBox{bottom:100px}
+ body .save-tag{max-width:none;white-space:nowrap}
+ body .hud17 .hud-actions{justify-content:center}
+ body .hud17 .hud-brand .glyph{display:none}
+ #epochStats17{gap:6px}#epochStats17 b{font-size:15px}
+}
+body .hud17 .hudMore17 summary{cursor:pointer;list-style:none;padding:6px 9px;border:1px solid #43545c;border-radius:6px;background:#1b2b36;line-height:18px}
+body .hud17 .hudMorePanel17{position:absolute;top:36px;right:0;z-index:60;min-width:188px;display:grid;gap:5px;padding:7px;border-radius:6px;border:1px solid #465964;background:#132532}
+@media(max-width:1120px){body .hud17 #observerBadge{display:none}body .hud17 .hud-clock17{font-size:12px;padding:7px}body .hud17 .hud-actions button{padding-inline:7px}body .hud17 .hud-stats .metric{padding-inline:6px}}
+</style>
+</head>
+<style id="observer-rules">body[data-observer="yes"] #buildMenu,
+body[data-observer="yes"] [data-build]:not([data-build="inspect"]),
+body[data-observer="yes"] #loadWorld,
+body[data-observer="yes"] #ageFast,
+body[data-observer="yes"] #drought,
+body[data-observer="yes"] #harvest,
+body[data-observer="yes"] #redistribute,
+body[data-observer="yes"] #tensionEvent,
+body[data-observer="yes"] #planRoad,
+body[data-observer="yes"] #planRail,
+body[data-observer="yes"] #commitRoute,
+body[data-observer="yes"] #freightTrial,
+body[data-observer="yes"] #mobilize,
+body[data-observer="yes"] #redTeam,
+body[data-observer="yes"] #blueTeam,
+body[data-observer="yes"] #initial,
+body[data-observer="yes"] #regen,
+body[data-observer="yes"] #birth,
+body[data-observer="yes"] #cooperation,
+body[data-observer="yes"] #scenario,
+body[data-observer="yes"] #origin,
+body[data-observer="yes"] #landscape,
+body[data-observer="yes"] #worldSize,
+body[data-observer="yes"] #seed,
+body[data-observer="yes"] #aiConnect,
+body[data-observer="yes"] [onclick^="lifeAct("],
+body[data-observer="yes"] [onclick^="civicAction("],
+body[data-observer="yes"] [onclick^="landAct("],
+body[data-observer="yes"] [onclick^="branchAction("],
+body[data-observer="yes"] [onclick^="fileBill("],
+body[data-observer="yes"] [onclick^="pickSite("],
+body[data-observer="yes"] [onclick^="propose("],
+body[data-observer="yes"] [onclick^="setRates("],
+body[data-observer="yes"] [onclick^="intervene("],
+body[data-observer="yes"] [onclick^="beginRoute("]{display:none!important}
+body:not([data-observer="yes"]) #observerBadge{display:none}</style>
+<body>
+<style>
+#chronicle14{color-scheme:dark;color:#e3eee6;background:#122424;border:1px solid #486565;border-radius:18px;padding:0;width:min(1080px,94vw);max-width:none;height:min(830px,91vh);max-height:none;overflow:hidden;box-shadow:0 24px 90px #02101299;font:14px/1.6 "Microsoft YaHei",sans-serif}
+#chronicle14[open]{display:flex;flex-direction:column}
+#chronicle14::backdrop{background:#061518a8;backdrop-filter:blur(4px)}
+#chronicle14 .mast14,#tabs14,.row14,.band14{display:flex;align-items:center;gap:10px}
+#chronicle14 .mast14{padding:16px 22px 8px;font-size:21px;font-weight:700;letter-spacing:2px}
+#chronicle14 .mast14 small{font-size:12px;font-weight:400;letter-spacing:1px}
+#chronicle14 button,#chronicle14 select,#chronicle14 input{background:#233c3d;color:#d9e9e7;border:1px solid #39595b;border-radius:8px;font:inherit;padding:5px 12px;cursor:pointer}
+#chronicle14 .mast14 button,#tabs14 select{margin-left:auto;font-size:13px}
+#tabs14{padding:7px 22px 15px;flex-wrap:wrap;border-bottom:1px solid #30494b}
+#chronicle14 button:hover,#chronicle14 .on14{background:#a1e4c7;color:#132928}
+#body14{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;overflow:auto;padding:18px 22px 30px}
+#body14 section{padding:17px 20px;border-radius:12px;background:#1b3132;border:1px solid #345052;min-width:0;overflow-wrap:anywhere}
+#body14 section.wide14{grid-column:1/-1}
+#body14 h3{font-size:16px;margin:0 0 13px;color:#f4d69d}
+#body14 h4,#body14 p{margin:6px 0}
+#chronicle14 small,#body14 p{color:#adc7c3}
+#body14 .person14{padding:2px 5px;color:#92dbce;border:0;font-size:13px;margin:1px;background:#233e3d}
+#body14 .row14,#body14 article{border-bottom:1px solid #ffffff10;justify-content:space-between;padding:7px 0}
+#body14 .row14 b{font-weight:500;color:#ffe4b3}
+#body14 .band14{height:34px}
+#body14 .band14 small{width:42px}
+#body14 .band14 i{flex:1;display:flex;justify-content:center}
+#body14 .band14 em{border-radius:4px;background:linear-gradient(90deg,#4c938a,#89d4b2);height:22px}
+#body14 svg{display:block;width:100%;margin:8px 0}
+@media(max-width:740px){#body14{grid-template-columns:1fr}}
+</style>
+<dialog id="desk15" aria-label="产业与社会经济" onclose="closeIndustry15()">
+ <header><strong>产业与时代</strong><select aria-label="聚落" id="town15" onchange="desk15.town=Number(this.value);paintIndustry15()"></select>
+ <button onclick="exportIndustry15()">导出年鉴</button><button onclick="this.closest('dialog').close()">返回世界 ×</button></header>
+ <nav id="tabs15"></nav><div id="report15"></div>
+</dialog>
+<dialog id="chronicle14" onclose="resume14()"><div class="mast14">文明史 <small>V17.0.0　·　社会与疆域</small><button onclick="closeHistory14()">返回世界　×</button></div><div id="tabs14"></div><div id="body14"></div></dialog>
+<header class="hud-top hud17">
+<div class="hud-brand"><i data-icon="crest"></i><h1>微型文明<small id="worldTitle">青溪河谷</small></h1></div>
+<div class="hud-stats">
+<div class="metric"><span>已结算</span><b id="day">0 天</b><small id="season">春季</small></div>
+<div class="metric"><span>人口</span><b id="population">80</b><small id="demographics">出生 0 · 死亡 0</small></div>
+<button class="metric marketMetric" onclick="openLife()"><span>随身口粮 ↗</span><b id="food">—</b><small id="foodDays">可维持 — 天</small></button>
+<button class="metric marketMetric" onclick="goTab('market')"><span>物价指数</span><b id="priceIndex"></b><small id="inflation"></small></button>
+</div>
+<div id="civilClock169" class="hud-clock17" aria-label="游戏日历和时钟"></div>
+<div class="hud-actions">
+<button class="primary" id="toggle">暂停</button><button id="step" title="暂停并结算一天">+1 天</button>
+<select id="speed" aria-label="模拟速度"><option value="1" selected>正常 1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option><option value="32">32×</option><option value="128">快速 128×</option></select>
+<button id="runCentury" title="以快速档推进，完成后暂停并恢复原速">+100 天</button>
+<span id="pace17" aria-live="off"></span>
+<button id="metroOpen17" onclick="showMetro17()">城市发展</button>
+<details class="hudMore17" id="reports17"><summary>更多 ▾</summary><div class="hudMorePanel17">
+<button onclick="openIndustry15()">产业与时代</button><button onclick="openHistory14()">文明史</button>
+<button id="roots11Open" onclick="running=false;openLife('world12')">世界运行</button><button onclick="openLife('observer')" id="openObserver">观察台</button>
+<button id="cityDesk9" onclick="v9OpenDesk()">城市总览</button><button id="reset" title="选择新文明的起点">新世界</button>
+<div class="metric"><span>净资产基尼</span><b id="gini">—</b></div>
+<div class="metric"><span>信任</span><b id="trust">—</b><small id="trades"></small></div>
+<small id="observerBadge">V17.0.0</small>
+</div></details><span class="status"><i></i><span id="status">模拟运行中</span></span>
+</div>
+</header>
+
+<style>#eventBanner{position:absolute;left:50%;top:16%;transform:translate(-50%,-50%) scale(.82);z-index:20;pointer-events:none;text-align:center;opacity:0;transition:opacity .4s ease,transform .4s ease;filter:drop-shadow(0 5px 18px rgba(0,0,0,.6));width:94%;max-width:760px}#eventBanner.show{opacity:1;transform:translate(-50%,-50%) scale(1)}#eventBanner .eb-type{display:inline-block;background:#efbe79;color:#241a0c;font-weight:800;font-size:13px;letter-spacing:4px;padding:4px 14px;border-radius:5px;margin-bottom:9px}#eventBanner .eb-msg{display:block;font-size:30px;font-weight:800;color:#ffe9b8;text-shadow:0 2px 10px rgba(0,0,0,.72),0 0 30px rgba(239,190,121,.4);line-height:1.35;white-space:pre-wrap}</style>
+<main id="stage">
+<div class="map-area">
+<div class="mapwrap" id="mapwrap">
+<div id="eventBanner"><span class="eb-type"></span><span class="eb-msg"></span></div>
+<canvas id="scene3" aria-label="三维文明世界"></canvas><div id="labels3"></div>
+<div id="orbit3"><button onclick="valley3D.orbit(-.45)" title="向左旋转">↶</button><button onclick="valley3D.orbit(.45)" title="向右旋转">↷</button></div>
+<div class="help3">左拖平移　右拖旋转　滚轮缩放</div>
+<canvas id="map" width="1920" height="1280" aria-label="溪谷小镇地图"></canvas>
+<div class="town-label"><small id="townDate"></small></div>
+<dialog id="v9WorldDialog" aria-label="选择文明起点"></dialog><dialog id="lifePanel" aria-label="河谷民生议事厅"></dialog><div id="mapTools"><button id="v10CityAtlas" onclick="running=false;openLife('district10')">城市规划</button><button id="lifeOpen" onclick="openLife()">民生议事</button><button id="view3">进入 3D</button><div id="layerBox"></div><button id="follow" title="跟随选中居民" onclick="valley3D?.active?trackCitizen(selected):camera.follow?zoomMap(1):trackCitizen(selected)"><i data-icon="target"></i>跟随</button></div>
+<div id="zoomBox"><button aria-label="放大" onclick="valley3D?.active?valley3D.zoom(.77):zoomMap(camera.zoom*1.3)">＋</button><button id="zoomRead" title="复位镜头" onclick="valley3D?.active?valley3D.home():zoomMap(1)">100%</button><button aria-label="缩小" onclick="valley3D?.active?valley3D.zoom(1.3):zoomMap(camera.zoom/1.3)">−</button></div>
+<button hidden id="siteNote" onclick="pickingSite=null;drawMap()"></button><div id="mapStatus"></div>
+<div id="legend16" hidden><b></b><span></span><button onclick="chooseLayer16('none')" aria-label="退出专题图">×</button></div>
+<div id="ageBadge">
+ <button id="cityNow" onclick="visitSkyline()"><strong id="ageName"></strong><span id="ageSteps"></span></button>
+ <button id="agePreview" onclick="openAges()">时代变迁</button>
+ <button id="ageFast" onclick="nextCityAge()">下一时代 ›</button>
+ <button id="ageLight" onclick="toggleLight()">夜景</button>
+</div><div id="quick"></div><div id="routeNow" hidden></div><div id="replayTag"></div>
+<button id="nameMode" onclick="this.classList.toggle('on');drawMap()">行动标注</button><div class="town-readout" id="mapReadout">村庄中心</div>
+<div class="townstat" id="townStats"></div>
+<details class="map-legend"><summary>地图图例</summary><div class="legend"><span><i class="dot" style="background:#c4e58e"></i>农民</span><span><i class="dot" style="background:#efbe79"></i>采木者</span><span><i class="dot" style="background:#7fcdc5"></i>工匠</span><span><i class="dot" style="background:#fc8f7d"></i>饥饿</span><span><i class="dot" style="background:#b8df92"></i>采集</span><span><i class="dot" style="background:#e8c06a"></i>建设</span><span><i class="dot" style="background:#92d5f0"></i>研究</span><span><i class="dot" style="background:#c6a1ef"></i>社交</span><span><i class="dot" style="background:#fa7867"></i>军事</span><span><i class="dot" style="background:#e0a860"></i>贸易</span><span><i class="dot" style="background:#e7e6bd"></i>休息</span><span>放大或点「行动标注」查看每人动作</span></div></details>
+<div class="action-live"><b>实时行动</b> <span id="actionLive">等待居民行动</span> <span id="archiveStatus">纪年连接中</span></div>
+</div>
+<section class="build-dock">
+<div id="commandBar"><button onclick="toggleWorks()" id="buildMenu"><i data-icon="hammer"></i>营建 <b id="bp"></b></button><button onclick="goTab('civ')"><i data-icon="science"></i>科技 <b id="discoveries"></b></button><button onclick="goTab('war')"><i data-icon="war"></i>战役 <b id="battleCount"></b></button><button onclick="goTab('journal')"><i data-icon="book"></i>纪事</button></div>
+<div class="buildbar"><b>建设点 <span id="buildPoints">60</span></b><button data-build="inspect" class="active">观察</button><button data-build="house">民居 · 12</button><button data-build="farm">农田 · 10</button><button data-build="wood">林场 · 10</button><button data-build="workshop">工坊 · 20</button><button data-build="academy">研究院 · 26</button><button data-build="council">议事厅 · 20</button><button data-build="clinic">医馆 · 18</button><button data-build="watchtower">哨塔 · 18</button><button data-build="market">市场 · 20</button><button data-build="waterwheel" class="unlock-building" data-unlock="irrigation" hidden>水车 · 22</button><button data-build="school" class="unlock-building" data-unlock="education" hidden>学堂 · 24</button><button data-build="mine" class="unlock-building" data-unlock="metal" hidden>铁矿场 · 26</button><button data-build="wall" class="unlock-building" data-unlock="fort" hidden>城墙 · 14</button><button data-build="quarry" class="unlock-building" data-unlock="masonry" hidden>采石场 · 24</button><button data-build="greenhouse" class="unlock-building" data-unlock="greenhouse" hidden>温室 · 28</button><button data-build="arsenal" class="unlock-building" data-unlock="gunpowder" hidden>军械库 · 32</button><button data-build="foundry" class="unlock-building" data-unlock="artillery" hidden>兵工厂 · 40</button><button data-build="reactor" class="unlock-building" data-unlock="nuclear" hidden>核设施 · 55</button><button data-build="spaceport" class="unlock-building" data-unlock="rocketry" hidden>航天基地 · 45</button><select id="mapLayer" class="map-mode"><option value="activity">居民行为</option><option value="traffic">交通路网</option><option value="survey">开荒测绘</option><option value="economy">企业分布</option><option value="tribe">部落领地</option><option value="terrain">自然与建筑</option><option value="war">战争态势</option><option value="diplomacy">外交关系</option></select><label class="path-toggle"><input type="checkbox" id="showPaths" checked> 路径</label><small id="buildHint">选择居民或建筑查看详情</small></div>
+<div class="save-controls"><button title="世界设置" onclick="goTab('settings')"><i data-icon="gear"></i>设置</button><button id="saveWorld">保存文明</button><button id="loadWorld">读取存档</button><span id="saveStatus" class="save-tag">尚未存档</span></div>
+</section>
+</div>
+
+<aside class="console">
+<nav class="tabs"><button class="tab active" data-tab="residents">居民</button><button class="tab" data-tab="budget">议政</button><button class="tab" data-tab="market">经济</button><button class="tab" data-tab="traffic">交通</button><button class="tab" data-tab="war">战争</button><button type="button" class="tab" data-tab="archive">档案</button><button type="button" class="tab" data-tab="civ">文明</button><button class="tab" data-tab="journal">纪事</button></nav>
+<div class="tab-body">
+<section class="tab-pane" id="pane-traffic"><div id="trafficPanel"></div></section>
+<section class="tab-pane" id="pane-archive">
+<section class="panel details"><h2>小镇档案</h2><label class="hint" for="residentSelect">寻找居民</label><select id="residentSelect"><option value="">选择居民</option></select><div id="resident"><p class="hint">点击居民、建筑查看详情。</p></div></section>
+</section><section class="tab-pane" id="pane-settings"><section class="panel"><h2>世界设置</h2>
+<label>文明起点<select id="origin"><option value="wild">荒野起源 · 岩洞与篝火</option></select></label>
+<label>地貌<select id="landscape"><option value="valley">青溪河谷</option><option value="ridge">群峰高地</option><option value="delta">三河平原</option><option value="dry">赤沙荒原</option></select></label>
+<label>地图尺寸<select id="worldSize"><option value="96">标准 · 96 × 64</option><option value="144">大型 · 144 × 96</option><option value="192">巨型 · 192 × 128</option></select></label>
+<label>画质<select id="quality"><option value="fine">精细 · 1920</option><option value="ultra">超清 · 3840</option><option value="lite">流畅 · 1440</option></select></label><label class="hint" for="scenario">预设场景</label><select id="scenario"><option value="normal">均衡世界</option><option value="scarce">资源稀缺</option><option value="coop">合作社会</option><option value="competitive">竞争社会</option></select><div class="control"><label for="initial">初始人口 <strong id="initialVal"></strong></label><input id="initial" type="range" min="20" max="960" step="10" value="80"></div><div class="control"><label for="regen">资源恢复 <strong id="regenVal"></strong></label><input id="regen" type="range" min="10" max="150" value="65"></div><div class="control"><label for="cooperation">合作倾向 <strong id="cooperationVal"></strong></label><input id="cooperation" type="range" min="0" max="100" value="55"></div><div class="control"><label for="birth">生育概率 <strong id="birthVal"></strong></label><input id="birth" type="range" min="0" max="8" value="4"></div><label class="hint" for="seed">世界种子（重开时生效）</label><input id="seed" type="number" value="2026" step="1"><p class="hint">地貌、尺寸、人口与种子重开后生效，画质与模拟参数即时生效。</p><div class="divider"></div><h2>人为事件</h2><div class="two"><button class="danger" id="drought">干旱 20 天</button><button id="harvest">资源丰收</button><button id="redistribute">现金均分</button><button id="export">导出 CSV</button></div></section>
+</section>
+
+<section class="tab-pane" id="pane-market"><div id="economics"></div></section>
+<section class="tab-pane" id="pane-civ"><select id="researchDistrict" onchange="renderResearch()" aria-label="科技所属部落"></select><div id="research"></div>
+<div class="toolbar"><div><h2>文明全景 · 部落与族裔</h2><p id="civSummary" class="hint"></p></div><button id="tensionEvent" class="danger">资源争议事件</button></div>
+<div class="civ-grid" id="tribeCards"></div><div id="heritageSummary" class="heritage"></div>
+<div class="civ-two"><div><h3>科技树</h3><div id="techList" class="tech-tree"></div></div><div><h3>文明纪年</h3><div id="civTimeline" class="civ-timeline"></div></div></div>
+</section><section class="tab-pane" id="pane-war"><div class="war-panel"><div class="toolbar"><div><h2>战争态势</h2><p class="hint">集结 · 出征 · 交战 · 攻占领地</p></div><select id="warSelect" aria-label="查看战役"><option value="">最新战役</option></select><button id="warLayer" onclick="if(!valley3D?.active)setLayer('war');focusBattle()">定位战场</button></div><div id="warDetails"></div></div>
+<div class="box"><h3>外交干预</h3><div class="pair"><select id="redTeam" aria-label="进攻方"></select><select id="blueTeam" aria-label="防守方"></select></div><div class="pair"><button id="mobilize" onclick="intervene(false)">发起动员</button><button onclick="intervene(true)">促成停战</button></div><small id="warHelp">选择两个聚落，动员后推进时间查看战役。</small></div>
+</section>
+
+<section class="tab-pane" id="pane-budget"><div id="nationInfo"></div>
+<select id="district" aria-label="选择部落" onchange="renderCouncil()"></select>
+<div id="government"></div><div id="accounts"></div>
+</section>
+<section class="tab-pane active" id="pane-residents">
+<div class="toolbar"><div><h2>居民行动</h2></div><span id="monitorCount" class="hint"></span></div>
+<div id="pulse"></div><div class="monitor-tools"><input id="residentSearch" type="search" placeholder="搜索居民、企业、职业或行动" aria-label="搜索居民"><select id="tribeFilter" aria-label="按部落筛选"><option value="all">全部部落</option></select><select id="activityFilter" aria-label="按行动筛选"><option value="">所有行动</option><option>困难</option><option>上班</option><option>勘探</option><option>拓荒</option><option>就地补给</option><option>觅食</option><option>工作</option><option>科学实验</option><option>研究技术</option><option>采矿</option><option>采石</option><option>教书</option><option>摆摊</option><option>施舍</option><option>创作</option><option>祭祀</option><option>乞讨</option><option>偷窃</option><option>抢劫</option><option>建设城镇</option><option>外交</option><option>守卫</option><option>袭击</option><option>军事集结</option><option>出征行军</option><option>前线布防</option><option>前线交战</option><option>占领巩固</option><option>反击夺回</option><option>撤退整补</option><option>疗养</option><option>社交</option><option>休息</option><option>探索</option><option>照顾家人</option><option>结识伴侣</option><option>宣战</option><option>议和</option><option>建立部落</option><option>加入部落</option></select></div>
+<div id="activityRows"></div>
+
+</section>
+
+<section class="tab-pane" id="pane-journal">
+<section class="panel"><h2>文明纪事</h2><div class="logs" id="logs" aria-live="off"></div></section>
+<section class="panel"><h2>居民对话</h2><div id="chatLog" class="chat-log"><p>居民在交往中会自发寒暄、交谈；这里记录他们之间的只言片语。</p></div></section>
+<section class="panel"><h2>人口与社会趋势 <span class="hint">最近 200 天</span></h2><canvas id="chart" width="700" height="185" aria-label="人口、信任、基尼系数曲线"></canvas><div class="legend"><span><i class="dot" style="background:#c4e58e"></i>人口</span><span><i class="dot" style="background:#efbe79"></i>基尼</span><span><i class="dot" style="background:#7fcdc5"></i>信任</span></div></section>
+</section>
+</div>
+
+<div class="ai-chip"><div class="ai-head"><b>引擎</b><span id="aiBadge">规则驱动</span></div><div id="aiStatus" class="hint">规则引擎就绪</div><div class="ai-progress"><i id="aiProgressBar"></i></div><div class="ai-info" id="aiInfo"></div></div>
+</aside>
+</main>
+
+<details class="rules-panel" id="rulesPanel"><summary>玩法与模拟规则</summary><ul class="rules"><li>按空格暂停或继续，右方向键推进一天，滚轮缩放，放大后拖动地图。点击底部设置重开其他世界。文明自行演化，观察者可以查看居民决策、生产和通行记录。</li><li>在居民页搜索职业、姓名或行动，点选居民查看账单与履历。地图行动标注优先显示选中者和缺粮者。</li><li>在议政页观察部落预算。居民倾向按自身需要投票，选举还考虑人际关系与执政期间心情。连续 30 天保持稳定并控制缺粮率，达成「长治久安」。</li><li>居民拥有个人性格、人生目标、体力、社交需求、心情和信任。每天比较觅食、照顾家人、休息、社交、工作、探索的优先程度，再执行自己选择的行动，并记录重要经历。</li><li>家庭中有伴侣、父母、子女和兄弟姐妹。居民从交往中形成友谊和伴侣关系，关心家人的温饱。死亡会影响亲友，财产优先交给亲属。</li><li>农民采集食物，采木者收集木材，工匠消耗木材制作工具。居民缺粮时优先采集食物。工具提升劳动产出。</li><li>相距 6 格内的居民可以交易或援助。交易根据资源短缺程度定价；援助概率受性格、信任和合作参数影响。</li><li>缺粮数天可能导致死亡。成年伴侣在同一屋檐下、有剩余床位并拥有足够食物及财产时，有机会生育。食物与金钱由父母分给孩子，新生居民延续部分性格。信任随互动变化并逐渐回归中性。</li><li>建设点每天恢复 1 点，最多 120 点。营地初期每处可住 8 人，房屋升级后容量逐步扩大，农田和林场扩大资源面积，工匠在工坊附近工作。建筑无法覆盖其他建筑或道路。</li><li>建议固定种子、人数和其他参数，多次改变合作倾向或恢复速度，并导出数据比较。规则是简化假设，模拟结果反映这些假设的影响。</li><li>本模拟为纯规则引擎，无需本地模型或联网。居民依据性格、记忆与需求自主决策，社交时生成规则化对话，流民迁入与孤儿收养让文明在灾荒后得以恢复。</li><li>部落可由居民自主创立和迁入；虚构族裔具有轻微资源专长，亲子传承血统，各部落可混居。科技由居民投入研究逐项解锁，外交与资源争夺形成联盟、敌对、战争和停战。所有战争为虚拟资源与健康模拟。</li></ul></details>
+<dialog id="metro17" aria-labelledby="metroTitle17"><div class="metroHead17"><strong id="metroTitle17">城市发展</strong><button onclick="$('metro17').close()">返回世界 ×</button></div><div id="metroContent17"></div></dialog>
+<dialog id="cityAlbum" aria-labelledby="albumHeading">
+ <header><div><strong id="albumHeading">时代变迁</strong>　<span>本局记录 · 首次进入各时代时的全境数据</span></div><button onclick="closeAges()" aria-label="关闭时代变迁">关闭 ×</button></header>
+ <div class="ageFrame"><section id="epochStats17" aria-label="本局规模变化"></section><div><strong id="albumTitle"></strong><p id="albumStory"></p><span id="albumMeta"></span></div></div>
+ <nav id="albumTrack"></nav>
+ <div class="albumRule"><button id="albumPlay" onclick="playAlbum()">播放变迁</button><span id="cityGoal"></span></div>
+ <div id="ageDates"></div>
+ <footer>各项条形按本局该项峰值缩放。仅展示有记录的时期，定位后看到的是今天的街区。</footer>
+</dialog>
+<script src="civilization.js"></script>
+<script src="society.js"></script>
+<script src="civilClock169.js"></script>
+<script src="hazards169.js"></script>
+<script src="weatherVisual169.js"></script>
+<script src="warVisual169.js"></script>
+<script src="fencedPasture170.js"></script>
+<script src="meatMarket170.js"></script>
+<script src="householdGoods170.js"></script>
+<script src="armyRoles169.js"></script>
+<script src="institutions.js"></script>
+<script src="physics.js"></script>
+<script src="transport.js"></script>
+<script src="eras.js"></script>
+<script src="album.js"></script>
+<script src="atlas.js"></script>
+<script src="three.min.js"></script>
+<script src="world3d.js"></script>
+<script src="storage.js"></script>
+<script src="screen.js"></script>
+<script src="valleyLife.js"></script>
+<script src="lifeEconomy148.js"></script>
+<script src="farmland.js"></script>
+<script src="cropResearch20.js"></script>
+<script src="soilCycle21.js"></script>
+<script src="civilPowerSupply22.js"></script>
+<script src="farmInputs22.js"></script>
+<script src="associations.js"></script>
+<script src="observerWorld.js"></script>
+<script src="ecologyWorld.js"></script>
+<script src="lineageWorld.js"></script>
+<script src="crossKin24.js"></script>
+<script src="crossHousehold24.js"></script>
+<script src="homeRoom26.js"></script>
+<script src="residency26.js"></script>
+<script src="externalMigration27.js"></script>
+<script src="continuity28.js"></script>
+<script src="evolution14.js"></script>
+<script src="history14.js"></script>
+<script src="recovery141.js"></script>
+<script src="fiscal161.js"></script>
+<script src="freight142.js"></script>
+<script src="industry15.js"></script>
+<script src="supply15.js"></script>
+<script src="economy15.js"></script>
+<script src="industryDesk15.js"></script>
+<script src="polityPressure25.js"></script>
+<script src="governanceWorld.js"></script>
+<script src="commonsWorld.js"></script>
+<script src="tenancyWorld.js"></script>
+<script src="adoptionWorld.js"></script>
+<script src="trafficCapacity.js"></script>
+<script src="commuteDemand.js"></script>
+<script src="educationProgress145.js"></script>
+<script src="academyProjects164.js"></script>
+<script src="educationExam166.js"></script>
+<script src="talentMobility145.js"></script>
+<script src="roadWorks.js"></script>
+<script src="urbanLand.js"></script>
+<script src="urbanServices.js"></script>
+<script src="culturalLegacy.js"></script>
+<script src="cultureLife148.js"></script>
+<script src="trafficView.js"></script>
+<script src="urbanEconomy9.js"></script>
+<script src="leisureEconomy13.js"></script>
+<script src="recreation29.js"></script>
+<script src="cinemaEconomy149.js"></script>
+<script src="cityPlanning9.js"></script>
+<script src="cityDesk9.js"></script>
+<script src="roadNetwork10.js"></script>
+<script src="publicTransit10.js"></script>
+<script src="urbanUtilities10.js"></script>
+<script src="cityAtlas10.js"></script>
+<script src="origins11.js"></script>
+<script src="traditions11.js"></script>
+<script src="commonwealth11.js"></script>
+<script src="stateGovernance23.js"></script>
+<script src="stateServices23.js"></script>
+<script src="voluntaryAccession25.js"></script>
+<script src="polityContinuity24.js"></script>
+<script src="politicalAccession25.js"></script>
+<script src="provinceAdministration25.js"></script>
+<script src="chronicle11.js"></script>
+<script src="agency12.js"></script>
+<script src="materials12.js"></script>
+<script src="streets12.js"></script>
+<script src="digitalServices146.js"></script>
+<script src="internet148.js"></script>
+<script src="worldDesk12.js"></script>
+<script src="supply163.js"></script><script src="recovery162.js"></script>
+<script src="metropolis17.js"></script>
+<script src="development16.js"></script>
+<script src="industry16.js"></script>
+<script src="commerce16.js"></script>
+<script src="networks16.js"></script>
+<script src="dashboard16.js"></script>
+<script src="runtime16.js"></script>
+<script src="facilities16.js"></script>
+<script src="services16.js"></script>
+<script src="operations16.js"></script>
+<script src="serviceArt16.js"></script>
+<script src="districtArt16.js"></script>
+<script src="gridDistrict16.js"></script>
+<script src="facilityDesk16.js"></script>
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.tabs .tab');
+  var panes=document.querySelectorAll('.tab-pane');
+  if(!tabs.length) return;
+  function show(name){
+    tabs.forEach(function(t){t.classList.toggle('active', t.dataset.tab===name);});
+    panes.forEach(function(p){p.classList.toggle('active', p.id==='pane-'+name);});
+  }
+  tabs.forEach(function(t){t.addEventListener('click', function(){show(t.dataset.tab);changeTab(t.dataset.tab);});});
+})();
+</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+let W=96,H=64;const MAX_POP=10000;
+const buildingTypes={house:{name:'民居',cost:12,w:2,h:2,capacity:8},farm:{name:'农田',cost:10,w:4,h:3},wood:{name:'林场',cost:10,w:4,h:3},workshop:{name:'工坊',cost:20,w:3,h:2},market:{name:'市场',cost:20,w:3,h:3},academy:{name:'研究院',cost:26,w:3,h:2},council:{name:'议事厅',cost:20,w:3,h:2},clinic:{name:'医馆',cost:18,w:2,h:2},watchtower:{name:'哨塔',cost:18,w:2,h:2},waterwheel:{name:'水车',cost:22,w:2,h:2,unlock:'irrigation'},school:{name:'学堂',cost:24,w:3,h:2,unlock:'education'},mine:{name:'铁矿场',cost:26,w:3,h:2,unlock:'metal'},wall:{name:'城墙',cost:14,w:1,h:1,unlock:'fort'},quarry:{name:'采石场',cost:24,w:3,h:2,unlock:'masonry'},greenhouse:{name:'温室',cost:28,w:3,h:2,unlock:'greenhouse'},arsenal:{name:'军械库',cost:32,w:3,h:2,unlock:'gunpowder'},foundry:{name:'兵工厂',cost:40,w:3,h:2,unlock:'artillery'},reactor:{name:'核设施',cost:55,w:4,h:3,unlock:'nuclear'},temple:{name:'神庙',cost:24,w:2,h:2,unlock:'ritual'},spaceport:{name:'航天基地',cost:45,w:4,h:3,unlock:'rocketry'}};
+Object.assign(buildingTypes,{well:{name:'净水站',cost:18,w:2,h:2,unlock:'farming'},waste:{name:'卫生站',cost:22,w:2,h:2,unlock:'census'},firehouse:{name:'消防站',cost:28,w:3,h:2,unlock:'metal'},sewage:{name:'污水处理站',cost:28,w:3,h:2,unlock:'sanitation'},substation:{name:'配电站',cost:30,w:2,h:2,unlock:'power'}});
+registerFacilities16(buildingTypes);
+let buildings=[],roads=new Set(),railways=new Set(),buildPoints=60,buildMode='inspect',selectedBuilding=null,hoverTile=null;
+let aiProvider="ollama",aiSpeed=0,aiLastLatency=0,aiGPUPercent=null,aiModelGiB=0,aiEnabled=false,aiBusy=false,aiKey='',aiController=null,aiStatus='尚未连接',aiConnecting=false,aiDone=0,aiTotal=0,aiCalls=0,aiTokens=0,aiSuccess=0,aiFallback=0,aiMessages=0,aiLastDay=0,aiRequests=0,aiRound=null,conversationLog=[];
+let hybridLastDecision=-100,hybridTargetDay=null,hybridLocalTurns=0,hybridModelTurns=0,hybridMoved=0,hybridLastMoved=0;
+let registry=new Map(),friendPairs=new Set(),marriages=0,friendships=0,conflicts=0,familyAids=0;
+const goals=['守护家人','积累财富','精进手艺','结交朋友','探索小镇','自给自足','推动科技','守护部落','拓荒建国','促进和平'];
+const tileKey=(x,y)=>y*W+x;
+const homeNames=['阿禾','宁宁','阿橘','木森','小岚','夏树','林溪','晴子','青禾','小满','山茶','阿柳','春生','阿陶','小麦','冬青','云朵','石榴','松果','洛洛'];
+// 职业系统：role 数字索引。前3项为基础职业，其余随科技/教育解锁，居民会按天赋与岗位需求动态转职。
+const professions=[
+ {name:'农民',color:'#c4e58e',base:true,talent:p=>p.kind*.5+p.outgoing*.3,tech:null,edu:0},
+ {name:'采木者',color:'#efbe79',base:true,talent:p=>p.ambition*.3+(1-p.kind)*.4,tech:null,edu:0},
+ {name:'工匠',color:'#7fcdc5',base:true,talent:p=>p.skill*.3+p.ambition*.4+p.curiosity*.3,tech:null,edu:0},
+ {name:'矿工',color:'#9a8c6e',talent:p=>p.ambition*.5+(1-p.kind)*.3,tech:'metal',edu:0},
+ {name:'石匠',color:'#a8a08c',talent:p=>p.skill*.4+p.ambition*.3,tech:'masonry',edu:0},
+ {name:'学者',color:'#8fa9d1',talent:p=>p.curiosity*.6+p.skill*.5+p.ambition*.3,tech:'education',edu:1.5},
+ {name:'教师',color:'#d1b27a',talent:p=>p.kind*.5+p.outgoing*.4+p.skill*.3,tech:'education',edu:1.2},
+ {name:'医师',color:'#d6e0cc',talent:p=>p.kind*.6+p.skill*.4,tech:'medicine',edu:.8},
+ {name:'商人',color:'#e0a860',talent:p=>p.outgoing*.6+p.ambition*.4,tech:'trade',edu:0},
+ {name:'守卫',color:'#cf8c6e',talent:p=>(1-p.kind)*.4+p.ambition*.4+p.trust*.3,tech:'fort',edu:0}
+];
+const roles=professions.map(p=>p.name);
+const colors=professions.map(p=>p.color);
+let random, cells=[], people=[], history=[], logs=[], day=0, nextId=1, births=0, deaths=0, trades=0, gifts=0, drought=0, selected=null, running=true, timer=0, rafId=0, frameNeedsRender=false;
+function rng(seed){let state=seed>>>0;const next=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return state/4294967296;};next.state=()=>state;return next;}
+const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
+const config=()=>({regen:+$('regen').value/100,coop:+$('cooperation').value/100,birth:+$('birth').value/100});
+function record(type,message){logs.unshift({day,type,message});logs=logs.slice(0,80);}
+function cellAt(x,y){return x<0||x>=W||y<0||y>=H?undefined:cells[y*W+x];}
+function newPerson(x,y,role,parent){
+ const id=nextId++,kind=parent?clamp(parent.kind+(random()-.5)*.2,0,1):random(),ambition=random(),outgoing=random(),curiosity=random();
+ const goal=parent?goals[Math.floor(random()*goals.length)]:kind>.66?'守护家人':ambition>.72?'积累财富':outgoing>.69?'结交朋友':curiosity>.68?'探索小镇':role===2?'精进手艺':'自给自足';
+ const p={id,x,y,role,age:parent?0:Math.floor(random()*105)+12,lifespan:130+Math.floor(random()*50),food:parent?3:5+random()*7,wood:parent?0:Math.floor(random()*4),tools:0,money:0,kind,ambition,outgoing,curiosity,trust:parent?parent.trust:.45+random()*.2,hunger:0,energy:.6+random()*.4,social:.55+random()*.4,mood:.6,last:'来到世界',reason:'正在适应小镇',activity:'生活',relations:{},contacts:{},name:homeNames[(id-1)%homeNames.length]+' '+id,home:null,partner:null,partners:[],parents:[],children:[],goal,goalProgress:0,memories:[],dialogues:[],aiSource:'本地规则',aiThought:'',visited:new Set(),skill:0,alive:true};
+ registry.set(id,p);return p;
+}
+function makeBuilding(type,x,y,initial=false){const def=buildingTypes[type];if(x<0||y<0||x+def.w>W||y+def.h>H)return null;for(let dy=0;dy<def.h;dy++)for(let dx=0;dx<def.w;dx++){const c=cellAt(x+dx,y+dy);if(c.building||c.water||waterways().includes(c.x)||roads.has(tileKey(c.x,c.y)))return null;}const id=Math.max(economy.buildingSerial||0,(buildings.at(-1)?.id||0))+1;economy.buildingSerial=id;const b={id,type,x,y,w:def.w,h:def.h};buildings.push(b);routesDirty=true;for(let dy=0;dy<b.h;dy++)for(let dx=0;dx<b.w;dx++){const c=cellAt(x+dx,y+dy);c.building=b.id;c.foodCap=type==='farm'?18:0;c.woodCap=type==='wood'?16:0;c.food=initial?c.foodCap*.8:Math.min(c.food,c.foodCap);c.wood=initial?c.woodCap*.8:Math.min(c.wood,c.woodCap);}return b;}
+function housing(){return buildings.reduce((s,b)=>s+homeSize(b),0);}
+function assignHome(p){
+ const occ=new Map();
+ for(const q of people)if(q.home)occ.set(q.home,(occ.get(q.home)||0)+1);
+ if(day>0&&observerMode)return null; // Real reservations, travel, and occupancy are resolved in urbanHousingAdvance.
+ const home=buildings.filter(b=>b.type==='house'&&(occ.get(b.id)||0)<homeSize(b)).sort((a,b)=>(occ.get(a.id)||0)-(occ.get(b.id)||0))[0];
+ if(home)p.home=home.id;return home;
+}
+function members(p){const ids=new Set([...p.parents,...p.children,...p.partners]);for(const parentId of p.parents){const parent=registry.get(parentId);for(const childId of parent?.children||[])if(childId!==p.id)ids.add(childId);for(const grandparentId of parent?.parents||[])ids.add(grandparentId);}for(const childId of p.children)for(const grandchildId of registry.get(childId)?.children||[])ids.add(grandchildId);ids.delete(p.id);return [...ids].map(id=>registry.get(id)).filter(Boolean);}
+function isFamily(a,b){if(!b)return false;if(isDirectRelative(a,b))return true;if(!a.parents.length||!b.parents.length)return false;const ga=a.parents.flatMap(id=>registry.get(id)?.parents||[]),gb=b.parents.flatMap(id=>registry.get(id)?.parents||[]);return a.parents.some(id=>b.parents.includes(id))||a.parents.some(id=>gb.includes(id))||ga.some(id=>b.parents.includes(id))||ga.some(id=>gb.includes(id));}
+function isDirectRelative(a,b){const bid=b.id;if(a.parents.includes(bid)||a.children.includes(bid)||a.partners.includes(bid))return true;for(const pid of a.parents){const par=registry.get(pid);if(par){if(par.children.includes(bid)&&bid!==a.id)return true;if(par.parents.includes(bid))return true;}}for(const cid of a.children){const ch=registry.get(cid);if(ch?.children.includes(bid))return true;}return false;}
+function familyLabel(p,q){if(p.partner===q.id)return '伴侣';if(p.partners.includes(q.id))return '曾经的伴侣';if(p.parents.includes(q.id))return '父母';if(p.children.includes(q.id))return '子女';if(p.parents.some(id=>registry.get(id)?.parents.includes(q.id)))return '祖辈';if(p.children.some(id=>registry.get(id)?.children.includes(q.id)))return '孙辈';return '兄弟姐妹';}
+function memory(p,text){p.memories.unshift({day,text});p.memories=p.memories.slice(0,24);}
+// The birth limit applies to distinct children, not to stored parent-child links.
+function coupleChildCount(a,b){return [...new Set([...(a.children||[]),...(b.children||[])])].filter(id=>{const q=registry.get(id);return q?.alive&&q.age<30;}).length;}
+function linkParents(child,parents){child.parents=parents.map(p=>p.id);for(const p of parents){if(!p.children.includes(child.id))p.children.push(child.id);p.relations[child.id]=.95;child.relations[p.id]=.95;}}
+function couple(a,b,initial=false){if(a.partner||b.partner||a.id===b.id||isFamily(a,b))return false;if(!initial&&crossHouseholdPair24(a,b))return crossHouseholdBond24(a,b);if(!initial&&a.tribeId!=null&&a.tribeId===b.tribeId&&a.home!==b.home)return crossHouseholdBond24(a,b,true);if(initial&&a.home&&a.home===b.home){
+ a.partner=b.id;b.partner=a.id;a.partners.push(b.id);b.partners.push(a.id);
+ a.relations[b.id]=b.relations[a.id]=.94;marriages++;return true;
+}
+const children=[...new Set([...a.children,...b.children])].map(id=>registry.get(id)).filter(q=>q?.alive&&q.age<30);
+ const moving=[a,b,...children], movingSet=new Set(moving);
+ const room=id=>{
+  const h=lineageDwelling(id);if(!h)return null;
+  const residents=residentsAtHome182(id);
+  const staying=residents.filter(p=>!movingSet.has(p));
+  const occupied=staying.reduce((n,p)=>n+1+Number(reservedBirth17(p,null)),0);
+  const held=initial?0:crossHouseholdBeds24(h)+externalHeldBeds27(h)+urbanBeds(h);
+  return occupied+held+moving.length<=homeSize(h)?{id,occupied}:null;
+ };
+ const sameHome=a.home&&a.home===b.home;
+ const preferred=[...new Set([a.home,b.home])].map(room).filter(Boolean);
+ const nearby=initial||sameHome?[]:buildings.filter(h=>h.type==='house'&&dist(a,h)<=12&&dist(b,h)<=12&&
+  (h.id===a.home||h.id===b.home||!residentsAtHome182(h.id).length)&&
+  transportLocalReachable(a,h,16)&&transportLocalReachable(b,h,16)).map(h=>room(h.id)).filter(Boolean);
+ const house=[...preferred,...nearby].sort((x,y)=>x.occupied-y.occupied)[0]?.id;
+ if(!house)return false;for(const q of moving)q.home=house;a.partner=b.id;b.partner=a.id;a.partners.push(b.id);b.partners.push(a.id);a.relations[b.id]=b.relations[a.id]=.94;marriages++;if(!initial){record('家庭',`${a.name} 和 ${b.name} 建立了家庭`);memory(a,`和 ${b.name} 结为伴侣`);memory(b,`和 ${a.name} 结为伴侣`);}return true;}
+function initialFamilies(){const groups=householdGroups();for(const home of buildings.filter(b=>b.type==='house')){const residents=groups.get(home.id)||[],adults=residents.filter(p=>p.age>=30),children=residents.filter(p=>p.age<30),pairs=[];for(let i=0;i+1<adults.length;i+=2){if(random()<.82&&couple(adults[i],adults[i+1],true))pairs.push([adults[i],adults[i+1]]);}for(const child of children){if(pairs.length){const parents=pairs[Math.floor(random()*pairs.length)];linkParents(child,parents);child.age=Math.min(child.age,Math.max(3,Math.min(...parents.map(p=>p.age))-30));child.goal='探索小镇';}}}for(const p of people){const neighbors=(groups.get(p.home)||[]).filter(q=>q!==p&&!isFamily(p,q));if(neighbors.length){const q=neighbors[Math.floor(random()*neighbors.length)];p.relations[q.id]=Math.max(p.relations[q.id]??.5,.57);p.contacts[q.id]=1;}}}
+function setupTown(){buildings=[];roads=new Set();railways=new Set();buildPoints=60;buildMode='inspect';selectedBuilding=null;hoverTile=null;if(wilderness()){seedWilderness();return;}const RIVER=Math.floor(W/2),N=Math.floor(H/2);for(let x=3;x<W-3;x++){roads.add(tileKey(x,Math.floor(H/2)));roads.add(tileKey(x,Math.floor(H*0.68)));}for(let y=4;y<H-3;y++){roads.add(tileKey(Math.floor(W/3),y));roads.add(tileKey(Math.floor(W*2/3),y));}for(const river of waterways())for(const y of [.18,.32,.84].map(n=>Math.floor(n*H)))for(let x=river-6;x<=river+6;x++)roads.add(tileKey(x,y));for(const y of [Math.floor(H*0.25),Math.floor(H*0.82)])for(let x=Math.floor(W/3)-3;x<=Math.floor(W/3)+3;x++)roads.add(tileKey(x,y));for(const [type,x,y] of [['market',Math.floor(W*0.21),N-3],['workshop',Math.floor(W*0.38),N-2],['workshop',Math.floor(W*0.55),N-2],['farm',3,4],['farm',8,4],['farm',13,4],['farm',3,8],['farm',8,8],['farm',13,8],['farm',3,11],['farm',8,11],['farm',13,11],['wood',W-13,4],['wood',W-8,4],['wood',W-13,8],['wood',W-8,8],['wood',W-13,12],['wood',W-8,12],['academy',Math.floor(W*0.24),4],['academy',Math.floor(W*0.38),4],['academy',50,48],['council',Math.floor(W*0.06),Math.floor(H*0.5)],['council',Math.floor(W*0.26),Math.floor(H*0.6)],['council',Math.floor(W*0.54),Math.floor(H*0.6)],['clinic',Math.floor(W*0.13),Math.floor(H*0.75)],['clinic',Math.floor(W*0.38),Math.floor(H*0.75)],['clinic',Math.floor(W*0.63),Math.floor(H*0.75)],['watchtower',1,Math.floor(H*0.4)],['watchtower',Math.floor(W*0.43),Math.floor(H*0.4)],['watchtower',W-2,Math.floor(H*0.38)],['market',Math.floor(W*0.08),Math.floor(H*0.75)],['market',Math.floor(W*0.56),Math.floor(H*0.75)]])makeBuilding(type,x,y,true);seedDistrict(RIVER,N);
+ for(const y of [.55,.6,.74,.82,.88,.9,.18,.25,.35].map(v=>Math.floor(v*H)))for(const x of Array.from({length:16},(_,i)=>Math.floor((i+.55)*W/16))){if(buildings.filter(b=>b.type==='house').length>=Math.max(12,Math.ceil(+$('initial').value/8)+2))break;makeBuilding('house',x,y,true);}
+ let extra=Math.ceil(+$('initial').value/8)+2-buildings.filter(b=>b.type==='house').length;
+ for(let y=3;extra>0&&y<H-3;y+=3)for(let x=2;extra>0&&x<W-3;x+=3)if(makeBuilding('house',x,y,true))extra--;
+ for(const c of cells){if((c.x===RIVER||economy.map==='delta'&&(c.x===Math.floor(W*.26)||c.x===Math.floor(W*.75)))&&!c.building){c.water=!roads.has(tileKey(c.x,c.y));c.bridge=!!roads.has(tileKey(c.x,c.y));if(c.water)c.food=c.wood=c.foodCap=c.woodCap=0;}if(roads.has(tileKey(c.x,c.y))){c.food=c.wood=c.foodCap=c.woodCap=0;}else if(!c.building){c.foodCap=Math.min(4,c.foodCap);c.woodCap=Math.min(10,c.woodCap);c.food=Math.min(c.food,c.foodCap);c.wood=Math.min(c.wood,c.woodCap);}}}
+function init(){if(typeof economy!=='undefined'&&economy)endCentury17();resetAtlas();mapLayer='activity';$('mapLayer').value=mapLayer;
+ if(browserGame){$('residentSearch').value='';$('tribeFilter').value='all';$('activityFilter').value='';}
+ economy=newSociety();economy.calendar169=360;civilClockReset169();economy.externalMigration27=externalMigrationBook27();economy.origin='wild';resetUrban();W=Number($('worldSize').value)||96;H=W*2/3;economy.map=$('landscape').value||"valley";selectedBuilding=null;motions.clear();hybridLastDecision=-100;hybridTargetDay=null;hybridLocalTurns=hybridModelTurns=hybridMoved=hybridLastMoved=0;random=rng(+$('seed').value||0);cells=[];people=[];history=[];logs=[];day=0;nextId=1;births=deaths=trades=gifts=drought=plague=frost=disasterCooldown=0;selected=null;conversationLog=[];aiLastDay=aiSuccess=aiFallback=aiMessages=aiCalls=aiTokens=aiRequests=0;registry=new Map();friendPairs=new Set();listedResidentIds='';marriages=friendships=conflicts=familyAids=0;const patches=Array.from({length:Math.round(26*W*H/6144)},()=>({x:random()*W,y:random()*H,food:random()>.35}));const oreVeins=Array.from({length:Math.round(7*W*H/6144)},()=>({x:random()*W,y:random()*H}));for(let y=0;y<H;y++)for(let x=0;x<W;x++){let f=0,w=0;for(const p of patches){const v=Math.max(0,1-Math.hypot(x-p.x,y-p.y)/9);if(p.food)f+=v;else w+=v;}// 地形判定：多种地貌决定资源禀赋与防御
+const nx=x+patches[0].x*.42,ny=y+patches[1].y*.35;const nz2=(economy.map==='ridge'?.30:economy.map==='dry'?.71:.5)+.16*Math.sin(.17*nx+.21*ny)+.14*Math.cos(.13*nx-.28*ny)+.15*Math.sin(.28*nx+.065*ny)+.09*Math.cos(.43*nx-.31*ny);let terrain='plain';
+if(oreVeins.some(o=>Math.hypot(x-o.x,y-o.y)<2.6))terrain='mine';else if(nz2<.23)terrain='hill';else if(Math.abs(x-W/2)<3||economy.map==='delta'&&nz2>.62||economy.map!=='dry'&&nz2>.83)terrain='wetland';else if(nz2>.77)terrain='desert';else if(w>.55)terrain='forest';
+const tMul={plain:{f:1,w:1},forest:{f:.75,w:1.6},hill:{f:.9,w:.9},mine:{f:.6,w:.7},wetland:{f:1.7,w:.6},desert:{f:.3,w:.4}}[terrain];
+const foodCap=Math.max(0,Math.round((f+random()*.13-.13)*14*tMul.f));const woodCap=Math.max(0,Math.round((w+random()*.12-.13)*10*tMul.w));
+const ore=terrain==='mine'?Math.max(.4,1-Math.min(...oreVeins.map(o=>Math.hypot(x-o.x,y-o.y)))/12):0;
+cells.push({x,y,terrain,foodCap,woodCap,ore,food:foodCap*random()*.85,wood:woodCap*random()*.85});}setupTown();
+ // Stable round-robin placement is equivalent to sorting by occupancy on each arrival.
+ const slots17=[],homes17=buildings.filter(b=>b.type==='house');
+ for(let i=0;i<Math.max(0,...homes17.map(homeSize));i++){
+  for(const b of homes17)if(homeSize(b)>i)slots17.push(b);
+ }
+ const RIVER=Math.floor(W/2);for(let i=0;i<+$('initial').value;i++){const p=newPerson(0,0,i%3);const home=slots17[i];if(home)p.home=home.id;const workplace=buildings.filter(b=>b.type===["farm","wood","workshop"][p.role]);const local=workplace.filter(b=>Math.abs(b.x-W/2)<12&&Math.abs(b.y-H/2)<10);
+ const pool=local.length&&i<36?local:workplace;const work=pool[Math.floor(random()*pool.length)];if(work&&random()<.75){p.x=work.x+Math.floor(random()*work.w);p.y=work.y+Math.floor(random()*work.h);}else{p.x=clamp((home?home.x:RIVER)+Math.floor(random()*5)-2,0,W-1);p.y=clamp((home?home.y+home.h:Math.floor(H/2))+Math.floor(random()*3)-1,0,H-1);}if(cellAt(p.x,p.y).water)p.x--;people.push(p);}initialFamilies();initCivilization();shellSeed12();restoreTransport();recordUrban();for(const p of people){p.goalProgress=goalProgress(p);revealAround(p,5);}selected=(people.find(p=>p.partner&&p.children.length)||people.find(p=>p.partner)||people[0])?.id??null;record('世界','散居者在岩洞与棚屋附近寻找食物和同伴');capture();render();}
+function dist(a,b){const dx=a.x-b.x,dy=a.y-b.y;return Math.sqrt(dx*dx+dy*dy);}
+function forage(p,resource,arrived=false){const min176=forageMinimum176(p,resource);const c=cellAt(p.x,p.y);const amount=Math.min(c[resource],(resource==='food'?3.7:2.6)*(p.tools>0?1.45:1)*productionBonus(p,resource)*((resource==='food'&&p.role===0)||(resource==='wood'&&p.role===1)?1.35:(p.role>=3?.8:1))*(1+(({plain:0,forest:resource==='wood'?.45:0,hill:.1,mine:0,wetland:resource==='food'?.4:0,desert:-.4})[c.terrain]||0)));if(amount+1e-8>=min176){c[resource]-=amount;p[resource]+=amount;practice11(p,resource);flow11(resource,amount);metric16(tribeOf(p),'gathered',amount*(resource==='wood'?1.5:1));p.scene={kind:resource};registerBorderUse(p,c,amount);const owner=cellTribe(c);if(owner&&owner.id!==p.tribeId&&relationOf(p.tribeId,owner.id)?.score<35)changeDiplomacy(p.tribeId,owner.id,-.35,'边境资源竞争');p.last=resource==='food'?'采集食物':'收集木材';if(p.tools>0)p.tools=Math.max(0,p.tools-.1);return;}if(arrived){p.last='赶到时资源已耗尽';return;}let best=nearbyReachableResource26(p,resource,null);if(best){
+  const urgent=resource==='food'&&p.food<2;
+  const x=p.x,y=p.y;moveToward(p,best.x,best.y,urgent?3:1);
+  if(p.x===x&&p.y===y){
+   const alternate=nearbyReachableResource26(p,resource,best);
+   if(!alternate){p.last='采集路线受阻，附近没有可达的'+goods[resource];return;}
+   best=alternate;moveToward(p,best.x,best.y,urgent?3:1);
+   if(p.x===x&&p.y===y){p.last='采集路线受阻';return;}
+  }
+  if(cellAt(p.x,p.y)[resource]+1e-8>=min176)return forage(p,resource,true);
+  p.last=`寻找${goods[resource]} · 前往 (${best.x}, ${best.y})`;
+ }else{const x=clamp(p.x+Math.floor(random()*3)-1,0,W-1),y=clamp(p.y+Math.floor(random()*3)-1,0,H-1);moveToward(p,x,y);p.last='探索荒野';}}
+function relation(a,b,delta){contacts11(a,b,delta);const previous=a.relations[b.id]??.5;a.relations[b.id]=clamp(previous+delta,0,1);a.contacts[b.id]=(a.contacts[b.id]||0)+1;a.trust=clamp(a.trust+delta*.12,0,1);crossTribalInteraction(a,b,delta);const pairKey=[a.id,b.id].sort((x,y)=>x-y).join(':');if(a.relations[b.id]>=.78&&(b.relations[a.id]??.5)>=.78&&!isFamily(a,b)&&!friendPairs.has(pairKey)){friendPairs.add(pairKey);friendships++;memory(a,`和 ${b.name} 成为了朋友`);record('友谊',`${a.name} 与 ${b.name} 的友情加深`);}}
+function exchange(p,near,resource,capacity){
+ if(swap11(p,near,resource))return true;
+ if(!hasTech(p,'trade')&&!buildingNear(p,'market',5))return false;
+ // An order shipped home cannot fill today's gap. Keep ordinary advance orders.
+ if((resource!=='food'||p.food+1e-8>=foodNeed(p))&&buyGoods(p,tribeOf(p),resource,resource==='food'?3:1))return true;
+ let price=quote(tribeOf(p),resource);if(buildingNear(p,'market',5))price=Math.round(price*90)/100;const seller=near.filter(q=>q[resource]>=capacity).sort((a,b)=>dist(p,a)-dist(p,b))[0];if(!seller||p.money<price)return false;if(dist(p,seller)>1.5){moveToward(p,seller.x,seller.y,3);if(dist(p,seller)>2){p.last=`前往 ${seller.name} 交易`;return true;}}const amount=resource==='food'?Math.min(3,Math.floor(p.money/price),Math.floor(seller.food)-capacity+1):1;if(amount<1)return false;p.scene={kind:'trade',with:seller.id};practice11(p,"market");practice11(seller,"market");p.money-=price*amount;seller.money+=price*amount;marketDuty163(seller,price*amount);recordCash(p,-price*amount,'向'+seller.name+'购'+goods[resource]);recordCash(seller,price*amount,'售给'+p.name+goods[resource]);seller[resource]-=amount;p[resource]+=amount;trades++;relation(p,seller,.025);relation(seller,p,.025);p.last=`向 ${seller.name} 购买${amount} 份${resource==='food'?'食物':resource==='wood'?'木材':'工具'}，支付 ${(price*amount).toFixed(2)} 币`;return true;}
+function walkToWorkshop(p){const shops=buildings.filter(b=>b.type==='workshop');const target=shops.sort((a,b)=>dist(p,a)-dist(p,b))[0];if(!target){p.last='等待工坊，简易木器可在营地削制';return false;}if(dist(p,target)<=2)return true;moveToward(p,target.x,target.y);p.last='前往工坊';return false;}
+function foodAction(p,near,cfg){
+ const kin=p.food<3?near.find(q=>isFamily(p,q)&&q.food>5&&transportLocalReachable(p,q,6)):null;const friend=kin||(p.food<3?near.find(q=>q.food>7&&transportLocalReachable(p,q,6)&&random()<cfg.coop*q.kind*(q.relations[p.id]??q.trust)):null);
+ if(friend){p.scene={kind:'trade',with:friend.id};friend.food-=2;p.food+=2;help12(friend,p,2);gifts++;if(kin)familyAids++;relation(p,friend,.13);relation(friend,p,.06);p.last=`收到${kin?'家人':'邻居'} ${friend.name} 的食物援助`;memory(p,p.last);return;}
+ if((p.role===0||p.age<30)&&cellAt(p.x,p.y).food>=1){forage(p,'food');return;}if(!exchange(p,near,'food',5))forage(p,'food');
+}
+// 职业与行为合一：高级职业（role 3~9）按目标存在性调度到对应行为函数，无目标时返回 null 落回工匠/采集链。
+function professionWorkAction(p){
+ const t=tribeOf(p);
+ if(p.role===3)return t&&ensureStock(t).metal<metalCapacity182(t)&&localOre182(t).length?mineAction:null;
+ if(p.role===4)return nearestBuilding(p,'quarry')?quarryAction:null;
+ if(p.role===5)return (t&&availableTechnology(t).length>0)?researchAction:null;
+ if(p.role===6)return (t&&buildings.some(b=>['academy','school'].includes(b.type)))?teachAction:null;
+ if(p.role===7)return null; // 医师通过实际医馆岗位值班，而不是反复把自己当患者。
+ if(p.role===8)return ((p.food>=5||p.wood>=2||p.tools>=1)&&buildings.some(b=>b.type==='market'))?vendAction:null;
+ if(p.role===9)return nearestBuilding(p,'watchtower')?guardAction:null;
+ return null;
+}
+function workAction(p,near,cfg){
+ if(p.age<30){if(p.food<8)forage(p,'food');else{p.skill+=.04;if(hybridMode()){const x=clamp(p.x+Math.floor(random()*5)-2,0,W-1),y=clamp(p.y+Math.floor(random()*5)-2,0,H-1);moveToward(p,x,y);}p.last='探索和学习生活技能';}return;}
+ if(p.role===0){if(p.food<24)forage(p,'food');else if(!p.tools&&!exchange(p,near,'tools',1))p.last='整理粮仓';else if(p.tools)p.last='整理农田';}
+ else if(p.role===1){if(p.wood<18)forage(p,'wood');else if(!p.tools&&!exchange(p,near,'tools',1))p.last='整理木材';else if(p.tools)p.last='整理林场';}
+ else {const professionAct=professionWorkAction(p);if(professionAct){
+   // 本职行动经 workAction 调度时也要标记真实 activity，否则 todayActions 只记"工作"，
+   // 矿工采矿/石匠采石/教师教书会被验收误判为没做本职。
+   p.activity=({3:'采矿',4:'采石',5:'研究技术',6:'教书',7:'疗养',8:'摆摊',9:'守卫'})[p.role]||'工作';
+   professionAct(p);return;}if(p.wood>=2&&p.tools<8){if(!hasTech(p,'craft')&&p.tools<1){p.wood-=2;p.tools++;practice11(p,'tools');p.last='在营地削制木器';}else if(walkToWorkshop(p)){p.scene={kind:'tools'};p.wood-=2;practice11(p,"tools");p.tools+=1;p.last='在工坊制作工具';
+ recordCivilWorkshopBatch11(tribeOf(p),p,buildings.find(b=>b.id===cellAt(p.x,p.y)?.building),1);p.skill+=.08;}}
+ else if(p.wood<2){if(!exchange(p,near,'wood',3))forage(p,'wood');}else p.last='整理工坊';}
+ if(p.last==='采集食物'||p.last==='收集木材')p.skill+=.04;
+}
+function socialAction(p,near,cfg,target=null){
+ const other=target||[...near].sort((a,b)=>(p.relations[b.id]??.5)-(p.relations[a.id]??.5)+.2*(b.outgoing-a.outgoing))[0];
+ if(!other){const home=buildings.find(b=>b.id===p.home);if(home){moveToward(p,home.x,home.y+home.h);p.last='回家寻找亲友';}else p.last='寻找邻居';return;}
+ if(dist(p,other)>1.5){moveToward(p,other.x,other.y,3);if(dist(p,other)>2){p.last=`前往拜访 ${other.name}`;return;}}
+ p.scene={kind:'chat',with:other.id};const compatibility=1-Math.abs(p.kind-other.kind)*.5-Math.abs(p.outgoing-other.outgoing)*.25;
+ if(!isFamily(p,other)&&random()<.18*(1-compatibility)*(1.15-cfg.coop)){relation(p,other,-.15);relation(other,p,-.13);conflicts++;p.last=`和 ${other.name} 发生争执`;other.mood=clamp(other.mood-.05,0,1);record('争执',p.last);memory(p,p.last);memory(other,`和 ${p.name} 发生争执`);return;}
+ relation(p,other,.06+compatibility*.045);relation(other,p,.055+compatibility*.04);p.social=clamp(p.social+.28,0,1);other.social=clamp(other.social+.13,0,1);p.last=`和 ${other.name} ${isFamily(p,other)?'相聚交谈':'聊天'}`;
+ if(random()<.22)deliverSocialMessage(p,other);
+ if((!hybridMode()||p.lastPlanKind==='新模型思考')&&!p.partner&&!other.partner&&p.age>=30&&other.age>=30&&!isFamily(p,other)&&!p.partners.includes(other.id)&&p.relations[other.id]>.83&&other.relations[p.id]>.75&&random()<.45)couple(p,other);
+}
+// 无模型的规则化对话：社交时偶尔生成一句寒暄，让居民之间“有话说”。
+function deliverSocialMessage(p,q){
+ if(!q?.alive||q.id===p.id)return;
+ const t=tribeOf(p),u=tribeOf(q);const topic=(p.food<4||q.food<4)?'食物':(plague>0||frost>0)?'天灾':(t&&u&&t.id!==u.id)?'部落':'日子';
+ const pool=[`最近${topic==='食物'?'还吃得饱吗':'过得怎么样'}？`,`一起做工吧，日子总会好起来的。`,`听说${topic==='部落'?u?.name||'邻近部落':'镇上'}最近变化不小。`,`你看起来${q.mood>.6?'气色不错':'有些疲惫'}，多保重。`];
+ const text=pool[Math.floor(random()*pool.length)];
+ const message={day,from:p.id,to:q.id,text};
+ p.dialogues.unshift(message);q.dialogues.unshift(message);p.dialogues=p.dialogues.slice(0,20);q.dialogues=q.dialogues.slice(0,20);
+ conversationLog.unshift(message);conversationLog=conversationLog.slice(0,120);
+ relation(p,q,.015);relation(q,p,.01);p.social=clamp(p.social+.03,0,1);q.social=clamp(q.social+.02,0,1);
+}
+function goalProgress(p){const friends=Object.keys(p.relations).filter(id=>p.relations[id]>=.78&&registry.get(+id)?.alive&&!isFamily(p,registry.get(+id))).length;return clamp({守护家人:members(p).filter(q=>q.alive&&q.food>=3).length/4,积累财富:p.money/70,精进手艺:p.skill/5,结交朋友:friends/5,探索小镇:p.visited.size/100,自给自足:(p.food/22+p.energy+.4*(p.tools>0))/2.4,推动科技:(p.science||0)/18,守护部落:(p.defenseContributions||0)/8,拓荒建国:tribeOf(p)?.founder===p.id?1:Math.min(.8,(p.ambition||0)*.6),促进和平:(p.diplomacyContributions||0)/7}[p.goal]??0,0,1);}
+function act(p,cfg,plan=null,settle=true,phase=null){
+ if(phase==='day'&&!publicDutyOf156(p)&&routine14(p,plan,false))return;
+ if(phase==='day'||!phase)p.full14=day;
+ // ——— L1 生理需求（生存硬阈值，布尔触发，无条件最高优先）———
+ // 真实的人濒临饿死/累垮时，不会去交易、社交或探索，而是先解决生存。
+ if(p.alive && p.age>=6){
+   const hungryUrgent = p.food+1e-8<foodNeed(p);
+   const exhausted = p.energy<0.15;
+   if(hungryUrgent && p.energy>=0.1){
+     const pickup=pantryChoice28(p,true);
+     const near=neighbors14(p,6).filter(q=>q!==p&&q.alive&&dist(p,q)<=6);
+     const shop=!pickup&&onsiteFoodOffer28(p,tribeOf(p));
+     const donor=p.age>=30&&p.energy>.2&&tribeOf(p)&&p.todayActions?.at(-1)?.action==='觅食'&&
+       near.find(q=>q.food>5&&dist(p,q)<=2&&transportLocalReachable(p,q,2));
+     p.aiSource='本地规则';
+     if(pickup){
+       p.activity=pickup.name;p.reason=pickup.reason;pickup.perform();
+     }else if(shop&&retailCheckout(p,'food',1,p.money,shop)){
+       p.activity='现场购粮';p.reason='当日口粮不足，现场购买';
+     }else if(donor){
+       p.activity='乞讨';p.reason='觅食未足一餐，向附近居民求助';begAction(p,donor);
+     }else{
+       p.activity='觅食';p.reason='当日口粮不足';foodAction(p,near,cfg);
+     }
+     experience12(p,p.activity); if(settle)finishNeeds14(p,foodNeed(p)); return;
+   }
+   if(exhausted){
+     const home=buildings.find(b=>b.id===p.home);
+     if(home&&dist(p,home)>2){moveToward(p,home.x,home.y+home.h);p.energy=clamp(p.energy+.25,0,1);p.last='疲惫不堪，回家休息';}
+     else {p.energy=clamp(p.energy+.5,0,1);p.last='疲惫不堪，就地休息';}
+     p.activity='休息'; p.aiSource='本地规则'; p.reason='极度疲惫，必须休息'; experience12(p,'休息'); if(settle)finishNeeds14(p,foodNeed(p)); return;
+   }
+ }
+ // A shift or a check-in lasts until dusk unless survival needs interrupt it.
+ // Attendance is still verified separately by each facility at closing.
+ if(phase==='eve'){
+  const duty=p.utilityDuty182,visit=p.clinicJourney;
+  const site=duty?.day===day&&buildingById182(duty.site);
+  const room=visit?.day===day&&['serving','waiting'].includes(visit.status)&&visit.to;
+  if(site&&commuteOnSite(p,site)||room&&p.x===room[0]&&p.y===room[1]){
+   p.activity=site?'市政在岗':visit.status==='serving'?'医馆在岗':'在院候诊';
+   p.last=p.activity+'，等待本班结束';p.aiSource='本地规则';p.reason='完成已开始的班次或候诊';
+   return;
+  }
+ }
+ const near=neighbors14(p,6).filter(q=>q!==p&&q.alive&&q.hunger<4&&(q.x-p.x)**2+(q.y-p.y)**2<=36),family=members(p).filter(q=>q.alive);
+ const needy=family.filter(q=>q.food<3).sort((a,b)=>a.food-b.food||dist(p,a)-dist(p,b))[0];
+ const goal=p.age<30?'探索小镇':p.goal;const demand=foodNeed(p);
+ const potential=p.food>=4||plan?nearestPartner(p):null;const target=plan?registry.get(plan.target_id):null;const chosenPartner=target&&potentialPartners(p).some(q=>q.id===target.id)?target:potential;const chosenSocial=target&&target.alive&&near.includes(target)?target:null;
+ // ——— L2 安全需求（软阈值，紧迫度随需求连续上升、满足后归零）———
+ // 觅食紧迫度：由“累积饥饿天数 hunger”主导（饿了越久越急），food 存量做修正。吃饱(hunger=0 且 food 足)归零。
+ // 休息紧迫度：随能量下降连续上升。
+ const hungerUrgency = (()=>{ const h=p.hunger||0; if(h<=0) return p.food<4 ? (4-p.food)*.6 : 0; return Math.min(10, 3 + h*1.2 + Math.max(0,4-p.food)*.5); })();
+ const restUrgency = (1-p.energy)*4.6 + (p.energy<.35?2.5:0);
+ const choices=[
+  {name:'觅食',score:hungerUrgency,reason:'饥饿难耐，需要食物',perform:()=>foodAction(p,near,cfg)},
+  {name:'照顾家人',score:needy&&p.food>=6?(dist(p,needy)<=6?6:3)+p.kind+(goal==='守护家人'?2:0):0,reason:'家人需要食物',perform:()=>{if(dist(p,needy)<=6&&transportLocalReachable(p,needy,6)){p.scene={kind:'chat',with:needy.id};p.food-=2;needy.food+=2;help12(p,needy,2);gifts++;familyAids++;relation(p,needy,.08);relation(needy,p,.12);p.last=`照顾 ${needy.name}，分享食物`;memory(p,p.last);memory(needy,`收到家人 ${p.name} 的照顾`);}else{moveToward(p,needy.x,needy.y);p.last=`前往 ${needy.name} 身边`;}}},
+  {name:'休息',score:restUrgency,reason:'需要恢复精力',perform:()=>{const home=buildings.find(b=>b.id===p.home);if(civilTakeRest169(p,home))return;if(home&&dist(p,home)>2){moveToward(p,home.x,home.y+home.h);p.energy=clamp(p.energy+.25,0,1);p.last='回家休息';}else{p.energy=clamp(p.energy+.5,0,1);p.last='在家休息';}}},
+  {name:'结识伴侣',score:potential&&p.food>=4?(goal==='守护家人'?5.1:3.3)+(1-p.social)*1.8+p.outgoing*.85:0,reason:'希望建立自己的家庭',perform:()=>{if(dist(p,chosenPartner)<=6)socialAction(p,near,cfg,chosenPartner);else{moveToward(p,chosenPartner.x,chosenPartner.y);p.last=`前往拜访 ${chosenPartner.name}`;}}},
+  {name:'社交',score:(1-p.social)*(2.4+p.outgoing*2.1)+(goal==='结交朋友'?1.4:0)+(goal==='守护家人'&&family.length?.4:0),reason:'希望维系关系、结交新朋友',perform:()=>socialAction(p,near,cfg,chosenSocial)},
+  {name:'工作',score:3+p.ambition*.7+(goal==='积累财富'||goal==='精进手艺'?1.2:0)+(p.food<10?.5:0),reason:goal==='积累财富'?'希望增加财富':goal==='精进手艺'?'希望提升职业技能':'维持日常生活',perform:()=>workAction(p,near,cfg)},
+  {name:'探索',score:p.food>=7&&p.energy>.45?1.5+p.curiosity+(goal==='探索小镇'?2:0):0,reason:'想了解小镇的新地方',perform:()=>{const candidates=[];for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const x=p.x+dx,y=p.y+dy;if(x>=0&&x<W&&y>=0&&y<H)candidates.push({x,y,key:tileKey(x,y)});}const unexplored=candidates.filter(c=>!p.visited.has(c.key));const list=unexplored.length?unexplored:candidates;const target=list[Math.floor(random()*list.length)];moveToward(p,target.x,target.y);p.last=p.age<30?'在小镇玩耍、学习':'探索未到过的地方';}}
+ ,...civChoiceList(p,cfg,plan)];socialChoice(p,choices);fieldChoice(p,choices);cropResearchChoices20(p,choices);farmSoilChoices21(p,choices);civilPowerChoices22(p,choices);stateGovernanceChoices23(p,choices);shortWork(p,choices);governanceWorkChoice(p,choices);urbanMoveChoice(p,choices);homeRoomChoices26(p,choices);v9CityChoices(p,choices);v10UtilityChoices(p,choices);v10TransitChoices(p,choices);kinCare11(p,near,choices);masonryExchangeChoice11(p,near,choices);academyChoices11(p,choices);firstWorkshopBatchChoice11(p,choices);
+ if(phase==='day')autumnStoreChoice182(p,choices);
+ if(refusesShift(p,business(p.finance?.job)))choices.push({name:'工会停工',score:6,reason:'仅暂停为谈判企业出工，可自行谋生',perform:()=>{p.last='参加工会集体停工';}});
+ if(p.strikeUntil>=day){for(const c of choices)if(['上班','工作','耕田','灌溉'].includes(c.name))c.score=0;
+ choices.push({name:'罢工',score:10,reason:'联署未获回应，停工争取口粮',perform:()=>{p.last='参加集体停工';}});}
+// 没有模型计划时，居民仍按本地规则自主选择可行行动。
+ crossHouseholdChoices24(p,choices);residencyChoices26(p,choices);voluntaryAccessionChoices25(p,choices);provinceAdministrationChoices25(p,choices);accessionChoices153(p,choices);
+ if(typeof farmInputsChoices22==='function')farmInputsChoices22(p,choices);
+ educationChoices145(p,choices);meatChoices170(p,choices);householdGoodsChoices170(p,choices);silkChoices157(p,choices);cultureLifeChoices148(p,choices);leisureChoices13(p,family,choices);recreationChoices29(p,choices);consider12(p,family,near,choices);householdChoices28(p,choices,chosenPartner);choices14(p,choices);digitalChoices146(p,choices);internetChoices148(p,choices);choices16(p,choices);recoveryChoices162(p,tribeOf(p),choices);residentChoices141(p,choices,chosenPartner);
+ if(phase==='night'&&economy.utilities10?.closed182===day){
+  const closed=new Set(['市政服务','消防出勤','医馆值班','赴医馆等接班','按预约前往照料室','按课表到校','按课表授课','学校值班','上学','疗养']);
+  for(let i=choices.length-1;i>=0;i--)if(closed.has(choices[i].name))choices.splice(i,1);
+ }
+ const cohort156=dutyChoices156(p,choices);if(cohort156!==choices)choices.splice(0,choices.length,...cohort156);
+ // ——— L3 职业职责（默认轨道，可被打断）———
+ // 真实文明里，职业是居民的“默认轨道”：吃饱、不累、无紧急事时，矿工就去挖矿、教师就去教书。
+ // 不再是“和其他行为比分数”的脆弱比较，而是本职行为在第三层天然优先。
+ // 可被打断：社交需求长期不满足(p.social 很低)或情绪过低时，轨道被“社交/休息”暂时打断。
+ const vocationTrack = {3:'采矿',4:'采石',5:'研究技术',6:'教书',7:'医馆值班',8:'摆摊',9:'守卫'};
+ const vocationChoice = (p.role>=3 && vocationTrack[p.role]) ? vocationTrack[p.role] : null;
+ const basicNeedsMet = (p.hunger||0)<=0 && p.food>=foodNeed(p) && p.energy>=0.4;
+ // 可被打断：社交需求长期不满足(p.social 低)或情绪过低时，轨道被社交/休息暂时打断。
+ // 真实的人有“工作-生活平衡”，社交欲望随社交度下降而上升，而非跌破阈值才社交一次。
+ const socialInterrupt = p.energy>=0.5 && (p.social<0.4 || p.mood<0.35);
+ if(vocationChoice && basicNeedsMet && !campaignAssignment(p) && !(p.strikeUntil>=day)){
+   const c=choices.find(x=>x.name===vocationChoice);
+   if(c && c.score>0 && !socialInterrupt) c.score += 4; // 默认轨道：本职行为优先，但社交欲望强时让位
+ }
+ const lastAction=p.actionHistory?.[0]?.action;
+ // 职业通勤持续性：居民正在“前往矿脉/采石场/课堂”等本职移动途中时，
+ // 对应本职行为获得显著牵引，避免被“交易/觅食”等日常高分反复打断而永远到不了工作地。
+ // 真实文明里，矿工/石匠/教师是通勤去工作的，不会走两步就改去买菜。
+ const commutePull=(()=>{const l=p.last||'';if(/前往矿脉|寻找矿脉/.test(l))return '采矿';if(/前往课堂|寻找授课/.test(l))return '教书';if(/寻找采石场|前往采石/.test(l))return '采石';if(/前往市场|前往.*交易/.test(l))return '摆摊';return null;})();
+ // ——— 时段倾向：一天分多个时段，每个时段偏向不同的行为类别，让"工作/社交/休息"各有时段而非零和挤压 ———
+ // phase: 'day'白天(工作/觅食/本职) | 'eve'傍晚(社交/家庭/休闲) | 'night'夜间(休息)
+ const phaseBias=(name)=>{if(!phase)return 0;const worky=['工作','上班','采矿','采石','教书','研究技术','疗养','摆摊','守卫','耕田','灌溉','觅食','照顾家人'].includes(name);const socialy=['社交','结识伴侣','休闲','娱乐','探索','拜访'].includes(name);const resty=['休息','回家'].includes(name);
+  if(phase==='day')return worky?1.5:(resty?-2.5:0);
+  if(phase==='eve')return socialy?2.0:(worky?-1.5:(resty?-1:0));
+  if(phase==='night')return resty?3.0:(worky?-3:0);
+  return 0;};
+ for(const c of choices){if(c.score<=0)continue;if(c.name===lastAction)c.score+=.35+p.ambition*.15;if(p.mood<.45&&c.name==='社交')c.score+=1.2;if((p.scar||0)>.55&&c.name==='袭击')c.score+=1.0;if(commutePull&&c.name===commutePull)c.score+=3.5;if((c.name==='社交'||c.name==='结识伴侣')&&p.social<0.4)c.score+= (0.4-p.social)*6;c.score+=phaseBias(c.name);}
+ const validPlan=plan&&p.food>=demand&&!p.transit10&&!(p.strikeUntil>=day)&&choices.find(c=>c.name===plan.action&&(!['照顾家人','结识伴侣','探索'].includes(c.name)||c.score>0));const choice=validPlan||choices.find(c=>c.resumeClinic&&c.score>0)||choices.reduce((best,c)=>c.score>best.score?c:best);rememberChoice(p,choice,choices);p.activity=choice.name;p.aiSource=validPlan?plan.modelLabel:plan?'计划冲突，采用本地规则':'本地规则';p.aiThought=plan?.reason||'';p.reason=validPlan?plan.reason:choice.reason;choice.perform();experience12(p,choice.name);if(validPlan&&plan.new_goal&&goals.includes(plan.new_goal)&&p.age>=30&&plan.new_goal!==p.goal){memory(p,`改变人生目标：${p.goal} → ${plan.new_goal}`);p.goal=plan.new_goal;}
+ // 每日结算只在最后一个时段执行一次（多时段：白天/傍晚/夜间各一次行为，但能量衰减、社交衰减、年龄推进等只结算一次）
+ if(settle){
+  // 夜间结算：不再重复扣能量（白天+傍晚已各扣一点），只做社交衰减和每日结算，避免多时段让总能量消耗翻倍导致饿死
+  if(choice.name!=='社交'&&choice.name!=='结识伴侣')p.social=clamp(p.social-.035,0,1);
+  finishNeeds14(p,demand);
+ } else {
+  // 非结算时段：消耗部分精力（一天总消耗约等于原单时段的一次消耗，摊到白天+傍晚）
+  if(choice.name!=='休息')p.energy=clamp(p.energy-(['工作','上班'].includes(choice.name)?.05:.025),0,1);
+ }
+}
+function finishNeeds14(p,demand){
+ if(!p.alive||p.health<=0||p.metabolismDay28===day)return;
+ p.metabolismDay28=day;
+ p.visited.add(tileKey(p.x,p.y));revealAround(p);
+ const meatEaten=meatMeal170(p);if(meatEaten>0)demand=Math.min(demand,foodNeed(p));lineageChildMeal(p,demand);meal28(p,demand);
+ healthyDay16(p);civilPersonalDay(p);p.mood=clamp(.43*Math.min(1,p.food/6)+.26*p.energy+.26*p.social+.05*((p.health??100)/100),0,1);householdGoodsUse170(p);p.trust+=(.5-p.trust)*.025;p.ageDays=p.ageDays||0;civilAgeResident169(p);
+ if(p.age===30&&p.ageDays===0){const skills=p.practice11||{};
+ const field=(skills.food||0)+(skills.field||0)+(skills.hunt||0),wood=skills.wood||0,tools=skills.tools||0;
+ if(Math.max(field,wood,tools)>0)p.role=field>=Math.max(wood,tools)?0:wood>=tools?1:2;p.goal=p.kind>.66?'守护家人':p.ambition>.67?'积累财富':p.outgoing>.66?'结交朋友':p.role===2?'精进手艺':'自给自足';memory(p,'成年，开始了自己的生活目标');record('成长',`${p.name} 成年，目标：${p.goal}`);}
+ p.goalProgress=goalProgress(p);
+ if(p.goalProgress>=.999){memory(p,`实现生活目标：${p.goal}`);record('目标',`${p.name} 实现了目标：${p.goal}`);const remaining=goals.filter(g=>g!==p.goal);p.goal=nextGoal12(p,remaining);p.goalProgress=goalProgress(p);}
+ memory(p,`${p.last} · ${p.reason}`);
+}
+const observerMode=true;
+const observerBlocked="#buildMenu, [data-build]:not([data-build=\"inspect\"]), #loadWorld, #ageFast, #drought, #harvest, #redistribute, #tensionEvent, #planRoad, #planRail, #commitRoute, #freightTrial, #mobilize, #redTeam, #blueTeam, #initial, #regen, #birth, #cooperation, #scenario, #origin, #landscape, #worldSize, #seed, #aiConnect, [onclick^=\"lifeAct(\"], [onclick^=\"civicAction(\"], [onclick^=\"landAct(\"], [onclick^=\"branchAction(\"], [onclick^=\"fileBill(\"], [onclick^=\"pickSite(\"], [onclick^=\"propose(\"], [onclick^=\"setRates(\"], [onclick^=\"intervene(\"], [onclick^=\"beginRoute(\"]";
+function setupObserverView(){
+ if(!browserGame||!observerMode)return;
+ document.body.dataset.observer='yes';
+ for(const type of ['click','input','change']){
+  document.addEventListener(type,e=>{if(e.target.closest?.(observerBlocked)){e.preventDefault();e.stopImmediatePropagation();}},true);
+ }
+}
+// ===== 自然灾害与突发事件系统 =====
+// 灾害状态：drought/plague/frost 为剩余天数；disasterCooldown 防止连发。
+let plague=0, frost=0, disasterCooldown=0;
+const disasterNames={drought:'干旱',flood:'洪涝',plague:'瘟疫',frost:'霜冻',quake:'山崩'};
+function hazardEvent(type,message){
+    record('灾害',message);
+    if(typeof civilizationEvent==='function')civilizationEvent('灾害',message);
+}
+// 随机触发 + 持续影响结算，每天调用一次。
+function removeBuilding(b){
+    loseFacility16(b);
+    const idx=buildings.indexOf(b);if(idx<0)return;
+    urbanLandDestroyed(b);buildings.splice(idx,1);routesDirty=true;
+    for(const c of cells)if(c.building===b.id){c.building=0;c.foodCap=Math.min(4,c.foodCap);c.woodCap=Math.min(10,c.woodCap);c.food=Math.min(c.food,c.foodCap);c.wood=Math.min(c.wood,c.woodCap);}
+    for(const p of people)if(p.home===b.id){p.home=null;assignHome(p);}
+    if(selectedBuilding===b.id)selectedBuilding=null;
+}
+function beginDay(){stopReplay();
+ runtime15.start=performance.now();day++;fiscalOpen161();tradeBook12().open12=provisionSnapshot12();streetDay12();climate11();if(civilYearDays169()===360){const hazard=hazardsDay169();if(hazard)weatherVisualHazard169(hazard.type,day);}v10RoadWeather();meatDay170();motions.clear();receiveCargo();for(const p of people)p.opening=[p.money,p.food];hybridMoved=0;ensureWarCampaigns();buildPoints=Math.min(120,buildPoints+1);const cfg=config(),season=[.94,1.12,.68,.16][calendarSeason169()];
+ for(const c of cells){c.food=Math.min(c.foodCap,c.food+c.foodCap*cfg.regen*.082*season*(.74+.52*roots11().moist)*(economy.valley?.winter&&!economy.valley.winter.done&&calendarDay()>=calendarGate169(91)?(economy.valley.winter.extreme?.38:.72):1)*territoryRegeneration(c)*(drought>0?droughtProtection(c):1));c.wood=Math.min(c.woodCap,c.wood+c.woodCap*cfg.regen*.014);}
+ commonsBeginDay();ecologyBeginDay();commonsSettleWater();stateServicesBegin23();governanceTurn();techGrainDay();
+ culturalLegacyBeginDay();
+
+ v9PlanDay();v10ZoneDay();beginFarms();stateServicesClose23();prepareEconomy();industryOpen15();daily16();v10TransitBegin();v10UtilityBegin();leisureBegin13();civilPowerMaintain146();
+ spatialStart14();const ordered=[...people];for(let i=ordered.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[ordered[i],ordered[j]]=[ordered[j],ordered[i]];}return ordered;
+}
+// The shared clock advances one slot for every resident before advancing the next.
+// Stored resident actions and physical positions remain the authority for settlement.
+function beginResidentTurn182(p,plan=null,fresh=false){
+ p.todayActions=[];
+ if(!p.alive||p.health<=0)return null;
+ if(lineageInTransit(p)){lineageTravelTurn(p);return null;}
+ p.turnRoute=[[p.x,p.y]];p.scene=null;
+ p.lastPlanKind=fresh?'新模型思考':plan?'延续本人计划':hybridMode()?'日常规则':'本地规则';
+ return {p,x:p.x,y:p.y,plan,fresh,modelUsed:false};
+}
+function residentPhase182(turn,phase,cfg){
+ if(!turn)return;
+ const p=turn.p;
+ if(!p.alive||p.health<=0)return;
+ const x=p.x,y=p.y;
+ turnMembers163={actor:p,id:p.tribeId,home:p.tribeId};
+ try{
+  act(p,cfg,phase==='day'?turn.plan:null,phase==='night',phase);
+  p.todayActions.push({phase,action:p.activity,detail:p.last});
+  if(phase==='day')turn.modelUsed=p.aiSource==='Qwen3 4B Instruct'||p.aiSource==='GLM-4.7-Flash';
+ }finally{turnMembers163=null;spatialMove14(p,x,y);}
+}
+function finishResidentTurn182(turn){
+ if(!turn)return false;
+ const {p,x,y,plan,fresh}=turn;
+ trackFoot12(p);p.lastActDay=day;if(plan)deliverMessage(p,plan);
+ if(hybridMode()){if(fresh)hybridModelTurns++;else hybridLocalTurns++;if(x!==p.x||y!==p.y)hybridMoved++;}
+ trackActivity(p,fresh,x,y);queueMotion(p,x,y);return turn.modelUsed;
+}
+function executeTurn(p,plan=null,fresh=false){
+ const turn=beginResidentTurn182(p,plan,fresh),cfg=config();
+ if(!turn)return false;
+ for(const phase of ['day','eve','night'])residentPhase182(turn,phase,cfg);
+ return finishResidentTurn182(turn);
+}
+function step(){
+ if(aiRound){const round=aiRound;let fallback=0;for(let i=round.cursor;i<round.ids.length;i++){const p=registry.get(round.ids[i]);if(p?.alive){executeTurn(p);fallback++;}}aiLastDay=day;aiSuccess=round.ai;aiFallback=round.local+fallback;aiRound=null;finishDay();return;}
+ const ordered=beginDay(),cfg=config(),turns=ordered.map(p=>beginResidentTurn182(p));
+ for(const phase of ['day','eve','night']){
+  for(const turn of turns)residentPhase182(turn,phase,cfg);
+  if(phase==='eve'){
+   // At the close of service hours, the registered staff and patients/pupils
+   // are still at their sites. They can leave afterward without erasing work.
+   compulsoryAid166();schoolClose166();urbanServicesCloseDay();v10UtilityClose();
+  }
+ }
+ for(const turn of turns)finishResidentTurn182(turn);
+ aiSuccess=aiFallback=0;finishDay();
+}
+function settleDeaths141(legacyOnly=false){
+ const deceased=[],survivors=[];
+ for(const p of people){
+  const cause=!p.alive?'health':!legacyOnly&&starved28(p)?'hunger':p.health<=0?'health':!legacyOnly&&p.age>=p.lifespan?'age':null;
+  if(!cause){survivors.push(p);continue;}
+  if(p.deathDay==null){
+   p.deathDay=day;deaths++;industryDeath15(cause);metric16(tribeOf(p),'deaths');lineagePopulationDeath(p,cause);
+   if(p.fatalBattle17===day){const b=lineagePopulationBook();b.battleDeaths17=(b.battleDeaths17||0)+1;}
+   if(cause==='hunger'){lifeBook().starved++;lifeEvent('饿亡',p.name+' 因持续营养不足离世。',p.home,p.id);}
+  }
+  p.deathCause141=cause;p.alive=false;p.health=0;deceased.push(p);
+ }
+ people=survivors;
+ for(const p of deceased){
+  const spouse=registry.get(p.partner);
+  const relatives=[...new Set([spouse,...members(p)])].filter(q=>q?.alive&&q.health>0);
+  const familyHeir=relatives.find(q=>q.id===p.partner)||relatives.find(q=>p.children.includes(q.id))||relatives[0];
+  p.parcelHeir141=familyHeir?.id??null;
+  const heir=familyHeir||survivors.filter(q=>q.tribeId===p.tribeId).reduce((best,q)=>!best||dist(p,q)<dist(p,best)?q:best,null);
+  if(!p.estateSettled141){
+   const opening=lineageEstateOpening(heir);
+   p.estateHeir141=heir?.id??null;
+   if(typeof meatResidentDeath170==='function')meatResidentDeath170(p);
+   if(p.carry12){stranded12('家具',1,p.x+','+p.y,heir?.id||p.id,'搬运者去世');delete p.carry12;}
+   transferEstate(p,heir);
+   if(p.car28){
+    const keeper=[heir,...relatives].find(q=>q?.alive&&q.age>=30&&!q.car28);
+    if(keeper){keeper.car28=p.car28;if(p.park12?.tile===keeper.car28.at)keeper.park12=p.park12;}
+    else world14().used.push({...p.car28,seller:null,town:p.tribeId});
+    delete p.car28;
+   }
+   if(heir){
+    for(const k of ['food','wood','tools','shell12'])heir[k]=(heir[k]||0)+(p[k]||0);
+    heir.money+=p.money;recordCash(heir,p.money,'继承'+p.name+'遗产');
+   }else for(const k of ['money','food','wood','tools','shell12']){
+    stranded12(k,p[k]||0,p.x+','+p.y,p.id,'无人继承遗产');
+   }
+   p.money=p.food=p.wood=p.tools=p.shell12=0;
+   lineageRecordEstate(p,heir,opening);p.estateSettled141=true;
+  }
+  trafficReleaseResident(p);
+  if(p.transit10){
+   const line=economy.transit10?.lines?.[p.transit10.line];
+   if(line)line.passengers=line.passengers.filter(id=>id!==p.id);
+  }
+  delete p.transit10;delete p.carPlan;delete p.park12;p.home=null;
+  if(p.partner){const spouse=registry.get(p.partner);if(spouse?.partner===p.id)spouse.partner=null;p.partner=null;}
+  for(const q of relatives){q.mood=clamp(q.mood-.12,0,1);memory(q,'失去了家人 '+p.name);}
+  record('离世',p.name+(p.fatalBattle17===day?' 在交战中':p.deathCause141==='hunger'?' 因饥饿':p.deathCause141==='age'?' 因年老':' 因伤病')+'离世');
+ }
+ for(const p of people)if(p.partner&&!registry.get(p.partner)?.alive)p.partner=null;
+}
+function finishDay(){spatialStop14();
+ politicalAccessionObserve25();
+ v10TransitClose();v10UtilityClose();
+ settleDeaths141(); freightOrderMaintain142(); const cfg=config(); crossHouseholdAdvance24();const parents=[...people];let born=0;
+
+ for(const p of parents){if(people.length>=MAX_POP)break;const partner=registry.get(p.partner);if(p.expecting169?.with!==p.partner)delete p.expecting169;if(!partner?.alive||partner.partner!==p.id||p.id>partner.id)continue;
+  const status=birthStatus17(p,partner);
+  if(status==='beds'&&observerMode&&(p.expecting169||p.food+partner.food>=6)){
+   lineagePopulationDecision('housing');
+   if(!homeRoomPlan26(p,partner))urbanFamilyRoomNeed(p,partner);
+  }
+  if(status==='needs')lineagePopulationDecision('food_or_health');
+  if(status!=='ready'&&status!=='due')continue;
+  const together=p.home===partner.home,totalMoney=p.money+(together?partner.money:0),prosperity=typeof prosperityFactor==='function'?prosperityFactor(p):1;
+  if(!conceptionDecision169(p,partner,cfg.birth*prosperity*familyGrowth16(p,partner)*lineageFamilyProspect(p,partner)*.32*(.75+(p.kind+partner.kind)*.65+(p.goal==='守护家人'?.35:0)+(partner.goal==='守护家人'?.35:0))))continue;
+  const home=lineageDwelling(p.home),child=newPerson(home.x,home.y,Math.floor(random()*3),p),contributors=together?[p,partner]:[p];
+  const draw=(key,amount)=>{
+   let left=amount;
+   for(const donor of [...contributors].sort((a,b)=>b[key]-a[key])){
+    const share=Math.min(left,Math.max(0,donor[key]));
+    donor[key]-=share;left-=share;
+   }
+   return amount-left;
+  };
+  child.food=draw('food',3);
+  const pantry=lifeBook().houses[p.home];
+  if(pantry){
+   const share=Math.min(Math.max(0,pantry.store||0),3-child.food);
+   pantry.store-=share;child.food+=share;
+  }
+  delete p.expecting169;
+  child.money=draw('money',Math.max(0,Math.min(2,totalMoney)));
+  child.home=p.home;linkParents(child,[p,partner]);inheritCivilization(child,p,partner);crossKinRegisterBirth24(child,p,partner);child.goal='探索小镇';p.lastBirth=partner.lastBirth=day;people.push(child);metric16(tribeOf(child),'births');births++;lineagePopulationBook().births++;born++;memory(p,`迎来了孩子 ${child.name}`);memory(partner,`迎来了孩子 ${child.name}`);record('家庭',`${p.name} 与 ${partner.name} 迎来了孩子 ${child.name}`);
+ }
+ leisureClose13();hybridLastMoved=hybridMoved;dailyCivilization();urbanHousingAdvance();lineageDay();educationDay145();talentMobilityDay145();voluntaryAccessionAdvance25();culturalLegacyFinishDay();cultureLifeClose148();closeFarms();silkClose157();householdGoodsClose170();externalMigrationDay27();orderSupplies();settleSociety();updateAssociations();techReconcileStores();commuteDemandCloseDay();v9CityClose();v10AllocatePower();internetClose148();v9TreatyDay();stateGovernanceClose23();accessionTick153();provinceAdministrationClose25();v10TransitObserve();v10RoadObserve();v10DistrictObserve();roadWorksObserve();closeOrigins11();evolve14();materialsClose12();if(typeof farmInputsClose22==='function')farmInputsClose22();reconcileFreightRoute142();lifeEconomyClose148();fiscalClose161();industryClose15();close16();recordObservationDay();startMovement();
+ for(const p of people)if(p.opening){
+  p.delta=[p.money-p.opening[0],p.food-p.opening[1]];
+  p.opening=null;
+ }
+ const reachedTarget17=hybridTargetDay!==null&&day>=hybridTargetDay;
+ if(reachedTarget17){running=false;endCentury17();record('实验',`已完成100天快速演化，至第 ${day} 天`);}if(day%10===0)record('统计',`人口 ${people.length}，累计交易 ${trades}，援助 ${gifts}`);capture();if(!people.length){running=false;endCentury17();record('文明','人口归零，实验结束');}saveWorld(false,reachedTarget17||!people.length);
+}
+function gini(values){const sorted=[...values].sort((a,b)=>a-b),n=sorted.length,sum=sorted.reduce((a,v)=>a+v,0);return n&&sum?sorted.reduce((a,v,i)=>a+(2*(i+1)-n-1)*v,0)/(n*sum):0;}
+function totals(){const n=people.length;
+ const states=activeTribes(),sum=fn=>states.reduce((v,t)=>v+fn(t),0);
+ return {...(economy.history.at(-1)||marketStats()),population:n,treasury:sum(t=>t.stock?.money||0),tax:sum(t=>t.report?.tax||0),relief:sum(t=>t.report?.aid||0),wages:sum(t=>t.report?.wages||0),shortages:people.filter(p=>p.food<2).length,meanFoodPrice:states.length?sum(t=>quote(t,'food'))/states.length:0,food:people.reduce((a,p)=>a+p.food,0),wood:people.reduce((a,p)=>a+p.wood,0),money:people.reduce((a,p)=>a+p.money,0),gini:gini(people.map(netAssets)),trust:n?people.reduce((a,p)=>a+p.trust,0)/n:0,day,births,deaths,trades,gifts,regen:+$('regen').value,cooperation:+$('cooperation').value,birthRate:+$('birth').value,drought,buildPoints,housing:housing(),buildings:buildings.length,families:people.filter(p=>p.partner&&p.id<p.partner).length,marriages,friendships,conflicts,familyAids,averageMood:n?people.filter(p=>p.alive).reduce((a,p)=>a+(Number.isFinite(p.mood)?p.mood:.5),0)/n:0,aiDecisions:aiSuccess,aiFallbacks:aiFallback,aiConversations:aiMessages,tribes:activeTribes().length,technologies:techDiscoveries,wars:warsStarted,battles};}
+function capture(){history.push(totals());if(history.length>1500)history.shift();}
+let backdrop=null,backdropKey='';
+function paintDistrict(ctx){
+ const rect=(x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h));};
+ const poly=(points,color)=>{ctx.fillStyle=color;ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fill();};
+
+ terrainArt(ctx);borderArt(ctx);
+ if(mapLayer==='traffic'){
+  ctx.fillStyle='#10283066';ctx.fillRect(0,0,W*20,H*20);
+ }
+ drawRoads(ctx);workSites(ctx);
+ const tree=(x,y,size)=>treeArt(ctx,x,y,size,false,false);
+ for(const b of buildings){const x=b.x*20,y=b.y*20,w=b.w*20,h=b.h*20;const type=b.type;const era=cityStage(b);const eraWall=era>=6?'#6f8391':era>=5?'#7a6a68':era>=4?'#8d8577':era>=3?'#9a8f7a':era>=2?'#b09b74':'#d4b48b';const eraRoof=era>=6?'#46525e':era>=5?'#4d4048':era>=4?'#5d4f57':era>=3?'#7a5a4a':era>=2?'#a5613d':'#c9a552';if(b.facility16)plantSprite16(ctx,b);else if(urbanSprite(ctx,b,rect,poly)){}else if(type==='farm'){rect(x+1,y+1,w-2,h-2,'#98704b');for(let ty=0;ty<b.h;ty++){for(let tx=0;tx<b.w;tx++){const c=cellAt(b.x+tx,b.y+ty),cx=x+tx*20,cy=y+ty*20;rect(cx+2,cy+3,16,5,'#715337');rect(cx+2,cy+12,16,5,'#715337');const rich=c.food/(c.foodCap||1);for(let i=0;i<3;i++){rect(cx+4+i*5,cy+4,2,4,rich>.4?'#edc95f':'#b29048');rect(cx+4+i*5,cy+12,2,4,rich>.15?'#97bc54':'#82683d');}}}rect(x,y,w,2,'#d2ac71');rect(x,y+h-2,w,2,'#806044');}else if(type==='wood'){rect(x+1,y+1,w-2,h-2,'#537346');for(let ty=0;ty<b.h;ty++)for(let tx=0;tx<b.w;tx++){const c=cellAt(b.x+tx,b.y+ty);if(c.wood>2)tree(x+tx*20+10,y+ty*20+11,.7);else rect(x+tx*20+7,y+ty*20+10,6,5,'#a17a4f');}}else if(type==='market'){rect(x+1,y+15,w-2,h-15,'#c7ad80');for(let i=0;i<2;i++){const px=x+6+i*28,py=y+9;rect(px,py+8,22,16,'#845f3f');rect(px,py,22,10,i?'#e8b46b':'#bc654b');for(let k=0;k<3;k++)rect(px+k*8,py,4,10,'#f3ddaa');rect(px+3,py+17,16,3,'#d7a45f');}rect(x+25,y+37,10,10,'#779bce');rect(x+28,y+39,4,4,'#c7e4db');}else if(type==='wall'){rect(x+1,y+1,w-2,h-2,'#8a8274');rect(x+2,y+2,w-4,3,'#a89d8c');rect(x+3,y+7,w-6,3,'#a89d8c');rect(x+4,y+12,w-8,2,'#6b6355');rect(x+6,y+16,8,3,'#6b6355');}else if(type==='spaceport'){rect(x+1,y+1,w-2,h-2,'#697069');rect(x+2,y+h-16,w-4,4,'#b5b2a8');if(rocketLaunch?.base!==b.id){rect(x+w/2-3,y+6,6,24,'#e0e0e0');rect(x+w/2-6,y+6,2,8,'#d9534f');rect(x+w/2+4,y+6,2,8,'#d9534f');ctx.fillStyle='#d9534f';ctx.beginPath();ctx.moveTo(x+w/2-3,y+6);ctx.lineTo(x+w/2+3,y+6);ctx.lineTo(x+w/2,y-1);ctx.closePath();ctx.fill();}ctx.font='bold 10px Microsoft YaHei';ctx.textAlign='center';ctx.fillStyle='#23332b';ctx.fillRect(x+1,y+h-12,w-2,12);ctx.fillStyle='#fff1bd';ctx.fillText('航天基地',x+w/2,y+h-3);}else{const house=type==='house';const civicRoof={academy:'#6688ae',council:'#c3a563',clinic:'#d6e0cc',watchtower:'#80654d',workshop:'#566c79',waterwheel:'#7a6b52',school:'#b08d5a',mine:'#5f6a5e',wall:'#8a8274',quarry:'#7d7568',greenhouse:'#8fb98a',arsenal:'#8a5a4a',foundry:'#6b5a52',reactor:'#6f8794',temple:'#b79ad6'};const roof=house?eraRoof:(civicRoof[type]||'#566c79');const roofDark=house?(era>=3?'#4d3530':era===2?'#7a453b':'#6b4e2a'):'#334a58';rect(x+4,y+12,w-8,h-12,eraWall);rect(x+4,y+26,w-8,h-26,era>=5?'#8a5a4a':era>=3?'#a88f6c':'#bd976e');rect(x+4,y+h-5,w-8,5,era>=3?'#7a6a58':'#8d7859');poly([[x,y+14],[x+w/2,y],[x+w,y+14],[x+w,y+18],[x,y+18]],roofDark);poly([[x+1,y+12],[x+w/2,y+1],[x+w-1,y+12],[x+w-1,y+15],[x+1,y+15]],roof);if(house&&era<=1){ctx.fillStyle='#a97f38';for(let i=0;i<3;i++)ctx.fillRect(x+6+i*5,y+6+i*3,w-12-2*i*5,1.6);}rect(x+w-11,y+2,5,10,'#865945');rect(x+w-13,y+1,9,3,'#a67955');rect(x+w/2-4,y+h-15,8,15,'#805d44');rect(x+w/2+1,y+h-8,1,2,'#e3c472');rect(x+7,y+23,8,7,'#836c57');rect(x+8,y+24,6,5,'#e8d384');if(!house){rect(x+w-17,y+23,10,7,'#8ba7a5');rect(x+3,y+h-9,10,6,'#805936');rect(x+1,y+h-7,6,5,'#b8864f');if(type!=='workshop'){ctx.font='bold 10px Microsoft YaHei';ctx.textAlign='center';ctx.fillStyle='#23332b';ctx.fillRect(x+1,y+h-12,w-2,12);ctx.fillStyle='#fff1bd';ctx.fillText(buildingTypes[type].name,x+w/2,y+h-3);if(type==='watchtower'){rect(x+w/2-5,y-8,10,14,'#8c7656');rect(x+w/2-7,y-9,14,4,'#dac58e');}if(type==='clinic'){rect(x+w/2-2,y+20,4,10,'#b95757');rect(x+w/2-5,y+23,10,4,'#b95757');}if(type==='waterwheel'){ctx.strokeStyle='#6b5138';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x+w/2,y+h/2,9,0,Math.PI*2);ctx.stroke();for(let i=0;i<4;i++){const a=i*Math.PI/2;ctx.beginPath();ctx.moveTo(x+w/2,y+h/2);ctx.lineTo(x+w/2+Math.cos(a)*9,y+h/2+Math.sin(a)*9);ctx.stroke();}rect(x+w/2-2,y+h/2-2,4,4,'#4a3828');}if(type==='school'){rect(x+w/2-6,y+6,12,9,'#f0e0b0');rect(x+w/2-4,y+8,4,2,'#8b7448');rect(x+w/2+1,y+8,4,2,'#8b7448');}if(type==='mine'){poly([[x+2,y+h-2],[x+8,y+h-14],[x+w-2,y+h-2]],'#2f2f2f');rect(x+w/2-3,y+h-12,6,5,'#6b6b5a');}if(type==='quarry'){rect(x+3,y+h-8,w-6,6,'#9a9a8a');rect(x+6,y+h-12,5,5,'#c0c0b0');rect(x+w-11,y+h-12,5,5,'#b8b8a8');}if(type==='greenhouse'){rect(x+3,y+3,w-6,h-16,'#bfe0d0');for(let i=0;i<4;i++)rect(x+5+i*7,y+h-14,4,8,'#5fa85b');ctx.strokeStyle='#7fa08c';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x+w/2,y+3);ctx.lineTo(x+w/2,y+h-13);ctx.stroke();}if(type==='arsenal'){rect(x+4,y+18,w-8,6,'#5b3f35');for(let i=0;i<3;i++){rect(x+7+i*12,y+8,3,11,'#c9b48a');rect(x+6+i*12,y+6,5,3,'#8a6a4a');}rect(x+w/2-5,y+24,10,7,'#7a5b45');}if(type==='foundry'){rect(x+6,y+2,7,14,'#4a4138');rect(x+w-13,y+5,6,11,'#4a4138');rect(x+5,y,9,3,'#8a7a68');rect(x+w-14,y+3,8,3,'#8a7a68');rect(x+6,y+16,13,8,'#c96a3a');rect(x+10,y+18,5,5,'#f2b756');}if(type==='reactor'){ctx.fillStyle='#8fb0bd';ctx.beginPath();ctx.arc(x+w/2,y+16,13,Math.PI,0);ctx.fill();rect(x+w/2-13,y+16,26,10,'#6f8794');ctx.fillStyle='#e8d75f';for(let i=0;i<3;i++){const a=i*Math.PI*2/3;ctx.beginPath();ctx.moveTo(x+w/2,y+22);ctx.arc(x+w/2,y+22,9,a-.5,a+.5);ctx.closePath();ctx.fill();}ctx.fillStyle='#23332b';ctx.beginPath();ctx.arc(x+w/2,y+22,3,0,Math.PI*2);ctx.fill();}}}}
+ if(b.works){
+  const j=b.works;rect(x,y+h-2,w,4,'#263844');rect(x,y+h-2,w*j.done/j.need,4,'#ffdb74');
+  for(let k=0;k<4;k++)rect(x+k*9,y-2,5,4,'#ffbd4a');
+ }
+ if(selectedBuilding===b.id){ctx.strokeStyle='#f7e3a8';ctx.lineWidth=2;ctx.strokeRect(x+1,y+1,w-2,h-2);}else{ctx.strokeStyle='rgba(18,28,20,.55)';ctx.lineWidth=1;ctx.strokeRect(x+.5,y+.5,w-1,h-1);}}
+ settlementArt(ctx);
+}
+function drawBackdrop(canvas,ctx){
+ // 整幅底图按原始格距缓存。跟车或拖动镜头时只拷贝可见范围。
+ const key=[day,networkRevision,cityRevision,canvas.width,canvas.height,mapLayer,rocketLaunch?.base,
+  selectedBuilding,drought>0,buildings.length,tribes.length].join('|');
+ if(!backdrop)backdrop=document.createElement('canvas');
+ if(key!==backdropKey||!groundCache){
+  const width=Math.max(canvas.width,W*20),height=Math.max(canvas.height,H*20);
+  if(backdrop.width!==width)backdrop.width=width;
+  if(backdrop.height!==height)backdrop.height=height;
+  const layer=backdrop.getContext('2d');
+  layer.save();
+  layer.imageSmoothingEnabled=false;
+  layer.scale(width/W/20,height/H/20);
+  paintDistrict(layer);
+  layer.restore();
+  backdropKey=key;
+ }
+ ctx.save();
+ ctx.resetTransform();
+ ctx.drawImage(backdrop,camera.x*backdrop.width/W,camera.y*backdrop.height/H,
+  backdrop.width/camera.zoom,backdrop.height/camera.zoom,0,0,canvas.width,canvas.height);
+ ctx.restore();
+}
+function drawMap(){
+ if(!browserGame)return;
+ if(valley3D?.active){valley3D.mark();return;}
+ if(movementPhase()>=1||replay>=0)motions.clear();
+ const tracked=registry.get(selected);
+ const vehicle=trafficFollowPoint()||(!showPane('traffic')?trackedVehicle():null);
+ if(vehicle)focusAt(vehicle,camera.zoom);
+ if(camera.follow&&tracked?.alive)focusAt(visualPosition(tracked),camera.zoom);
+ mapBadges=[];
+ if(pickingSite&&$('siteNote').hidden)$('siteNote').textContent='点击空地设置农庄 · 点此取消';
+ $('siteNote').hidden=!pickingSite;
+ $('zoomRead').textContent=Math.round(camera.zoom*100)+'%';
+ $('follow').classList.toggle('on',camera.follow);
+ $('mapwrap').classList.toggle('warMode',mapLayer==='war');
+ $('mapwrap').classList.toggle('replaying',replay>=0);
+
+ const canvas=$('map'),ctx=canvas.getContext('2d'),sx=canvas.width/W,sy=canvas.height/H;
+ ctx.imageSmoothingEnabled=false;ctx.save();ctx.scale(sx/20,sy/20);
+ const rect=(x,y,w,h,color)=>{ctx.fillStyle=color;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h));};
+ drawBackdrop(canvas,ctx);
+ ctx.scale(camera.zoom,camera.zoom);ctx.translate(-camera.x*20,-camera.y*20);
+ drawEraAccents(ctx);
+ if(!replayFrame())drawFarmEnclosures170(ctx,20);
+ if(!replayFrame()){
+  if(mapLayer!=='traffic')drawCultureStageMap148(ctx);
+ const focused=registry.get(selected);if(mapLayer!=='traffic'&&focused?.alive){const relatives=members(focused).filter(q=>q.alive).slice(0,5);const friends=people.filter(q=>q.id!==focused.id&&!isFamily(focused,q)&&(focused.relations[q.id]??0)>=.78).sort((a,b)=>focused.relations[b.id]-focused.relations[a.id]).slice(0,3);for(const [list,color] of [[relatives,'#ffe5a9'],[friends,'#a0e8df']]){ctx.strokeStyle=color;ctx.lineWidth=1.3;ctx.setLineDash([4,5]);for(const q of list){ctx.beginPath();ctx.moveTo(focused.x*20+10,focused.y*20+8);ctx.lineTo(q.x*20+10,q.y*20+8);ctx.stroke();}ctx.setLineDash([]);}}
+ if(mapLayer!=='traffic')drawResidentTrails(ctx);
+ if(mapLayer==='traffic')ctx.globalAlpha=roadDraft ? .16 : .46;
+ const sorted=[...people].sort((a,b)=>a.y-b.y);for(const p of sorted){
+  const pos=visualPosition(p);
+  if(pos.x<camera.x-1||pos.y<camera.y-1||pos.x>camera.x+W/camera.zoom+1||pos.y>camera.y+H/camera.zoom+1)continue;
+  const x=pos.x*20+10+(p.id%3-1)*4,y=pos.y*20+8+(p.id%2)*3+(pos.bob||0)*20;const skin=['#eec39a','#e2b58d','#f0c9a2','#d8a87c'][p.id%4];const hairCol=p.age>=280?['#c9c4b8','#a9a49a','#8d887f','#e6e0d2'][p.id%4]:['#5b4026','#3f3527','#6d4a2f','#2f2a24'][p.id%4];const bodyCol=p.hunger?'#d95249':colors[p.role];const out='#1d2a21';rect(x-6,y+9,13,3,'#35502e');rect(x-4,y+10,9,2,'#284026');rect(x-3,y+5,3,5,'#3e4745');rect(x+1,y+5,3,5,'#3e4745');rect(x-6,y,12,8,out);rect(x-5,y+1,10,6,bodyCol);rect(x-5,y+1,3,6,'#ffffff22');rect(x-7,y+1,2,5,out);rect(x-6,y+2,1,4,skin);rect(x+5,y+1,2,5,out);rect(x+6,y+2,1,4,skin);rect(x-5,y-8,10,9,out);rect(x-4,y-7,8,7,skin);rect(x-5,y-9,10,4,hairCol);rect(x-4,y-10,3,2,hairCol);rect(x+1,y-10,3,2,hairCol);rect(x-3,y-4,2,2,'#4a3626');rect(x+2,y-4,2,2,'#4a3626');rect(x-2,y-1,4,1,(p.mood||.5)<.3?'#8a5a4d':'#d98d7c');drawActivityMarker(ctx,p,x,y);drawResidentMovement(ctx,p,pos,x,y);if(p.id===selected){ctx.strokeStyle='#fff5b5';ctx.lineWidth=2;ctx.strokeRect(x-8,y-10,16,22);}}
+ ctx.globalAlpha=1;
+ if(mapLayer!=='traffic')drawActivityLabels(ctx);
+ if(roadDraft)drawTrafficOverlay(ctx);drawPaving(ctx);if(!roadDraft)drawVehicles(ctx);trafficDrawDeskMap(ctx);drawUnloading(ctx);drawIndustry15(ctx);drawPlantActivity16(ctx);drawFeeders16(ctx);drawModern16(ctx);
+ }drawDiplomacyOverlay(ctx);drawCities(ctx);drawWarVisual169(ctx);
+ if(hoverTile&&pickingSite){ctx.fillStyle=validOutpost(hoverTile.x,hoverTile.y)?'#baffb575':'#ff705d77';ctx.fillRect(hoverTile.x*20,hoverTile.y*20,120,60);}
+ if(hoverTile&&buildMode!=='inspect'){const def=buildingTypes[buildMode];const x=hoverTile.x*20,y=hoverTile.y*20;ctx.fillStyle=canBuild(buildMode,hoverTile.x,hoverTile.y)?'#f5e3a76b':'#f06e6e88';ctx.fillRect(x,y,def.w*20,def.h*20);ctx.strokeStyle='#fff1c0';ctx.lineWidth=2;ctx.strokeRect(x,y,def.w*20,def.h*20);}drawRocketLaunch(ctx);ctx.restore();}
+function canBuild(type,x,y){
+ const d=buildingTypes[type];
+ if(!d||!siteReady(type)||buildPoints<d.cost||!tileFree(type,x,y))return false;
+ const reserved=reservedSites();
+ for(let i=0;i<d.w;i++)for(let j=0;j<d.h;j++)if(reserved.has(tileKey(x+i,y+j)))return false;
+ return true;
+}
+function selectBuild(mode){if(mode!=='inspect'){stopReplay();cancelRoute();trackedTrip=null;if(showPane('traffic'))renderTransport();}buildMode=mode;for(const button of document.querySelectorAll('[data-build]'))button.classList.toggle('active',button.dataset.build===mode);$('buildHint').textContent=mode==='inspect'?'选择居民或建筑查看详情':`选择空地建造${buildingTypes[mode].name}，红色表示不可建造`;drawMap();}
+function drawChart(){const ctx=$('chart').getContext('2d'),w=$('chart').width,h=$('chart').height,rows=history.slice(-200),left=38,right=w-34,top=12,bottom=h-25,max=Math.max(20,...rows.map(r=>r.population));ctx.clearRect(0,0,w,h);ctx.font='12px Microsoft YaHei';ctx.textAlign='right';for(let i=0;i<=4;i++){const y=top+(bottom-top)*i/4;ctx.strokeStyle='#34473a';ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(right,y);ctx.stroke();ctx.fillStyle='#a8b7a8';ctx.fillText(Math.round(max*(1-i/4)),left-5,y+4);ctx.textAlign='left';ctx.fillText((1-i/4).toFixed(2),right+4,y+4);ctx.textAlign='right';}for(const [key,color,scale] of [['population',colors[0],max],['gini',colors[1],1],['trust',colors[2],1]]){ctx.beginPath();rows.forEach((r,i)=>{const x=left+i/Math.max(1,rows.length-1)*(right-left),y=bottom-r[key]/scale*(bottom-top);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y);});ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke();}ctx.fillStyle='#a8b7a8';ctx.textAlign='left';ctx.fillText(`第 ${rows[0]?.day??0} 天`,left,bottom+19);ctx.textAlign='right';ctx.fillText(`第 ${day} 天`,right,bottom+19);}
+let bannerTimer=null;function showMajorBanner(type,message){if(!browserGame)return;const el=$('eventBanner');if(!el)return;const t=el.querySelector('.eb-type'),m=el.querySelector('.eb-msg');if(t)t.textContent=type;if(m)m.textContent=message;el.classList.remove('show');void el.offsetWidth;el.classList.add('show');clearTimeout(bannerTimer);bannerTimer=setTimeout(()=>el.classList.remove('show'),4800);}
+function renderJournal(){
+ $('logs').replaceChildren(...logs.map(l=>{const div=document.createElement('div');div.className='log';const span=document.createElement('span');span.textContent=`第 ${l.day} 天 · ${l.type}`;div.append(span,document.createTextNode(l.message));return div;}));
+ drawChart();renderConversations();
+}
+function renderArchive(){
+ const p=registry.get(selected);syncResidentList();const scrolls=[...$('resident').querySelectorAll('.personLinks,.diary')].map(el=>el.scrollTop);$('resident').innerHTML=p?personalAccount(p)+residentDetails(p):selectedBuilding?buildingDetails(buildings.find(b=>b.id===selectedBuilding)):'<p class="hint">点击居民或建筑查看详细信息。</p>';[...$('resident').querySelectorAll('.personLinks,.diary')].forEach((el,i)=>el.scrollTop=scrolls[i]||0);
+}
+function render(){if(!browserGame)return;if($('metro17').open&&$('metro17').dataset.day!==String(day)){showMetro17();$('metro17').dataset.day=day;}civilClockPaint169();if(observerMode&&$('lifePanel').open&&!lifeBusy&&!document.activeElement?.matches?.('#lifePanel input, #lifePanel select'))paintLife();updateLifeBadge();const t=totals();$('townDate').innerHTML=`${CIV_SEASONS169[calendarSeason169()]} · 第 ${day} 天 · <b style="color:#f0cf8a">${worldEra16()}</b>${aiRound?'（进行中）':''}`;$('buildPoints').textContent=buildPoints;$('townStats').innerHTML=`<span>民居 ${buildings.filter(b=>b.type==='house').length} 座</span><span>床位 ${people.length}/${housing()}</span><span>农田 ${buildings.filter(b=>b.type==='farm').length}</span><span>林场 ${buildings.filter(b=>b.type==='wood').length}</span><span>工坊 ${buildings.filter(b=>b.type==='workshop').length}</span><span>伴侣家庭 ${t.families}</span><span>部落 ${t.tribes}</span><span>科技突破 ${t.technologies}</span><span>战争 ${t.wars}</span><span>当前心情 ${Math.round(t.averageMood*100)}%</span>`;$('day').textContent=`${day} 天`;$('season').textContent=`${CIV_SEASONS169[calendarSeason169()]}${drought?' · 干旱 '+drought+' 天':''}`;$('population').textContent=t.population;$('demographics').textContent=`生 ${births} · 迁 ${economy.newcomers||0} · 亡 ${deaths}`;$('food').textContent=Math.round(t.food);$('foodDays').textContent=`可维持 ${t.population?(t.food/people.reduce((sum,p)=>sum+baselineFoodNeed(p),0)).toFixed(1):'0'} 天`;$('gini').textContent=t.gini.toFixed(2);$('trust').textContent=Math.round(t.trust*100)+'%';$('trades').textContent=`友谊 ${friendships} · 家庭援助 ${familyAids}`;$('status').textContent=aiBusy?'居民正在自主思考':running?'模拟运行中':'模拟已暂停';$('toggle').textContent=aiBusy?'暂停思考':running?'暂停':'继续';if(showPane('journal'))renderJournal();
+ if(showPane('archive'))renderArchive();
+ drawMap();renderAI();renderCivilization();renderCouncil();renderScreen(t);}
+let listedResidentIds='';
+function syncResidentList(){const ids=people.map(p=>`${p.id}:${p.age<30}`).join(',');if(ids!==listedResidentIds){listedResidentIds=ids;const select=$('residentSelect');select.innerHTML='<option value="">选择居民</option>'+people.map(p=>`<option value="${p.id}">${p.name} · ${p.age<30?'孩子':occupationName182(p)}</option>`).join('');}const selection=$('residentSelect');if(selection.value!==(selected&&registry.get(selected)?.alive?String(selected):''))selection.value=selected&&registry.get(selected)?.alive?String(selected):'';}
+function residentDetails(p){
+ const family=members(p).map(q=>`<button class="personLink" data-person="${q.id}">${q.name} · ${familyLabel(p,q)}${q.alive?'':'（已故）'}</button>`).join('');
+ const relationships=Object.entries(p.relations).filter(([id])=>registry.has(+id)&&!isFamily(p,registry.get(+id))).sort((a,b)=>b[1]-a[1]).slice(0,7).map(([id,value])=>{const q=registry.get(+id);return `<button class="personLink" data-person="${id}"><span>${q.name}</span><span>${value>=.78?'朋友':value<.3?'疏远':value>.6?'熟人':'邻居'} ${Math.round(value*100)}%</span></button>`;}).join('');
+ const percent=v=>Math.round(v*100)+'%';const bar=(label,value)=>`<div class="need"><span>${label}</span><i><em style="width:${percent(clamp(value,0,1))}"></em></i><b>${percent(value)}</b></div>`;
+ return `<div class="profile">${avatar(p)}<div><b>${p.name}</b><p class="hint">${p.alive?p.age<30?'未成年 · 距成年约 '+civilDaysToAdult176(p)+' 天':occupationName182(p)+' · '+classOf(p):'已故'} · ${Math.floor(p.age/2)} 岁${p.home?' · 民居 '+p.home:''}</p></div></div>${profile12(p)}<div class="goalbox"><span>人生目标</span><strong>${p.goal}</strong>${bar('进度',p.goalProgress)}<p class="hint">${p.alive?residentActivityText26(p):'最后的行动'}：${p.last}</p><span class="model-tag">${escapeHTML(p.aiSource)}</span><small>${escapeHTML(p.reason)}</small></div>${residentCivilProfile(p)}${residentLife(p)}<h3>近期行动履历</h3><div class="diary">${(p.actionHistory||[]).slice(0,20).map(e=>`<div><span>第 ${e.day} 天 · ${escapeHTML(e.result||e.action)}</span> ${escapeHTML(e.detail)} · ${escapeHTML(e.reason||'')}</div>`).join('')||'<p class="hint">还未执行行动。</p>'}</div><h3>家庭成员</h3><div class="personLinks">${family||'<p class="hint">暂无已知亲属，仍可结交伴侣。</p>'}</div><h3>人际关系</h3><div class="personLinks">${relationships||'<p class="hint">还没有熟悉的邻居。</p>'}</div><div class="person"><div>食物<b>${p.food.toFixed(1)}</b></div><div>钱币<b>${p.money.toFixed(1)}</b></div><div>木材<b>${p.wood.toFixed(1)}</b></div><div>工具<b>${p.tools}</b></div></div><h3>身心状态</h3>${bar('精力',p.energy)}${bar('社交',p.social)}${bar('心情',p.mood)}${bar('信任',p.trust)}<h3>性格</h3><div class="traits"><span>合作 ${percent(p.kind)}</span><span>野心 ${percent(p.ambition)}</span><span>社交 ${percent(p.outgoing)}</span><span>好奇 ${percent(p.curiosity)}</span></div><h3>对话记录</h3><div class="personLinks">${p.dialogues.map(m=>chatHTML(m,p.id)).join('')||'<p class="hint">尚未产生真实对话。</p>'}</div><h3>生活日记</h3><div class="diary">${p.memories.map(m=>`<div><span>第 ${m.day} 天</span> ${escapeHTML(m.text)}</div>`).join('')||'<p class="hint">新的生活刚刚开始。</p>'}</div>`;
+}
+function buildingDetails(b){if(b?.facility16)return facilityDetails16(b);if(!b)return '<p>请选择建筑</p>';let detail='居民可以在附近交易和交流。';if(b.type==='house'){const residents=people.filter(p=>p.home===b.id);detail=`床位 ${residents.length}/${homeSize(b)} · 居民：${residents.map(p=>p.name).join('、')||'暂无'}${homeRoomDetails26(b)}`;}if(b.type==='farm'||b.type==='wood'){let stock=0,cap=0;for(let dy=0;dy<b.h;dy++)for(let dx=0;dx<b.w;dx++){const c=cellAt(b.x+dx,b.y+dy),key=b.type==='farm'?'food':'wood';stock+=c[key];cap+=c[key+'Cap'];}detail=`资源储量 ${Math.round(stock)} / ${cap}`;}if(b.type==='workshop')detail='工匠会在这里消耗木材制作工具，提高采集效率。';if(facilityEffect(b.type))detail=facilityEffect(b.type);if(V10_UTILITIES[b.type]){const s=economy.utilities10?.sites[b.id];detail=V10_UTILITIES[b.type].name+' · '+(s?.day===day?'实际值班':'等候值班')+' · 今日服务 '+(s?.used||0).toFixed(1)+' · 已付工资 '+(s?.wages||0).toFixed(2);}const owner=cellTribe(cellAt(b.x,b.y));if(b.project)detail+=` · 第 ${b.project.end} 天竣工 · ${b.project.builders.map(id=>registry.get(id)?.name).join("、")} 参与施工`;if(owner)detail+=` · 所在领地：${owner.name}`;detail+=` · ${cityAges[cityStage(b)][0]}`;if(b.works)detail+=` · 改建中 ${b.works.done}/${b.works.need} 工日`;if(b.rebuilt)detail+=` · 第 ${b.rebuilt} 天翻建`;return `<b>${buildingName(b)} #${b.id}</b><p style="margin-top:9px">${detail}</p>${plotHistory(b)}`;}
+function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function eligiblePartner182(p,q){
+ return q!==p&&q.alive&&!q.partner&&q.age>=30&&q.age<340&&!isFamily(p,q)&&!isFamily(q,p);
+}
+function nearestPartner(p){
+ if(p.partner||p.age<30||p.age>=340)return null;
+ const radius=18,contacts=p.relations;
+ let best=null,score=-Infinity;
+ const consider=q=>{
+  if(!q||q===p||q.partner||q.age<30||q.age>=340||!q.alive)return;
+  const dx=p.x-q.x,dy=p.y-q.y,d2=dx*dx+dy*dy;
+  if(d2>radius*radius)return;
+  const value=(contacts[q.id]??.5)*6-Math.sqrt(d2)*.09-Math.min(4,Math.abs(p.age-q.age)*.068)+(p.tribeId===q.tribeId?.45:0);
+  if(value>score&&eligiblePartner182(p,q)){score=value;best=q;}
+ };
+ // Existing relationships can immediately establish a bound on what a stranger can offer.
+ for(const id in contacts)if(contacts[id]>.5)consider(registry.get(+id));
+ if(score>3.45)return best;
+ for(const q of neighbors14(p,radius))consider(q);
+ return best;
+}
+
+function potentialPartners(p){if(p.partner||p.age<30||p.age>=340)return [];return people.filter(q=>q!==p&&q.alive&&!q.partner&&q.age>=30&&q.age<340&&!isFamily(p,q)&&!isFamily(q,p)).sort((a,b)=>((p.relations[b.id]??.5)-(p.relations[a.id]??.5))*5+(dist(p,a)-dist(p,b))*.11);}
+function personSummary(p,q){return {id:q.id,姓名:q.name,身份:q.age<30?'孩子':occupationName182(q),关系:isFamily(p,q)?familyLabel(p,q):p.relations[q.id]>=.78?'朋友':'邻居',关系值:Math.round((p.relations[q.id]??.5)*100),食物:+q.food.toFixed(1),是否单身:!q.partner,距离:+dist(p,q).toFixed(1)};}
+function localModelLabel(){return aiProvider==='ollama'?'Qwen3 4B Instruct':'GLM-4.7-Flash';}
+function preparePrompt(p){const family=members(p).filter(q=>q.alive);const nearby=people.filter(q=>q!==p&&q.alive&&q.hunger<4&&dist(p,q)<=6).sort((a,b)=>dist(p,a)-dist(p,b));const candidates=potentialPartners(p).slice(0,3);const recent=p.dialogues.map(m=>registry.get(m.from===p.id?m.to:m.from)).filter(q=>q?.alive);const available=['觅食','休息','社交','工作'];if(family.some(q=>q.food<3)&&p.food>=6)available.push('照顾家人');if(candidates.length&&p.food>=4)available.push('结识伴侣');if(p.food>=7&&p.energy>.45)available.push('探索');available.push(...civilAvailability(p));const contacts=[...new Map([...family,...nearby.slice(0,9),...candidates,...recent.slice(0,4)].map(q=>[q.id,q])).values()].slice(0,20);const local=aiProvider==='ollama';const concise=local?contacts.slice(0,7):contacts;const ids=new Set(concise.map(q=>q.id));const targetIds=new Set([...nearby,...candidates].filter(q=>ids.has(q.id)).map(q=>q.id));const payload={日:aiRound?day:day+1,计划最多天数:Math.max(1,+$('aiPlanDays').value||3),文明:civContext(p),小镇:{人口:people.length,季节:['春','夏','秋','冬'][Math.floor(day/30)%4],干旱剩余天数:drought,合作规则:+$('cooperation').value},自己:{id:p.id,姓名:p.name,年龄:Math.floor(p.age/2),职业:p.age<30?'孩子':occupationName182(p),性格:{合作:Math.round(p.kind*100),野心:Math.round(p.ambition*100),外向:Math.round(p.outgoing*100),好奇:Math.round(p.curiosity*100)},人生目标:p.goal,目标进度:Math.round(p.goalProgress*100),食物:+p.food.toFixed(1),食物可维持天数:+(p.food/foodNeed(p)).toFixed(1),钱币:+p.money.toFixed(1),木材:+p.wood.toFixed(1),工具:p.tools,精力:Math.round(p.energy*100),社交需求:Math.round((1-p.social)*100),心情:Math.round(p.mood*100),饥饿天数:p.hunger},家庭:family.slice(0,local?3:8).map(q=>personSummary(p,q)),contactable:concise.map(q=>personSummary(p,q)),可交往对象:candidates.slice(0,local?1:3).map(q=>personSummary(p,q)),周围资源:{可采食物:+cellAt(p.x,p.y).food.toFixed(1),可采木材:+cellAt(p.x,p.y).wood.toFixed(1)},最近经历:p.memories.slice(0,local?2:5).map(m=>`第${m.day}天 ${m.text.slice(0,local?65:180)}`),收到和发出的消息:p.dialogues.slice(0,local?2:6).map(m=>({day:m.day,from:m.from,to:m.to,text:m.text.slice(0,local?80:150)})),available_actions:available,available_goals:goals};return {prompt:JSON.stringify(payload),available,ids,targetIds,tribeIds:new Set(civilTargets(p).map(t=>t.id)),techIds:new Set(availableTechnology(tribeOf(p)).map(k=>k.id)),projectIds:new Set(availableProjects(p).slice(0,5).map(k=>k.type))};}
+function validatePlan(result,context){const d=result.decision;if(!d||typeof d!=='object'||!context.available.includes(d.action))throw new Error('模型选择了不可用行动');const target=Number(d.target_id),recipient=Number(d.message_to);return {modelLabel:localModelLabel(),action:d.action,reason:typeof d.reason==='string'?d.reason.trim().slice(0,180)||'根据当前情况做决定':'根据当前情况做决定',target_id:context.targetIds.has(target)?target:null,message_to:context.ids.has(recipient)?recipient:null,message:typeof d.message==='string'?d.message.trim().slice(0,150):'',tone:['friendly','neutral','tense'].includes(d.tone)?d.tone:'neutral',new_goal:goals.includes(d.new_goal)?d.new_goal:null,tribe_target:context.tribeIds.has(Number(d.tribe_target))?Number(d.tribe_target):null,research:context.techIds.has(d.research)?d.research:null,build_type:context.projectIds.has(d.build_type)?d.build_type:null,days:clamp(Math.floor(+d.plan_days||1),1,Math.max(1,+$('aiPlanDays').value||3))};}
+function chatHTML(m,viewer=null){const from=registry.get(m.from)?.name||`居民 ${m.from}`,to=registry.get(m.to)?.name||`居民 ${m.to}`;return `<div class="chat-line ${viewer===m.to?'in':''}"><strong>第 ${m.day} 天 · ${escapeHTML(from)} → ${escapeHTML(to)}</strong><p>${escapeHTML(m.text)}</p></div>`;}
+function deliverMessage(p,plan){const q=registry.get(plan.message_to);if(!q?.alive||q.id===p.id||!plan.message)return;const message={day,from:p.id,to:q.id,text:plan.message};p.dialogues.unshift(message);q.dialogues.unshift(message);p.dialogues=p.dialogues.slice(0,20);q.dialogues=q.dialogues.slice(0,20);conversationLog.unshift(message);conversationLog=conversationLog.slice(0,120);aiMessages++;const change=plan.tone==='friendly'?.04:plan.tone==='tense'?-.06:.012;relation(p,q,change);relation(q,p,change*.8);p.social=clamp(p.social+.06,0,1);q.social=clamp(q.social+.04,0,1);if(plan.tone==='tense'||q.social<.35)q.rethink=true;if(plan.tone==='tense'){conflicts++;record('争执',`${p.name} 与 ${q.name} 的 AI 交流产生分歧`);}}
+function renderConversations(){const el=$('chatLog'),scroll=el.scrollTop;el.innerHTML=conversationLog.map(m=>chatHTML(m)).join('')||'<p class="hint">居民开始交往后，这里会留下他们的对话。</p>';el.scrollTop=scroll;}
+function renderAI(){const badge=$('aiBadge'),status=$('aiStatus'),info=$('aiInfo'),bar=$('aiProgressBar');if(badge)badge.textContent='规则驱动';if(status)status.textContent=aiStatus||'规则引擎就绪 · 居民依据性格、记忆与需求自主行动';if(bar)bar.style.width='0%';if(info)info.textContent=`已运行 ${day} 天 · 居民 ${people.length} 人 · 部落 ${activeTribes().length} 个${hybridTargetDay!==null?' · 目标第 '+hybridTargetDay+' 天':''}`;const run=$('runCentury'),stepBtn=$('step');if(run){run.disabled=aiBusy||!people.length||!!restoring;run.textContent=hybridTargetDay===null?'+100 天':'取消推进 · 剩 '+Math.max(0,hybridTargetDay-day)+' 天';}if(stepBtn)stepBtn.disabled=aiBusy;}
+async function apiThink(prompt,signal,batchSize=1){const headers={'Content-Type':'application/json'};if(aiProvider==='glm'&&aiKey)headers.Authorization=`Bearer ${aiKey}`;const response=await fetch('/api/think',{method:'POST',headers,body:JSON.stringify({prompt,batch_size:batchSize,provider:aiProvider}),signal});const data=await response.json();if(!response.ok){const error=new Error(data.error||`请求失败 (${response.status})`);error.status=response.status;throw error;}if(data.model!==(aiProvider==='ollama'?'qwen3:4b-instruct':'glm-4.7-flash'))throw new Error('返回的模型不符合当前设置');if(data.timing){aiSpeed=data.timing.tokens_per_second||0;aiLastLatency=data.timing.seconds||0;aiGPUPercent=data.timing.gpu_percent??null;aiModelGiB=data.timing.model_gib||0;}return data;}
+async function connectAI(){if(aiConnecting||aiEnabled)return;if(location.protocol==='file:'){location.href='http://127.0.0.1:18772/';return;}running=false;aiConnecting=true;aiKey=$('aiKey').value.trim()||aiKey;$('aiKey').value='';aiStatus=aiProvider==='ollama'?'正在加载本地 Qwen3 4B 并验证推理…':'正在使用免费 GLM-4.7-Flash 验证连接…';render();try{const sample=await apiThink(JSON.stringify({自己:{姓名:'测试居民',食物:0},available_actions:['觅食'],contactable:[],available_goals:goals}));if(sample.decision?.action!=='觅食')throw new Error('模型测试返回了无效决策');aiEnabled=true;aiStatus=aiProvider==='ollama'?'本地模型连接成功。单模型、单并发、短上下文，居民将制定行动计划，逐人思考并立即行动。':'云端模型连接成功。点击继续或 +1 天，每位居民都将收到独立模型决策。';}catch(error){if([401,403].includes(error.status))aiKey='';aiStatus=`连接失败：${error.message}${aiKey?'；密钥已留在当前页面内存，可直接重试。':''}`;}finally{aiConnecting=false;render();}}
+function cancelAI(message,discard=false){if(aiController)aiController.abort();aiController=null;aiBusy=false;thinkingResident=null;if(discard){aiRound=null;aiDone=aiTotal=0;}if(aiEnabled)aiStatus=message;if(!discard)saveWorld(false);renderAI();}
+const waitRetry=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+function canContinuePlan(p,plan){
+ if(!plan||plan.remaining<1||+$('aiPlanDays').value===1||p.rethink||plan.modelLabel!==localModelLabel())return false;
+ if(p.food<2.1&&plan.action!=='觅食')return false;
+ if(p.food>=15&&plan.action==='觅食')return false;
+ if(p.energy<.19&&plan.action!=='休息'&&plan.action!=='觅食')return false;
+ if(p.health<35&&plan.action!=='疗养'&&plan.action!=='休息'&&plan.action!=='觅食')return false;
+ const context=preparePrompt(p);if(!context.available.includes(plan.action))return false;
+ if(plan.action==='研究技术'&&plan.research&&!context.techIds.has(plan.research))return false;
+ if(plan.action==='建设城镇'&&plan.build_type&&!context.projectIds.has(plan.build_type))return false;
+ return true;
+}
+function recurringPlan(p,plan){const onlyOnce=['社交','结识伴侣','袭击','宣战','加入部落','建立部落','照顾家人',...(hybridMode()?[]:['外交','议和'])];p.plan={...plan,remaining:onlyOnce.includes(plan.action)?0:Math.max(0,plan.days-1),message:'',message_to:null,new_goal:null};p.rethink=false;}
+function hybridMode(){return aiEnabled&&$('simulationMode')?.value==='hybrid';}
+function chooseHybridEvent(ordered){
+ const interval=+$('hybridCadence').value||10,elapsed=day-hybridLastDecision;if(elapsed<Math.min(3,interval))return null;
+ const candidates=[];
+ for(const p of ordered){if(!p.alive||p.health<=0||day-(p.hybridLastThought??-100)<Math.max(6,interval))continue;
+  const actions=civilAvailability(p),t=tribeOf(p),targets=civilTargets(p),leader=t?.leader===p.id;let reason='',score=0,urgent=false;
+  const offer=(value,text,isUrgent=false)=>{if(value>score){score=value;reason=text;urgent=isUrgent;}};
+  if(leader&&actions.includes('议和'))offer(14,'战争持续，决定是否谈判停战',true);
+  if(leader&&actions.includes('宣战')){const rival=targets.filter(x=>x.relation==='敌对').sort((a,b)=>b.边境紧张-a.边境紧张)[0];offer(13,`与${rival?.name||'敌对部落'}发生严重边境压力（紧张 ${rival?.边境紧张||0}，关系 ${rival?.score||0}），权衡宣战、外交或防守`,targets.some(x=>x.score<=17||x.边境紧张>=70));}
+  const ally=targets.filter(x=>x.relation==='中立'&&x.score>=68).sort((a,b)=>b.score-a.score)[0];if(leader&&actions.includes('外交')&&ally)offer(10,`与${ally.name}（ID ${ally.id}）关系 ${ally.score}，考虑是否正式结盟`);
+  if(actions.includes('建立部落'))offer(8+p.ambition*2,'有独立拓荒能力，考虑是否创建新部落');
+  if(actions.includes('加入部落'))offer(6+(1-p.mood)*2,'正在考虑迁居与部落归属');
+  if(actions.includes('研究技术')&&(p.goal==='推动科技'||p.goal==='精进手艺'||p.role===2))offer(7+p.ambition,'有余力参与科技发展，考虑选择下一项研究方向');
+  if(actions.includes('建设城镇')&&p.goal==='守护家人')offer(5.5,'有资源建设设施，考虑家园需求');
+  if(actions.includes('偷窃')&&p.food<3)offer(6+p.ambition*2,'食物短缺且缺乏监管，是否铤而走险偷窃或乞讨，或安分守己');
+  if(actions.includes('施舍')&&p.kind>.6)offer(5,'有余力接济困苦之人，积累声望与部落凝聚力');
+  if(p.age>=30&&p.food>=4&&potentialPartners(p).length&&p.goal==='守护家人')offer(7,'有潜在伴侣，考虑人生与家庭关系');
+  const incoming=p.dialogues?.find(m=>m.to===p.id&&m.day>=(p.hybridLastThought??-100));
+  const near=people.some(q=>q.id!==p.id&&q.alive&&dist(p,q)<=6)||members(p).some(q=>q.alive);
+  if(near&&(incoming||p.social<.45))offer(incoming?7.2:5+(1-p.social),'有值得回应的关系或交流机会');
+  if(p.goalProgress>=.8&&p.age>=30)offer(6,'人生目标接近实现，考虑下一阶段计划');
+  if(!score&&p.food>=5&&p.age>=30&&near)offer(3,'生活平稳，考虑个人长期目标或有意义的交流');
+  if(score&&(elapsed>=interval||urgent))candidates.push({id:p.id,reason,score:score+Math.min(3,(day-(p.hybridLastThought??-100))*.02)});
+ }
+ candidates.sort((a,b)=>b.score-a.score||a.id-b.id);return candidates[0]||null;
+}
+async function advanceAI(){
+ if(!aiEnabled||aiBusy||!people.length)return;
+ const controller=new AbortController();aiController=controller;aiBusy=true;
+ if(!aiRound){const ordered=beginDay();aiRound={day,ids:ordered.map(p=>p.id),cursor:0,ai:0,local:0,fresh:0,reused:0,mode:hybridMode()?'hybrid':'full',event:hybridMode()?chooseHybridEvent(ordered):null};}else if(aiRound.mode!==(hybridMode()?'hybrid':'full')){aiRound.mode=hybridMode()?'hybrid':'full';aiRound.event=hybridMode()?chooseHybridEvent(aiRound.ids.slice(aiRound.cursor).map(id=>registry.get(id)).filter(Boolean)):null;}
+ const round=aiRound,hybrid=round.mode==='hybrid';if(hybrid&&round.event){const position=round.ids.indexOf(round.event.id);if(position>=round.cursor&&position<round.ids.length-1){round.ids.splice(position,1);round.ids.push(round.event.id);}}aiTotal=round.ids.length;aiDone=round.cursor;let failure=null;
+ function progress(text=''){aiDone=round.cursor;aiStatus=`第 ${round.day} 天 · ${round.cursor}/${round.ids.length} 位已行动 · 新思考 ${round.fresh} · 延续计划 ${round.reused}${hybrid?' · 日常 '+round.local:''}${text?' · '+text:''}`;if(!hybrid||round.event||+$('speed').value<=2||day%5===0)render();}
+ progress('开始居民行动');
+ try{
+  while(round.cursor<round.ids.length&&!controller.signal.aborted&&aiController===controller){
+   const p=registry.get(round.ids[round.cursor]);if(!p?.alive){round.cursor++;continue;}
+   let plan=null,fresh=false;
+   const event=hybrid&&round.event?.id===p.id;
+   if(!event&&(!hybrid||['研究技术','建设城镇','守卫','外交','议和'].includes(p.plan?.action))&&canContinuePlan(p,p.plan)){plan={...p.plan};p.plan.remaining--;round.reused++;}
+   else if(!hybrid||event){
+    const context=preparePrompt(p);if(event){const payload=JSON.parse(context.prompt);payload.重要事件=round.event.reason;payload.决策方式='评估该事件，选择行动或沟通，也可自主拒绝';context.prompt=JSON.stringify(payload);}thinkingResident=p.id;progress(`${p.name} 正在思考${event?'：'+round.event.reason:''}`);let error=null;
+    for(let attempt=0;attempt<3&&!controller.signal.aborted;attempt++){
+     try{aiRequests++;const result=await apiThink(context.prompt,controller.signal,1);if(controller.signal.aborted)return;plan=validatePlan(result,context);aiCalls++;aiTokens+=Number(result.usage?.total_tokens)||0;fresh=true;error=null;break;}
+     catch(e){if(controller.signal.aborted)return;error=e;if([400,401,403].includes(e.status)||attempt===2)break;aiStatus=`${p.name} 暂未完成思考，正在重试（${round.cursor}/${round.ids.length} 已行动）`;renderAI();await waitRetry(2000*(attempt+1));}
+    }
+    if(controller.signal.aborted)return;
+    if(!plan&&error&&!$('aiAllowFallback').checked){failure=error;break;}
+    if(plan){round.fresh++;recurringPlan(p,plan);if(event){hybridLastDecision=day;p.hybridLastThought=day;record('关键AI决策',`${p.name} · ${round.event.reason} · 选择${plan.action}${plan.research?'（'+plan.research+'）':''}${plan.tribe_target?' · 目标部落 '+plan.tribe_target:''} · ${plan.reason}`);}}
+   }
+   thinkingResident=null;const used=executeTurn(p,plan,fresh);if(used)round.ai++;else round.local++;
+   if(!used&&plan)p.rethink=true;
+   round.cursor++;if(!hybrid||fresh||round.cursor===round.ids.length){progress(p.name+'：'+p.last);}if(!hybrid&&round.cursor%4===0)saveWorld(false);
+   if(!hybrid&&!fresh)await waitRetry(100);
+  }
+  if(controller.signal.aborted||aiController!==controller)return;
+  if(failure){running=false;aiStatus=`已暂停 · ${round.cursor}/${round.ids.length} 位已行动 · ${failure.message}。继续将从下一位恢复。`;saveWorld(false);return;}
+  aiSuccess=round.ai;aiFallback=round.local;aiLastDay=day;aiRound=null;thinkingResident=null;finishDay();aiStatus=`第 ${day} 天完成 · 模型行动 ${aiSuccess} 位（新思考 ${round.fresh}、延续计划 ${round.reused}）${aiFallback?' · '+(hybrid?'日常规则 ':'备用规则 ')+aiFallback+' 位':''}。`;
+ }finally{if(aiController===controller){aiController=null;aiBusy=false;thinkingResident=null;if(aiRound)saveWorld(false);if(!hybrid||round.event||+$('speed').value<=2||day%5===0||!running)render();}}
+}
+function bootAI(){
+ aiEnabled=false;aiBusy=false;aiStatus='规则引擎就绪 · 居民依据性格、记忆与需求自主行动';
+ if(location.protocol==='file:'){$('archiveStatus').textContent='离线模式';$('aiStatus').innerHTML='当前是离线文件。<a href="http://127.0.0.1:18772/" style="color:#e0cc8f">打开本地服务版（可选，用于保存观察记录）</a>。';return;}
+ renderAI();
+}
+function refreshLabels(){for(const id of ['initial','regen','cooperation','birth'])$(id+'Val').textContent=$(id).value+(id==='initial'?' 人':'%');}
+function nextSimulationDelay144(speed,workMs){
+ const target=civilDayPeriod169(speed);
+ // When an expensive turn overruns its slot, give input and paint a window.
+ // Do not skip, split, or overlap world days to try to catch up.
+ return Math.max(workMs>24?24:0,target-workMs);
+}
+let simulationScheduleEpoch144=0;
+function schedule(){
+ const epoch=++simulationScheduleEpoch144;
+ clearTimeout(timer);
+ cancelAnimationFrame(rafId);
+ const speed=civilSpeed169($('speed').value);
+ civilClockState169.last=null;
+ let lastDraw=0,lastPanel=0,measured=0,previous=0;
+ const pace=$('pace17');
+ const target=civilDayPeriod169(speed);
+ const timeLabel=ms=>ms>=60000?(ms/60000).toFixed(1)+' 分':(ms/1000).toFixed(1)+' 秒';
+ const refreshPace=()=>{
+  const period=measured||target;
+  pace.textContent=!running?'已暂停':(measured?'实测 ':'目标 ')+timeLabel(period*civilYearDays169())+' / 年';
+  pace.title='目标每个游戏日 '+(target/1000).toFixed(3)+' 秒，全年 '+civilYearDays169()+' 天。'+
+   (measured?'实测 '+(12000/measured).toFixed(1)+' 倍。':'')+'按完整日结算，负载高时会降速。';
+ };
+ refreshPace();
+ function nextTick(){
+  const start=performance.now();
+  try{
+   if(civilClockProgress169(start,speed,running&&!restoring)){
+    step();
+    const done=performance.now();
+    civilClockState169.elapsed=0;
+    if(epoch!==simulationScheduleEpoch144){frameNeedsRender=true;return;}
+    civilClockState169.last=start;
+    if(previous)measured=measured?.75*measured+.25*(done-previous):done-previous;
+    previous=done;refreshPace();
+    if(done-lastPanel>=300||!running){frameNeedsRender=true;lastPanel=done;}
+   }else if(!running||restoring){previous=0;measured=0;if(pace.textContent!=='已暂停')refreshPace();}
+   else if(pace.textContent==='已暂停')refreshPace();
+  }finally{if(epoch===simulationScheduleEpoch144)timer=setTimeout(nextTick,Math.min(90,Math.max(16,nextSimulationDelay144(speed,performance.now()-start)-civilClockState169.elapsed/speed)));}
+ }
+ timer=setTimeout(nextTick,32);
+ function loop(ms){
+  frame15(ms);
+  rafId=requestAnimationFrame(loop);
+  if(document.hidden)return;
+  civilClockPaint169();
+  weatherVisualFrame169(ms,{fast:speed>=8});
+  if(frameNeedsRender){
+   frameNeedsRender=false;
+   render();
+   lastDraw=ms;
+  }else if(!valley3D?.active&&ms-lastDraw>=30&&
+   (motions.size||paving||unloading.length||rocketLaunch||isFreightMoving()||warVisualAnimating169()||running&&economy.modernVisible16)){
+   drawMap();
+   lastDraw=ms;
+  }
+ }
+ rafId=requestAnimationFrame(loop);
+}
+for(const id of ['initial','regen','cooperation','birth'])$(id).addEventListener('input',()=>{refreshLabels();});
+$('scenario').addEventListener('change',()=>{if(observerMode)return;const preset={normal:[65,55,4],scarce:[25,45,2],coop:[65,90,4],competitive:[65,10,4]}[$('scenario').value];['regen','cooperation','birth'].forEach((id,i)=>$(id).value=preset[i]);refreshLabels();record('规则','实验场景切换');render();});
+$('toggle').onclick=()=>{if(restoring)return;if(fastAge!==null)stopAgeRun();if(aiBusy){running=false;cancelAI('已暂停本日思考');}else if(people.length)running=!running;if(running)cancelRoute();if(!running)saveWorld(false,true);render();};$('step').onclick=()=>{if(aiBusy||restoring)return;endCentury17();stopAgeRun();cancelRoute();running=false;if(people.length){step();civilClockReset169();}render();};$('runCentury').onclick=()=>{
+ if(aiBusy||restoring||!people.length)return;
+ if(hybridTargetDay!==null){running=false;endCentury17();saveWorld(false,true);render();return;}
+ stopAgeRun();cancelRoute();economy.beforeCentury17=$('speed').value;
+ $('speed').value='128';hybridTargetDay=day+100;running=true;schedule();saveWorld(false);render();
+};
+function endCentury17(){
+ if(hybridTargetDay===null)return;
+ hybridTargetDay=null;
+ const previous=economy.beforeCentury17;
+ delete economy.beforeCentury17;
+ if(previous&&$('speed').value!==previous){$('speed').value=previous;schedule();}
+}
+document.addEventListener('click',e=>{
+ const menu=$('reports17');
+ if(menu.open&&(!menu.contains(e.target)||e.target.closest('button')))menu.open=false;
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&$('reports17').open){$('reports17').open=false;e.preventDefault();}
+});
+$('reset').onclick=()=>v9NewWorldDialog();$('speed').onchange=()=>{if(hybridTargetDay!==null)economy.beforeCentury17=$('speed').value;schedule();};$('showPaths').onchange=drawMap;
+$('drought').onclick=()=>{if(aiBusy)return;drought=20;backdropKey='';for(const c of cells)c.food*=.6;record('灾害','干旱来临，食物资源减少 40%');render();};$('harvest').onclick=()=>{if(aiBusy)return;backdropKey='';for(const c of cells){c.food=c.foodCap;c.wood=c.woodCap;}record('自然','资源丰收，所有地块恢复至上限');render();};$('redistribute').onclick=()=>{if(aiBusy)return;if(people.length){const average=people.reduce((sum,p)=>sum+p.money,0)/people.length;for(const p of people)p.money=average;record('制度','所有居民的钱币按人口平均分配');render();}};
+for(const button of document.querySelectorAll('[data-build]'))button.onclick=()=>selectBuild(button.dataset.build);
+$('residentSelect').addEventListener('change',()=>{selected=+$('residentSelect').value||null;selectedBuilding=null;render();});
+$('resident').addEventListener('click',event=>{const button=event.target.closest('[data-person]');if(button){selected=+button.dataset.person;selectedBuilding=null;render();}});
+$('map').addEventListener('mousemove',event=>{hoverTile=mapPosition(event);if(roadDraft){previewRoute(hoverTile.x,hoverTile.y);return;}const c=cellAt(hoverTile.x,hoverTile.y);if(c){const near=people.reduce((best,p)=>!best||Math.hypot(p.x-hoverTile.x,p.y-hoverTile.y)<Math.hypot(best.x-hoverTile.x,best.y-hoverTile.y)?p:best,null);if(buildMode==='inspect'&&near&&Math.hypot(near.x-hoverTile.x,near.y-hoverTile.y)<.85)$('mapReadout').textContent=`${near.name} · ${near.activity} · ${near.reason||near.goal}`;else $('mapReadout').textContent=c.building?`${buildingName(buildings.find(b=>b.id===c.building))} · ${cellTribe(c)?.name||'无主'}`:`${cellTribe(c)?.name||'无主'} · ${c.bridge?'桥梁':c.water?'河流':terrainNames[c.terrain]} ${hoverTile.x}, ${hoverTile.y} · 粮 ${c.food.toFixed(1)} 木 ${c.wood.toFixed(1)}`;}if(buildMode!=='inspect'||pickingSite)drawMap();});
+$('map').addEventListener('mouseleave',()=>{hoverTile=null;drawMap();});
+$('map').addEventListener('click',event=>{const {x,y}=mapPosition(event);if(x<0||y<0||x>=W||y>=H)return;if(buildMode!=='inspect'){if(aiBusy){$('buildHint').textContent='请等居民完成本日思考或暂停';return;}if(canBuild(buildMode,x,y)){requestBuilding(buildMode,x,y);}else $('buildHint').textContent='此处无法建造，检查空间或建设点';return;}const px=x,py=y;const nearest=[...people].sort((a,b)=>Math.hypot(a.x-px,a.y-py)-Math.hypot(b.x-px,b.y-py))[0];selected=!buildings.find(b=>b.id===cellAt(x,y)?.building)?.facility16&&nearest&&Math.hypot(nearest.x-px,nearest.y-py)<1.45?nearest.id:null;selectedBuilding=selected?null:cellAt(x,y).building??null;if(selected||selectedBuilding)showArchive();render();});
+$('export').onclick=()=>{const rows=[...history];if(rows.length)rows[rows.length-1]=totals();const keys=Object.keys(totals()),csv=[keys.join(','),...rows.map(row=>keys.map(k=>row[k]).join(','))].join('\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=`文明-${$('seed').value}-${day}天.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+refreshLabels();running=false;init();setupObserverView();setupCivilizationUI();setupSaveUI();bootWorld();if(typeof window!=='undefined')window.addEventListener('pagehide',()=>saveWorld(false,true));schedule();bootAI();
+</script></body></html>
+

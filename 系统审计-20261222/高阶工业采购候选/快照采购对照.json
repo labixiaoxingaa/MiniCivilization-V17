@@ -1,0 +1,821 @@
+{
+  "checkpoint": "系统审计-20261222\\高阶工业采购候选\\审计取样世界.json.gz",
+  "candidate_sha256": "e3a9b54e2a0c1dd939f2c0b92c55376ff983a3d8932f1f69494c575d4a37f71d",
+  "original_sha256": "23fe402c07c87928ad30646f9cbe65093e83febbf81b5777a45e3b718adedabc",
+  "world_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "note": "One purchasing cycle, constant stocks and fiscal balances except transactions in the cycle; no world steps, no injection; not a natural before/after trajectory.",
+  "baseline": {
+    "frozenDay": 1830,
+    "rows": [
+      {
+        "town": 1,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 2.142917635979984,
+        "chipTech": true,
+        "wafer": 109,
+        "reason": null,
+        "stocks": {
+          "part": 0,
+          "wire": 5,
+          "steel": 0
+        },
+        "waferState": {
+          "uses": 60,
+          "repairs": 0,
+          "built": 556,
+          "last": -1,
+          "id": 109,
+          "x": 85,
+          "y": 51,
+          "powerDay": -1
+        },
+        "industryPool": 0,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 7.141679999999999,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 3,
+          "carbon": 2,
+          "rare": 2,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 27
+        },
+        "suppliers": [
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "cell",
+          "chip",
+          "part",
+          "panel",
+          "server",
+          "terminal",
+          "steel",
+          "plastic",
+          "silicon",
+          "resin",
+          "board",
+          "fastChip"
+        ],
+        "newOrder": null
+      },
+      {
+        "town": 2,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 4.394975045197677,
+        "chipTech": true,
+        "wafer": 225,
+        "reason": null,
+        "stocks": {
+          "part": 3,
+          "wire": 10,
+          "steel": 0
+        },
+        "waferState": {
+          "uses": 60,
+          "repairs": 0,
+          "built": 1306,
+          "last": -1,
+          "id": 225,
+          "x": 132,
+          "y": 57,
+          "powerDay": -1
+        },
+        "industryPool": 0.5,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 16,
+        "generated": 7.141679999999999,
+        "ordinaryDelivered": 6.641679999999999,
+        "materials": {
+          "sand": 2,
+          "carbon": 3,
+          "rare": 1,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 31
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "cell",
+          "chip",
+          "panel",
+          "server",
+          "terminal",
+          "steel",
+          "plastic",
+          "silicon",
+          "resin",
+          "board",
+          "fastChip"
+        ],
+        "newOrder": null
+      },
+      {
+        "town": 3,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 1.3200027046828047,
+        "chipTech": true,
+        "wafer": null,
+        "reason": null,
+        "stocks": {
+          "part": 0,
+          "wire": 0,
+          "steel": 0
+        },
+        "waferState": null,
+        "industryPool": 0,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 0,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 0,
+          "carbon": 0,
+          "rare": 0,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 0
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": null,
+        "newOrder": null
+      },
+      {
+        "town": 4,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 0.6404404630866911,
+        "chipTech": true,
+        "wafer": null,
+        "reason": null,
+        "stocks": {
+          "part": 0,
+          "wire": 0,
+          "steel": 0
+        },
+        "waferState": null,
+        "industryPool": 0,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 7.141679999999999,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 0,
+          "carbon": 4,
+          "rare": 1,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 3
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "cell",
+          "wire",
+          "steel",
+          "part",
+          "chip",
+          "panel",
+          "server",
+          "terminal",
+          "plastic",
+          "iron",
+          "silicon",
+          "resin"
+        ],
+        "newOrder": null
+      },
+      {
+        "town": 5,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 0.023148732706620708,
+        "chipTech": true,
+        "wafer": null,
+        "reason": "待料 · 精密件 0/1　电缆 0/2　钢材 2/1",
+        "stocks": {
+          "part": 0,
+          "wire": 0,
+          "steel": 2
+        },
+        "waferState": null,
+        "industryPool": 0,
+        "cooling": 0,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 0,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 0,
+          "carbon": 1,
+          "rare": 0,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 0
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "wood",
+          "wire",
+          "cell",
+          "part",
+          "chip",
+          "panel",
+          "server",
+          "plastic",
+          "terminal",
+          "steel"
+        ],
+        "newOrder": null
+      }
+    ]
+  },
+  "candidate": {
+    "frozenDay": 1830,
+    "rows": [
+      {
+        "town": 1,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 2.142917635979984,
+        "chipTech": true,
+        "wafer": 109,
+        "reason": null,
+        "stocks": {
+          "part": 0,
+          "wire": 5,
+          "steel": 0
+        },
+        "waferState": {
+          "uses": 60,
+          "repairs": 0,
+          "built": 556,
+          "last": -1,
+          "id": 109,
+          "x": 85,
+          "y": 51,
+          "powerDay": -1
+        },
+        "industryPool": 0,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 7.141679999999999,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 3,
+          "carbon": 2,
+          "rare": 2,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 27
+        },
+        "suppliers": [
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "cell",
+          "chip",
+          "part",
+          "panel",
+          "server",
+          "terminal",
+          "steel",
+          "plastic",
+          "silicon",
+          "resin",
+          "board",
+          "fastChip"
+        ],
+        "newOrder": null
+      },
+      {
+        "town": 2,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 4.394975045197677,
+        "chipTech": true,
+        "wafer": 225,
+        "reason": null,
+        "stocks": {
+          "part": 3,
+          "wire": 10,
+          "steel": 0
+        },
+        "waferState": {
+          "uses": 60,
+          "repairs": 0,
+          "built": 1306,
+          "last": -1,
+          "id": 225,
+          "x": 132,
+          "y": 57,
+          "powerDay": -1
+        },
+        "industryPool": 0.5,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 16,
+        "generated": 7.141679999999999,
+        "ordinaryDelivered": 6.641679999999999,
+        "materials": {
+          "sand": 2,
+          "carbon": 3,
+          "rare": 1,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 31
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "cell",
+          "chip",
+          "panel",
+          "server",
+          "terminal",
+          "steel",
+          "plastic",
+          "silicon",
+          "resin",
+          "board",
+          "fastChip"
+        ],
+        "newOrder": null
+      },
+      {
+        "town": 3,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 1.3200027046828047,
+        "chipTech": true,
+        "wafer": null,
+        "reason": null,
+        "stocks": {
+          "part": 0,
+          "wire": 0,
+          "steel": 0
+        },
+        "waferState": null,
+        "industryPool": 0,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 0,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 0,
+          "carbon": 0,
+          "rare": 0,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 0
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": null,
+        "newOrder": null
+      },
+      {
+        "town": 4,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 0.6404404630866911,
+        "chipTech": true,
+        "wafer": null,
+        "reason": null,
+        "stocks": {
+          "part": 0,
+          "wire": 0,
+          "steel": 0
+        },
+        "waferState": null,
+        "industryPool": 0,
+        "cooling": 8,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 7.141679999999999,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 0,
+          "carbon": 4,
+          "rare": 1,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 3
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 5,
+            "steel": 2,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "cell",
+          "wire",
+          "steel",
+          "part",
+          "chip",
+          "panel",
+          "server",
+          "terminal",
+          "plastic",
+          "iron",
+          "silicon",
+          "resin"
+        ],
+        "newOrder": null
+      },
+      {
+        "town": 5,
+        "freeCashAtSnapshot": 0,
+        "waferPayrollAtSnapshot": null,
+        "spend": 0,
+        "physical": 0.023148732706620708,
+        "chipTech": true,
+        "wafer": null,
+        "reason": "待料 · 精密件 0/1　电缆 0/2　钢材 2/1",
+        "stocks": {
+          "part": 0,
+          "wire": 0,
+          "steel": 2
+        },
+        "waferState": null,
+        "industryPool": 0,
+        "cooling": 0,
+        "feeders": [],
+        "feederCount": 0,
+        "generated": 0,
+        "ordinaryDelivered": 0,
+        "materials": {
+          "sand": 0,
+          "carbon": 1,
+          "rare": 0,
+          "silicon": 0,
+          "chip": 0,
+          "server": 0
+        },
+        "cumulative": {
+          "silicon": 0,
+          "chip": 0,
+          "server": 0,
+          "queries": 0,
+          "robotWork": 0,
+          "rigSales": 0
+        },
+        "suppliers": [
+          {
+            "id": 1,
+            "steel": 0,
+            "wire": 5,
+            "part": 0
+          },
+          {
+            "id": 2,
+            "steel": 0,
+            "wire": 10,
+            "part": 3
+          },
+          {
+            "id": 3,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          },
+          {
+            "id": 4,
+            "steel": 0,
+            "wire": 0,
+            "part": 0
+          }
+        ],
+        "inbound": false,
+        "missing": [
+          "wood",
+          "wire",
+          "cell",
+          "part",
+          "chip",
+          "panel",
+          "server",
+          "plastic",
+          "terminal",
+          "steel"
+        ],
+        "newOrder": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,5114 @@
+{
+  "initial": 120,
+  "seed": 2026,
+  "map": 96,
+  "baseline": false,
+  "season_trial": false,
+  "safe_profile": false,
+  "profile": "G",
+  "complete": true,
+  "snapshots": [
+    {
+      "day": 2,
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "food": 662.5182293714016,
+      "wood": 154.6272784955062,
+      "gifts": 24,
+      "trades": 2,
+      "treasury": 0,
+      "newcomers": 0,
+      "pantry": 231,
+      "seller": 0,
+      "public": 16.834978168460626,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 0,
+        "railTiles": 0,
+        "directWater": 0,
+        "directElectric": 0,
+        "lessonSeats": 0,
+        "stations": [],
+        "firms": [],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 25.0915,
+            "cash": 0,
+            "days": 2,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 55.74640625644828,
+            "cash": 0,
+            "days": 2,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 32.8286177432593,
+            "cash": 0,
+            "days": 2,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 49.15190625644828,
+            "cash": 0,
+            "days": 2,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": null,
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 240,
+      "missed": 0,
+      "shortfall": 0,
+      "floorTownDays": 8,
+      "townDays": 8,
+      "matches_observed_fields": {
+        "population": true,
+        "births": true,
+        "deaths": true,
+        "food": true,
+        "wood": true,
+        "gifts": true,
+        "trades": true
+      }
+    },
+    {
+      "day": 7,
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "food": 425.34551268983296,
+      "wood": 340.4983011458247,
+      "gifts": 88,
+      "trades": 19,
+      "treasury": 4.28210047595571,
+      "newcomers": 0,
+      "pantry": 366.6834477950847,
+      "seller": 0,
+      "public": 20.15185900650374,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 1,
+        "railTiles": 0,
+        "directWater": 0,
+        "directElectric": 0,
+        "lessonSeats": 0,
+        "stations": [],
+        "firms": [],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 223.55847244074303,
+            "cash": 2.9244403581275686,
+            "days": 7,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 290.8105692754052,
+            "cash": 0.046,
+            "days": 7,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 262.8896007628993,
+            "cash": 0.18935363021875,
+            "days": 7,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 202.44643370414528,
+            "cash": 1.1223064876093918,
+            "days": 7,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": null,
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 840,
+      "missed": 0,
+      "shortfall": 0,
+      "floorTownDays": 27,
+      "townDays": 28,
+      "matches_observed_fields": {
+        "population": true,
+        "births": true,
+        "deaths": true,
+        "food": true,
+        "wood": true,
+        "gifts": true,
+        "trades": true
+      }
+    },
+    {
+      "day": 13,
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "food": 401.4939094799895,
+      "wood": 417.75032151567297,
+      "gifts": 147,
+      "trades": 27,
+      "treasury": 8.251268252574214,
+      "newcomers": 0,
+      "pantry": 306.4198787366488,
+      "seller": 0,
+      "public": 15.279838193899861,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 8,
+        "railTiles": 0,
+        "directWater": 0,
+        "directElectric": 0,
+        "lessonSeats": 0,
+        "stations": [],
+        "firms": [
+          {
+            "id": 1,
+            "town": 2,
+            "sector": "food",
+            "cash": 7.90249796875,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 404.41021791232833,
+            "cash": 4.206564361119558,
+            "days": 13,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 476.32615909597547,
+            "cash": 2.8,
+            "days": 13,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 392.7924375180178,
+            "cash": 0.9863702022703392,
+            "days": 13,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 362.75917330765964,
+            "cash": 0.25833368918431776,
+            "days": 13,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": null,
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 1560,
+      "missed": 0,
+      "shortfall": 0,
+      "floorTownDays": 45,
+      "townDays": 52,
+      "matches_observed_fields": {
+        "population": true,
+        "births": true,
+        "deaths": true,
+        "food": true,
+        "wood": true,
+        "gifts": true,
+        "trades": true
+      }
+    },
+    {
+      "day": 31,
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "food": 326.1019903842871,
+      "wood": 571.9343707696572,
+      "gifts": 333,
+      "trades": 129,
+      "treasury": 19.154057797431854,
+      "newcomers": 0,
+      "pantry": 130.27978903951484,
+      "seller": 10.099914531608967,
+      "public": 50.556135069859785,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 9,
+        "railTiles": 0,
+        "directWater": 0,
+        "directElectric": 0,
+        "lessonSeats": 0,
+        "stations": [],
+        "firms": [
+          {
+            "id": 1,
+            "town": 2,
+            "sector": "food",
+            "cash": 59.52639279999998,
+            "inventory": 9.438762239999992,
+            "profit": 15.014719999999999,
+            "shifts": 2
+          },
+          {
+            "id": 2,
+            "town": 1,
+            "sector": "food",
+            "cash": 98.82752607906656,
+            "inventory": 0.6611522916089747,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 3,
+            "town": 2,
+            "sector": "food",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 4,
+            "town": 1,
+            "sector": "wood",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 862.4208973174301,
+            "cash": 8.108526314250783,
+            "days": 31,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1214.0930491501592,
+            "cash": 5.675920805032916,
+            "days": 31,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 743.7172342547947,
+            "cash": 4.657260509189603,
+            "days": 31,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 736.7369443748831,
+            "cash": 0.7123501689585494,
+            "days": 31,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": null,
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 3720,
+      "missed": 0,
+      "shortfall": 0,
+      "floorTownDays": 74,
+      "townDays": 124,
+      "matches_observed_fields": {
+        "population": true,
+        "births": true,
+        "deaths": true,
+        "food": true,
+        "wood": true,
+        "gifts": true,
+        "trades": true
+      }
+    },
+    {
+      "day": 61,
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "food": 336.09061979713294,
+      "wood": 598.1571119677166,
+      "gifts": 594,
+      "trades": 436,
+      "treasury": 24.90612959143612,
+      "newcomers": 0,
+      "pantry": 141.65042768330594,
+      "seller": 33.71418621009532,
+      "public": 75.346091744376,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 20,
+        "railTiles": 0,
+        "directWater": 262.99999999999994,
+        "directElectric": 0,
+        "lessonSeats": 1,
+        "stations": [],
+        "firms": [
+          {
+            "id": 2,
+            "town": 1,
+            "sector": "food",
+            "cash": 111.3165674507208,
+            "inventory": 0.8954982087048649,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 5,
+            "town": 3,
+            "sector": "food",
+            "cash": 110.59351106846313,
+            "inventory": 26.614833681390465,
+            "profit": 16.840672,
+            "shifts": 6
+          },
+          {
+            "id": 7,
+            "town": 1,
+            "sector": "food",
+            "cash": 89.32109500800003,
+            "inventory": 0.8805746399999919,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 8,
+            "town": 4,
+            "sector": "food",
+            "cash": 49.2,
+            "inventory": 0.38368543999999893,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 9,
+            "town": 2,
+            "sector": "food",
+            "cash": 19.76832,
+            "inventory": 4.93959424,
+            "profit": -2.2316800000000003,
+            "shifts": 1
+          },
+          {
+            "id": 10,
+            "town": 4,
+            "sector": "wood",
+            "cash": 4.36832,
+            "inventory": 6.402377520000001,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 11,
+            "town": 1,
+            "sector": "tools",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 12,
+            "town": 1,
+            "sector": "wood",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 13,
+            "town": 2,
+            "sector": "food",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1041.684281727078,
+            "cash": 2.8,
+            "days": 61,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 738.3153787174913,
+            "cash": 10.559564628485205,
+            "days": 61,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 1013.7384646514854,
+            "cash": 6.279021106472619,
+            "days": 61,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 780.8965367524453,
+            "cash": 5.267543856478296,
+            "days": 61,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": null,
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 7320,
+      "missed": 0,
+      "shortfall": 0,
+      "floorTownDays": 97,
+      "townDays": 244,
+      "matches_observed_fields": {
+        "population": true,
+        "births": true,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 121,
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "food": 338.88051578973017,
+      "wood": 574.1437698958688,
+      "gifts": 996,
+      "trades": 1397,
+      "treasury": 22.630815405195865,
+      "newcomers": 0,
+      "pantry": 92.08891219637125,
+      "seller": 94.30937392496307,
+      "public": 80.46646673330004,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 35,
+        "railTiles": 0,
+        "directWater": 1167.0000000000011,
+        "directElectric": 0,
+        "lessonSeats": 96,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          }
+        ],
+        "firms": [
+          {
+            "id": 2,
+            "town": 1,
+            "sector": "food",
+            "cash": 160.05233392578677,
+            "inventory": 26.650034115572645,
+            "profit": 13.093895999999997,
+            "shifts": 4
+          },
+          {
+            "id": 5,
+            "town": 3,
+            "sector": "food",
+            "cash": 84.09399294234824,
+            "inventory": 12.57065156939045,
+            "profit": 29.359999999999996,
+            "shifts": 3
+          },
+          {
+            "id": 8,
+            "town": 4,
+            "sector": "food",
+            "cash": 92.51192005867362,
+            "inventory": 15.661461039999994,
+            "profit": 1.948544,
+            "shifts": 3
+          },
+          {
+            "id": 9,
+            "town": 2,
+            "sector": "food",
+            "cash": 124.93205404966835,
+            "inventory": 20.97593271999998,
+            "profit": 5.715831999999999,
+            "shifts": 3
+          },
+          {
+            "id": 12,
+            "town": 1,
+            "sector": "wood",
+            "cash": 18.771075720986563,
+            "inventory": 3.9677681400000004,
+            "profit": -0.058529876402304906,
+            "shifts": 0
+          },
+          {
+            "id": 16,
+            "town": 3,
+            "sector": "wood",
+            "cash": 6.129754256128544,
+            "inventory": 8.772380994255037,
+            "profit": -2.3302739194207103,
+            "shifts": 1
+          },
+          {
+            "id": 21,
+            "town": 1,
+            "sector": "tools",
+            "cash": 0.06374668376879389,
+            "inventory": 0,
+            "profit": -0.048857567927610715,
+            "shifts": 0
+          },
+          {
+            "id": 22,
+            "town": 4,
+            "sector": "food",
+            "cash": 25.581946559999995,
+            "inventory": 18.451294479999998,
+            "profit": -0.9641439999999992,
+            "shifts": 2
+          },
+          {
+            "id": 23,
+            "town": 1,
+            "sector": "food",
+            "cash": 18.472206993543296,
+            "inventory": 0,
+            "profit": -0.04740677327821764,
+            "shifts": 0
+          },
+          {
+            "id": 24,
+            "town": 2,
+            "sector": "food",
+            "cash": 19.418053896603272,
+            "inventory": 0,
+            "profit": -0.052957805098913374,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1257.145331038564,
+            "cash": 5.785516157542913,
+            "days": 121,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1096.1066626296422,
+            "cash": 5.374289010001949,
+            "days": 121,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 637.4897794276415,
+            "cash": 9.686677056061628,
+            "days": 121,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 757.995993292643,
+            "cash": 1.7843331815893746,
+            "days": 121,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": null,
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 14520,
+      "missed": 0,
+      "shortfall": 0,
+      "floorTownDays": 152,
+      "townDays": 484,
+      "matches_observed_fields": {
+        "population": true,
+        "births": true,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 301,
+      "population": 136,
+      "births": 1,
+      "deaths": 0,
+      "food": 303.77340460833403,
+      "wood": 513.6376443569214,
+      "gifts": 2115,
+      "trades": 3968,
+      "treasury": 14.19872699348969,
+      "newcomers": 15,
+      "pantry": 37.70690563937143,
+      "seller": 22.609744306916777,
+      "public": 30.936258553080222,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 51,
+        "railTiles": 0,
+        "directWater": 3405.0000000000014,
+        "directElectric": 0,
+        "lessonSeats": 902,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          }
+        ],
+        "firms": [
+          {
+            "id": 2,
+            "town": 1,
+            "sector": "food",
+            "cash": 118.5097798201697,
+            "inventory": 0.16387618156704997,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 5,
+            "town": 3,
+            "sector": "food",
+            "cash": 128.82376137178272,
+            "inventory": 0.867867085645023,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 8,
+            "town": 4,
+            "sector": "food",
+            "cash": 126.01525037227965,
+            "inventory": 0.18395735778229927,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 9,
+            "town": 2,
+            "sector": "food",
+            "cash": 233.93510654453587,
+            "inventory": 21.394043681922405,
+            "profit": 58.356952510638294,
+            "shifts": 3
+          },
+          {
+            "id": 43,
+            "town": 1,
+            "sector": "wood",
+            "cash": 8.618433123623108,
+            "inventory": 6.523500342499986,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 61,
+            "town": 4,
+            "sector": "wood",
+            "cash": 4.59777049700231,
+            "inventory": 10.02437541533224,
+            "profit": 1.27,
+            "shifts": 0
+          },
+          {
+            "id": 71,
+            "town": 2,
+            "sector": "wood",
+            "cash": 5.878831999999999,
+            "inventory": 3.8613763520000006,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 72,
+            "town": 3,
+            "sector": "wood",
+            "cash": 10.273126649635588,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 73,
+            "town": 2,
+            "sector": "food",
+            "cash": 16.752710569764123,
+            "inventory": 0,
+            "profit": -0.05998440223969444,
+            "shifts": 0
+          },
+          {
+            "id": 74,
+            "town": 4,
+            "sector": "food",
+            "cash": 17.676996946441708,
+            "inventory": 0,
+            "profit": -0.09479053813754597,
+            "shifts": 0
+          },
+          {
+            "id": 75,
+            "town": 1,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 76,
+            "town": 3,
+            "sector": "tools",
+            "cash": 5.0044924549241045,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 813.8205225756269,
+            "cash": 1.451365962232634,
+            "days": 301,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1237.4457494404787,
+            "cash": 8.042834301276596,
+            "days": 301,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 617.2500275912513,
+            "cash": 2.5683247362311175,
+            "days": 301,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 929.2293756089255,
+            "cash": 2.1362019937493413,
+            "days": 301,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 40,
+        "units": 85,
+        "paid": 210.44000000000003
+      },
+      "urgentStore": 0,
+      "urgentFish": 0,
+      "residentDays": 37423,
+      "missed": 6,
+      "shortfall": 3.020013695727229,
+      "floorTownDays": 513,
+      "townDays": 1204,
+      "matches_observed_fields": {
+        "population": false,
+        "births": true,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 601,
+      "population": 185,
+      "births": 20,
+      "deaths": 0,
+      "food": 560.4811285776815,
+      "wood": 528.4865009456664,
+      "gifts": 4976,
+      "trades": 7288,
+      "treasury": 10.744714106915998,
+      "newcomers": 45,
+      "pantry": 624.496199130052,
+      "seller": 286.5915571463054,
+      "public": 260.8888923560986,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 125,
+        "railTiles": 0,
+        "directWater": 7383.100000000036,
+        "directElectric": 288,
+        "lessonSeats": 2823,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 0,
+            "arrived": 0
+          }
+        ],
+        "firms": [
+          {
+            "id": 9,
+            "town": 2,
+            "sector": "food",
+            "cash": 63.92533068840158,
+            "inventory": 50.161704324509316,
+            "profit": 2.91,
+            "shifts": 1
+          },
+          {
+            "id": 79,
+            "town": 1,
+            "sector": "food",
+            "cash": 94.67667653380214,
+            "inventory": 53.209703835786456,
+            "profit": 0.9031749302723329,
+            "shifts": 1
+          },
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 115.76737057062118,
+            "inventory": 70.12250571713095,
+            "profit": 12.62,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 116.60354230273528,
+            "inventory": 39.54429251181838,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 153,
+            "town": 1,
+            "sector": "food",
+            "cash": 119.34751039838982,
+            "inventory": 44.79141736672797,
+            "profit": 6.76,
+            "shifts": 0
+          },
+          {
+            "id": 158,
+            "town": 2,
+            "sector": "wood",
+            "cash": 0.0016007502480910483,
+            "inventory": 19.13145935877487,
+            "profit": -0.002401125372136573,
+            "shifts": 0
+          },
+          {
+            "id": 170,
+            "town": 4,
+            "sector": "food",
+            "cash": 1.121246987984844,
+            "inventory": 28.761933390332292,
+            "profit": -6.829338905435496,
+            "shifts": 3
+          },
+          {
+            "id": 171,
+            "town": 3,
+            "sector": "wood",
+            "cash": 2.4846729305979816,
+            "inventory": 4.832039256470589,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 172,
+            "town": 1,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 173,
+            "town": 4,
+            "sector": "wood",
+            "cash": 3.9646312668463617,
+            "inventory": 8.130820614622642,
+            "profit": -7.035368733153639,
+            "shifts": 3
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1551.5884293415334,
+            "cash": 2.837511021653395,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1180.3625215273862,
+            "cash": 3.8492,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 1104.9524191926132,
+            "cash": 2.3930124818849494,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1077.3651715772169,
+            "cash": 1.6649906033776527,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 85,
+        "units": 177,
+        "paid": 474.28000000000003
+      },
+      "urgentStore": 2,
+      "urgentFish": 0,
+      "residentDays": 85325,
+      "missed": 42,
+      "shortfall": 20.801241132034125,
+      "floorTownDays": 1354,
+      "townDays": 2404,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 901,
+      "population": 227,
+      "births": 32,
+      "deaths": 0,
+      "food": 890.2673411771423,
+      "wood": 585.4350133041476,
+      "gifts": 9103,
+      "trades": 10446,
+      "treasury": 13.945934054680595,
+      "newcomers": 75,
+      "pantry": 2373.616511986926,
+      "seller": 313.06796837188057,
+      "public": 161.59750509086183,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 186,
+        "railTiles": 0,
+        "directWater": 10499.7000000001,
+        "directElectric": 690,
+        "lessonSeats": 5749,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          }
+        ],
+        "firms": [
+          {
+            "id": 79,
+            "town": 1,
+            "sector": "food",
+            "cash": 34.22393350518898,
+            "inventory": 77.35352151049825,
+            "profit": -7.2085727635177905,
+            "shifts": 3
+          },
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 55.7922711582512,
+            "inventory": 56.05399648347114,
+            "profit": -0.009027851634130632,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 65.92895033924349,
+            "inventory": 48.1590791521101,
+            "profit": 8.88,
+            "shifts": 0
+          },
+          {
+            "id": 199,
+            "town": 4,
+            "sector": "wood",
+            "cash": 21.498491333363305,
+            "inventory": 15.741772251758874,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 221,
+            "town": 1,
+            "sector": "food",
+            "cash": 168.71522583275438,
+            "inventory": 4.76671288239681,
+            "profit": 24.09,
+            "shifts": 0
+          },
+          {
+            "id": 226,
+            "town": 2,
+            "sector": "food",
+            "cash": 37.37547192807363,
+            "inventory": 52.07027608407637,
+            "profit": 8.490797925337487,
+            "shifts": 1
+          },
+          {
+            "id": 230,
+            "town": 2,
+            "sector": "food",
+            "cash": 93.61967146613527,
+            "inventory": 74.66438225932787,
+            "profit": -5.185270305418721,
+            "shifts": 3
+          },
+          {
+            "id": 236,
+            "town": 3,
+            "sector": "wood",
+            "cash": 2.7755345286746804,
+            "inventory": 13.367326791111113,
+            "profit": -0.030369985530270635,
+            "shifts": 0
+          },
+          {
+            "id": 238,
+            "town": 1,
+            "sector": "tools",
+            "cash": 0.32965764616787624,
+            "inventory": 0,
+            "profit": -0.02131366179553514,
+            "shifts": 0
+          },
+          {
+            "id": 239,
+            "town": 2,
+            "sector": "wood",
+            "cash": 2.0354504479128854,
+            "inventory": 9.71678499092559,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 240,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 241,
+            "town": 3,
+            "sector": "tools",
+            "cash": 6.578595750313593,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 242,
+            "town": 4,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 2138.407031566733,
+            "cash": 6.728529437918301,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 2492.117111696084,
+            "cash": 4.4244361025571175,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2323.3319015543557,
+            "cash": 0.7929685142051777,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1918.0099713339473,
+            "cash": 2,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 127,
+        "units": 272,
+        "paid": 675.4700000000001
+      },
+      "urgentStore": 4,
+      "urgentFish": 0,
+      "residentDays": 147176,
+      "missed": 80,
+      "shortfall": 38.04772130926332,
+      "floorTownDays": 2399,
+      "townDays": 3604,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1201,
+      "population": 265,
+      "births": 49,
+      "deaths": 0,
+      "food": 775.1451108756547,
+      "wood": 588.9881590176805,
+      "gifts": 13213,
+      "trades": 13532,
+      "treasury": 20.100118266159527,
+      "newcomers": 96,
+      "pantry": 442.6052052639426,
+      "seller": 403.356277810556,
+      "public": 160.98716137933326,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 199,
+        "railTiles": 0,
+        "directWater": 13600.000000000227,
+        "directElectric": 690,
+        "lessonSeats": 10121,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 6,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 2,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          }
+        ],
+        "firms": [
+          {
+            "id": 79,
+            "town": 1,
+            "sector": "food",
+            "cash": 136.03003336239868,
+            "inventory": 93.23892613957995,
+            "profit": 1.120000000000001,
+            "shifts": 1
+          },
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 156.27729268291262,
+            "inventory": 72.74175435565542,
+            "profit": 14.149999999999999,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 70.40612000000002,
+            "inventory": 65.28274977316062,
+            "profit": -3.69388,
+            "shifts": 2
+          },
+          {
+            "id": 226,
+            "town": 2,
+            "sector": "food",
+            "cash": 74.34527894603657,
+            "inventory": 96.77481778237048,
+            "profit": -14.981184342105266,
+            "shifts": 5
+          },
+          {
+            "id": 294,
+            "town": 3,
+            "sector": "food",
+            "cash": 81.75320219547774,
+            "inventory": 75.3180297597895,
+            "profit": 16.9,
+            "shifts": 3
+          },
+          {
+            "id": 302,
+            "town": 4,
+            "sector": "wood",
+            "cash": 1.590074223031503,
+            "inventory": 24.48644999999999,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 307,
+            "town": 3,
+            "sector": "wood",
+            "cash": 5.051314775268941,
+            "inventory": 9.364043422015904,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 312,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 313,
+            "town": 3,
+            "sector": "tools",
+            "cash": 2.16,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 314,
+            "town": 2,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 315,
+            "town": 1,
+            "sector": "tools",
+            "cash": 5.619999999999999,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 316,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 317,
+            "town": 4,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1624.3876873652935,
+            "cash": 1.1625331020762444,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1529.9432903757788,
+            "cash": 1.2970147838665347,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2352.294084339351,
+            "cash": 15.644774065183512,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1431.2404918103557,
+            "cash": 1.995796315033236,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 155,
+        "units": 336,
+        "paid": 811.9799999999998
+      },
+      "urgentStore": 6,
+      "urgentFish": 1,
+      "residentDays": 219345,
+      "missed": 121,
+      "shortfall": 54.39219953889354,
+      "floorTownDays": 3428,
+      "townDays": 4804,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1501,
+      "population": 292,
+      "births": 70,
+      "deaths": 0,
+      "food": 819.9622790019109,
+      "wood": 680.4718490199631,
+      "gifts": 18398,
+      "trades": 16562,
+      "treasury": 16.41258040724668,
+      "newcomers": 102,
+      "pantry": 435.6011489603719,
+      "seller": 350.9006152539667,
+      "public": 195.73162146636346,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 204,
+        "railTiles": 0,
+        "directWater": 16648.000000000295,
+        "directElectric": 690,
+        "lessonSeats": 14891,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 6,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 7,
+            "arrived": 7
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 2,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 3,
+            "arrived": 2
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 228.1972767164975,
+            "inventory": 82.24182981807387,
+            "profit": -2.7088336907216495,
+            "shifts": 1
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 66.71673889495437,
+            "inventory": 83.00295728344751,
+            "profit": -3.0599999999999987,
+            "shifts": 3
+          },
+          {
+            "id": 226,
+            "town": 2,
+            "sector": "food",
+            "cash": 183.47603766105928,
+            "inventory": 68.48918900093538,
+            "profit": 9.567907532886801,
+            "shifts": 1
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 131.14708592063906,
+            "inventory": 83.36902179579198,
+            "profit": 9.959999999999999,
+            "shifts": 0
+          },
+          {
+            "id": 387,
+            "town": 1,
+            "sector": "food",
+            "cash": 31.992245875642677,
+            "inventory": 33.797617355717954,
+            "profit": -1.494233478297704,
+            "shifts": 2
+          },
+          {
+            "id": 398,
+            "town": 2,
+            "sector": "wood",
+            "cash": 10.964410630840604,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 399,
+            "town": 4,
+            "sector": "wood",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 400,
+            "town": 2,
+            "sector": "food",
+            "cash": 17.163908093520632,
+            "inventory": 0,
+            "profit": -0.029525326405878894,
+            "shifts": 0
+          },
+          {
+            "id": 401,
+            "town": 4,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1814.5132549516172,
+            "cash": 3.351247988491685,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1874.8931624769723,
+            "cash": 6.509562402282579,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2339.8884623473336,
+            "cash": 3.598072591047299,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1608.6720162355602,
+            "cash": 2.9536974254251174,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 199,
+        "units": 431,
+        "paid": 1076.59
+      },
+      "urgentStore": 7,
+      "urgentFish": 5,
+      "residentDays": 302866,
+      "missed": 255,
+      "shortfall": 112.53742574764122,
+      "floorTownDays": 4475,
+      "townDays": 6004,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1657,
+      "population": 308,
+      "births": 77,
+      "deaths": 0,
+      "food": 796.261526894536,
+      "wood": 615.8830998882879,
+      "gifts": 21549,
+      "trades": 18043,
+      "treasury": 6.860908890482308,
+      "newcomers": 111,
+      "pantry": 952.6125974005154,
+      "seller": 346.34014320157996,
+      "public": 524.400598095063,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 208,
+        "railTiles": 0,
+        "directWater": 18610.000000000153,
+        "directElectric": 690,
+        "lessonSeats": 18682,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 15,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 3,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 7,
+            "arrived": 7
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 3,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 215.7909314469276,
+            "inventory": 103.42217740175138,
+            "profit": 9.22,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 9.540614338950483,
+            "inventory": 71.88215728344747,
+            "profit": 5.554187620838414,
+            "shifts": 0
+          },
+          {
+            "id": 226,
+            "town": 2,
+            "sector": "food",
+            "cash": 35.082457741762425,
+            "inventory": 65.12578515085424,
+            "profit": -0.022036607454384335,
+            "shifts": 0
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 222.65152402364706,
+            "inventory": 66.95507233915629,
+            "profit": -2.7902173350017456,
+            "shifts": 2
+          },
+          {
+            "id": 387,
+            "town": 1,
+            "sector": "food",
+            "cash": 92.58263037840692,
+            "inventory": 38.954951026370594,
+            "profit": -0.02277299644902522,
+            "shifts": 0
+          },
+          {
+            "id": 402,
+            "town": 3,
+            "sector": "wood",
+            "cash": 3.629636904766633,
+            "inventory": 43.79268329159884,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 439,
+            "town": 2,
+            "sector": "wood",
+            "cash": 10.763767008726997,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 440,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 441,
+            "town": 1,
+            "sector": "tools",
+            "cash": 4.961282189572087,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 442,
+            "town": 4,
+            "sector": "wood",
+            "cash": 6.904966313893281,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1593.2791477825306,
+            "cash": 2.369767628233285,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1424.3487483818658,
+            "cash": 1.2340685462618324,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2394.02732440197,
+            "cash": 1.6803205542028996,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1497.6947212518714,
+            "cash": 1.5767521617842908,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 202,
+        "units": 438,
+        "paid": 1093.8
+      },
+      "urgentStore": 7,
+      "urgentFish": 7,
+      "residentDays": 349473,
+      "missed": 262,
+      "shortfall": 114.44196567279421,
+      "floorTownDays": 5097,
+      "townDays": 6628,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1723,
+      "population": 316,
+      "births": 79,
+      "deaths": 0,
+      "food": 808.8422757599817,
+      "wood": 674.0274528772408,
+      "gifts": 22668,
+      "trades": 18680,
+      "treasury": 17.848751647586074,
+      "newcomers": 117,
+      "pantry": 547.5067625148179,
+      "seller": 245.7275421436789,
+      "public": 540.7868537774676,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 208,
+        "railTiles": 0,
+        "directWater": 19271.000000000073,
+        "directElectric": 690,
+        "lessonSeats": 20051,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 7,
+            "arrived": 7
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 240.4095601897337,
+            "inventory": 70.8811369749532,
+            "profit": 9.03,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 16.82154871522735,
+            "inventory": 67.66475728344749,
+            "profit": 2.0736032143522207,
+            "shifts": 0
+          },
+          {
+            "id": 226,
+            "town": 2,
+            "sector": "food",
+            "cash": 146.74051956331934,
+            "inventory": 31.36741753219613,
+            "profit": 6.99,
+            "shifts": 0
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 216.34088098551456,
+            "inventory": 17.421006048962287,
+            "profit": -3.2949357570666242,
+            "shifts": 1
+          },
+          {
+            "id": 387,
+            "town": 1,
+            "sector": "food",
+            "cash": 103.32426347148078,
+            "inventory": 58.393224304119826,
+            "profit": 2.56790413419982,
+            "shifts": 1
+          },
+          {
+            "id": 455,
+            "town": 4,
+            "sector": "tools",
+            "cash": 5.347132105934021,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 456,
+            "town": 3,
+            "sector": "tools",
+            "cash": 1.2851152887454957,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 457,
+            "town": 1,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 458,
+            "town": 1,
+            "sector": "wood",
+            "cash": 10.996882506409168,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 459,
+            "town": 4,
+            "sector": "wood",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 460,
+            "town": 2,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1669.1074043199267,
+            "cash": 1.57583317972587,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1588.0733258686294,
+            "cash": 9.705734330250621,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2683.1299444991473,
+            "cash": 4.271966557743821,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1514.8291566285197,
+            "cash": 2.295217579865762,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 207,
+        "units": 450,
+        "paid": 1116.26
+      },
+      "urgentStore": 7,
+      "urgentFish": 7,
+      "residentDays": 370136,
+      "missed": 267,
+      "shortfall": 116.65015684895899,
+      "floorTownDays": 5359,
+      "townDays": 6892,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1753,
+      "population": 316,
+      "births": 79,
+      "deaths": 0,
+      "food": 707.0113454525789,
+      "wood": 790.4089491049634,
+      "gifts": 23189,
+      "trades": 18925,
+      "treasury": 14.717731484314955,
+      "newcomers": 117,
+      "pantry": 415.7910250036555,
+      "seller": 178.1665319065155,
+      "public": 477.5472186634065,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19542.500000000044,
+        "directElectric": 690,
+        "lessonSeats": 20242,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 7,
+            "arrived": 7
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 329.4206253596322,
+            "inventory": 115.54843766097216,
+            "profit": 8.01,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 116.5294536298096,
+            "inventory": 24.23231318198315,
+            "profit": 19.99146420131025,
+            "shifts": 0
+          },
+          {
+            "id": 226,
+            "town": 2,
+            "sector": "food",
+            "cash": 183.2339995633193,
+            "inventory": 0.3674175321961286,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 217.55349810038112,
+            "inventory": 6.778549321286935,
+            "profit": -5.046681792653061,
+            "shifts": 1
+          },
+          {
+            "id": 387,
+            "town": 1,
+            "sector": "food",
+            "cash": 212.86032186179932,
+            "inventory": 0.8095414785229593,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 7.202388461996608,
+            "inventory": 6.341289022577172,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 464,
+            "town": 1,
+            "sector": "food",
+            "cash": 10.681686512794737,
+            "inventory": 0,
+            "profit": -0.034794261144777204,
+            "shifts": 0
+          },
+          {
+            "id": 465,
+            "town": 1,
+            "sector": "tools",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 466,
+            "town": 4,
+            "sector": "wood",
+            "cash": 4.624542635014221,
+            "inventory": 3.263884320486816,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 467,
+            "town": 2,
+            "sector": "food",
+            "cash": 8.188701785145042,
+            "inventory": 30.430272731554155,
+            "profit": -0.0437719158431623,
+            "shifts": 0
+          },
+          {
+            "id": 468,
+            "town": 3,
+            "sector": "tools",
+            "cash": 8.06,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 469,
+            "town": 3,
+            "sector": "wood",
+            "cash": 6.839259137085644,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 470,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1546.5448894547073,
+            "cash": 0.21272975783008125,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1696.2874785988388,
+            "cash": 3.4000856788666476,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2598.9161455627636,
+            "cash": 2.3786145420824623,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1292.4796229163073,
+            "cash": 8.726301505535764,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 227,
+        "units": 486,
+        "paid": 1214.1999999999998
+      },
+      "urgentStore": 7,
+      "urgentFish": 11,
+      "residentDays": 379616,
+      "missed": 304,
+      "shortfall": 131.67854290417296,
+      "floorTownDays": 5474,
+      "townDays": 7012,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1765,
+      "population": 316,
+      "births": 79,
+      "deaths": 0,
+      "food": 650.5658290755199,
+      "wood": 809.1283065556968,
+      "gifts": 23369,
+      "trades": 19021,
+      "treasury": 12.17603415054709,
+      "newcomers": 117,
+      "pantry": 340.9608028322923,
+      "seller": 120.52928332437766,
+      "public": 464.85669267417325,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19592.000000000036,
+        "directElectric": 690,
+        "lessonSeats": 20287,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 346.615480710959,
+            "inventory": 78.78421909277563,
+            "profit": 13.958323351648353,
+            "shifts": 1
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 169.5552921614015,
+            "inventory": 13.686780070421285,
+            "profit": -1.6142770206896557,
+            "shifts": 2
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 223.33944142140902,
+            "inventory": 6.762554161629939,
+            "profit": -2.8180316734693873,
+            "shifts": 1
+          },
+          {
+            "id": 387,
+            "town": 1,
+            "sector": "food",
+            "cash": 212.86032186179932,
+            "inventory": 0.8095414785229593,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 8.390388461996608,
+            "inventory": 5.341289022577172,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 467,
+            "town": 2,
+            "sector": "food",
+            "cash": 52.33327431646088,
+            "inventory": 20.486188521027838,
+            "profit": -3.352910436993013,
+            "shifts": 1
+          },
+          {
+            "id": 468,
+            "town": 3,
+            "sector": "tools",
+            "cash": 16.11789628652148,
+            "inventory": 0,
+            "profit": -0.04281359488774976,
+            "shifts": 0
+          },
+          {
+            "id": 469,
+            "town": 3,
+            "sector": "wood",
+            "cash": 6.839259137085644,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 470,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1553.7386980730205,
+            "cash": 0.9891745312295541,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1732.3040862016728,
+            "cash": 4.936186112363311,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2408.596234876653,
+            "cash": 4.179202914194625,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1243.151872916606,
+            "cash": 2.0714705927596015,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 240,
+        "units": 509,
+        "paid": 1279.5299999999995
+      },
+      "urgentStore": 7,
+      "urgentFish": 11,
+      "residentDays": 383408,
+      "missed": 323,
+      "shortfall": 138.29426936150983,
+      "floorTownDays": 5522,
+      "townDays": 7060,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": true,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1783,
+      "population": 318,
+      "births": 81,
+      "deaths": 0,
+      "food": 421.9380578989802,
+      "wood": 815.834512910347,
+      "gifts": 23521,
+      "trades": 19163,
+      "treasury": 8.420597237472215,
+      "newcomers": 117,
+      "pantry": 157.73344588548576,
+      "seller": 38.08575060466836,
+      "public": 289.18241957748035,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19631.000000000033,
+        "directElectric": 690,
+        "lessonSeats": 20310,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 469.2104354610327,
+            "inventory": 3.784219092775629,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 196.84340978506447,
+            "inventory": 24.60952962923533,
+            "profit": 11.933604161260451,
+            "shifts": 1
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 227.732975525422,
+            "inventory": 0.611934638492837,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 10.220788461996609,
+            "inventory": 4.341289022577172,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 467,
+            "town": 2,
+            "sector": "food",
+            "cash": 106.86044192953693,
+            "inventory": 0.48618852102783805,
+            "profit": -0.06418645573017058,
+            "shifts": 0
+          },
+          {
+            "id": 471,
+            "town": 1,
+            "sector": "food",
+            "cash": 6.015300736940372,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 472,
+            "town": 2,
+            "sector": "food",
+            "cash": 120.27719228223108,
+            "inventory": 8.593878723136733,
+            "profit": 3.2365886314742287,
+            "shifts": 0
+          },
+          {
+            "id": 473,
+            "town": 3,
+            "sector": "food",
+            "cash": 15.114366350293801,
+            "inventory": 0,
+            "profit": -0.028419850398654543,
+            "shifts": 0
+          },
+          {
+            "id": 474,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 475,
+            "town": 3,
+            "sector": "wood",
+            "cash": 9.197541055080874,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 476,
+            "town": 1,
+            "sector": "tools",
+            "cash": 5.967873879659468,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1561.684635534676,
+            "cash": 1.7287032864701302,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1449.5178876176178,
+            "cash": 1.4236153049301556,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 1963.8805949831524,
+            "cash": 1.4303316629295044,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1279.3234724577844,
+            "cash": 3.837946983142425,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 251,
+        "units": 529,
+        "paid": 1338.7899999999993
+      },
+      "urgentStore": 7,
+      "urgentFish": 11,
+      "residentDays": 389109,
+      "missed": 429,
+      "shortfall": 181.5348375531313,
+      "floorTownDays": 5593,
+      "townDays": 7132,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1789,
+      "population": 318,
+      "births": 81,
+      "deaths": 0,
+      "food": 361.09650967781755,
+      "wood": 800.9668902440968,
+      "gifts": 23550,
+      "trades": 19201,
+      "treasury": 12.432376402975839,
+      "newcomers": 117,
+      "pantry": 80.60407523915808,
+      "seller": 20.51075021374204,
+      "public": 174.10117805485197,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19652.00000000003,
+        "directElectric": 690,
+        "lessonSeats": 20312,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 470.5489154610327,
+            "inventory": 2.784219092775629,
+            "profit": 3.38,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 208.8213798524139,
+            "inventory": 16.034529238309002,
+            "profit": 9.99,
+            "shifts": 0
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 227.732975525422,
+            "inventory": 0.611934638492837,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 15.597588461996606,
+            "inventory": 1.3412890225771719,
+            "profit": 1.86,
+            "shifts": 0
+          },
+          {
+            "id": 467,
+            "town": 2,
+            "sector": "food",
+            "cash": 100.9540090082585,
+            "inventory": 0.48618852102783805,
+            "profit": -0.034561937700861085,
+            "shifts": 0
+          },
+          {
+            "id": 472,
+            "town": 2,
+            "sector": "food",
+            "cash": 143.1442538231874,
+            "inventory": 0.5938787231367328,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 473,
+            "town": 3,
+            "sector": "food",
+            "cash": 10.355816724297165,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 474,
+            "town": 1,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 475,
+            "town": 3,
+            "sector": "wood",
+            "cash": 9.197541055080874,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 476,
+            "town": 1,
+            "sector": "tools",
+            "cash": 5.967873879659468,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 477,
+            "town": 3,
+            "sector": "food",
+            "cash": 26,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1478.0276519549207,
+            "cash": 1.7213978310805196,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1237.46681608905,
+            "cash": 0,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 1803.7883921170023,
+            "cash": 2.120665707673164,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1264.0542166792636,
+            "cash": 8.590312864222156,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 256,
+        "units": 535,
+        "paid": 1356.3399999999992
+      },
+      "urgentStore": 8,
+      "urgentFish": 11,
+      "residentDays": 391017,
+      "missed": 648,
+      "shortfall": 279.3256505914105,
+      "floorTownDays": 5614,
+      "townDays": 7156,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1795,
+      "population": 319,
+      "births": 82,
+      "deaths": 0,
+      "food": 337.1858206163337,
+      "wood": 794.4443902440967,
+      "gifts": 23581,
+      "trades": 19222,
+      "treasury": 4.975530538951142,
+      "newcomers": 117,
+      "pantry": 51.48401247399879,
+      "seller": 2.024561692714201,
+      "public": 164.6084335721062,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19661.00000000003,
+        "directElectric": 690,
+        "lessonSeats": 20315,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 473.22587546103273,
+            "inventory": 0.7842190927756292,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 218.62154131240976,
+            "inventory": 0.0345292383090019,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 380,
+            "town": 1,
+            "sector": "food",
+            "cash": 225.53297552542202,
+            "inventory": 0.611934638492837,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 17.251988461996607,
+            "inventory": 0.34128902257717186,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 472,
+            "town": 2,
+            "sector": "food",
+            "cash": 143.1442538231874,
+            "inventory": 0.5938787231367328,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 476,
+            "town": 1,
+            "sector": "tools",
+            "cash": 5.967873879659468,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 477,
+            "town": 3,
+            "sector": "food",
+            "cash": 19.88008356748696,
+            "inventory": 0,
+            "profit": -0.06721087355115386,
+            "shifts": 0
+          },
+          {
+            "id": 478,
+            "town": 4,
+            "sector": "food",
+            "cash": 23.929035863662612,
+            "inventory": 0,
+            "profit": -0.09482135629228426,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1470.215124530613,
+            "cash": 0.195356863932739,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1122.3437263710568,
+            "cash": 0,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 1676.9755210363019,
+            "cash": 0,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1259.4343046423655,
+            "cash": 4.780173675018403,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 257,
+        "units": 538,
+        "paid": 1364.8599999999992
+      },
+      "urgentStore": 9,
+      "urgentFish": 12,
+      "residentDays": 392928,
+      "missed": 1083,
+      "shortfall": 480.0427484633632,
+      "floorTownDays": 5634,
+      "townDays": 7180,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1801,
+      "population": 319,
+      "births": 82,
+      "deaths": 0,
+      "food": 609.0158293662438,
+      "wood": 785.7932339940967,
+      "gifts": 23613,
+      "trades": 19232,
+      "treasury": 8.738884679371788,
+      "newcomers": 117,
+      "pantry": 26.22617362699246,
+      "seller": 1.4673358391614642,
+      "public": 152.5223070084552,
+      "drought": 1,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19661.00000000003,
+        "directElectric": 690,
+        "lessonSeats": 20315,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 473.22587546103273,
+            "inventory": 0.7842190927756292,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 223.12805283216707,
+            "inventory": 0.08923802324910213,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 17.251988461996607,
+            "inventory": 0.34128902257717186,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 472,
+            "town": 2,
+            "sector": "food",
+            "cash": 143.1442538231874,
+            "inventory": 0.5938787231367328,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 477,
+            "town": 3,
+            "sector": "food",
+            "cash": 13.9801299938686,
+            "inventory": 0,
+            "profit": -0.0305503970687063,
+            "shifts": 0
+          },
+          {
+            "id": 478,
+            "town": 4,
+            "sector": "food",
+            "cash": 17.867857624718102,
+            "inventory": 0,
+            "profit": -0.05689281377537056,
+            "shifts": 0
+          },
+          {
+            "id": 479,
+            "town": 4,
+            "sector": "wood",
+            "cash": 10.683063005371057,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 480,
+            "town": 2,
+            "sector": "food",
+            "cash": 22.92833575001374,
+            "inventory": 0,
+            "profit": -0.08062887777350308,
+            "shifts": 0
+          },
+          {
+            "id": 481,
+            "town": 1,
+            "sector": "food",
+            "cash": 21.949513081100182,
+            "inventory": 0,
+            "profit": -0.08491302527410645,
+            "shifts": 0
+          },
+          {
+            "id": 482,
+            "town": 3,
+            "sector": "food",
+            "cash": 20.111023716306477,
+            "inventory": 0,
+            "profit": -0.0890173387743961,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1485.2782188612928,
+            "cash": 2.770916363932738,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1181.8048393716576,
+            "cash": 0,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 1721.7550279318975,
+            "cash": 0.6,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1297.2030036752017,
+            "cash": 5.36796831543905,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 257,
+        "units": 538,
+        "paid": 1364.8599999999992
+      },
+      "urgentStore": 9,
+      "urgentFish": 13,
+      "residentDays": 394842,
+      "missed": 1595,
+      "shortfall": 728.7118387953743,
+      "floorTownDays": 5657,
+      "townDays": 7204,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1807,
+      "population": 319,
+      "births": 82,
+      "deaths": 0,
+      "food": 990.3439562665878,
+      "wood": 785.3119589940967,
+      "gifts": 23686,
+      "trades": 19271,
+      "treasury": 7.71638585718926,
+      "newcomers": 117,
+      "pantry": 107.59838661701447,
+      "seller": 107.06278574637447,
+      "public": 80.18748932119442,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19697.00000000002,
+        "directElectric": 690,
+        "lessonSeats": 20392,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 422.8794864290857,
+            "inventory": 80.60808135580469,
+            "profit": -20.429037319058224,
+            "shifts": 5
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 221.2585892906568,
+            "inventory": 14.352072811622419,
+            "profit": -3.379885714285714,
+            "shifts": 2
+          },
+          {
+            "id": 461,
+            "town": 3,
+            "sector": "wood",
+            "cash": 17.251988461996607,
+            "inventory": 0.34128902257717186,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 478,
+            "town": 4,
+            "sector": "food",
+            "cash": 12.034250640875078,
+            "inventory": 0,
+            "profit": -0.01896427125845685,
+            "shifts": 0
+          },
+          {
+            "id": 479,
+            "town": 4,
+            "sector": "wood",
+            "cash": 10.683063005371057,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 480,
+            "town": 2,
+            "sector": "food",
+            "cash": 16.158704630442337,
+            "inventory": 12.102631578947367,
+            "profit": -0.8278748140326453,
+            "shifts": 2
+          },
+          {
+            "id": 481,
+            "town": 1,
+            "sector": "food",
+            "cash": 15.933913164839291,
+            "inventory": 0,
+            "profit": -0.05094781516446387,
+            "shifts": 0
+          },
+          {
+            "id": 482,
+            "town": 3,
+            "sector": "food",
+            "cash": 14.06875494080149,
+            "inventory": 0,
+            "profit": -0.055635836733997565,
+            "shifts": 0
+          },
+          {
+            "id": 483,
+            "town": 4,
+            "sector": "food",
+            "cash": 19.68527766167435,
+            "inventory": 0,
+            "profit": -0.0565347796202677,
+            "shifts": 0
+          },
+          {
+            "id": 484,
+            "town": 3,
+            "sector": "wood",
+            "cash": 6.149474108835306,
+            "inventory": 3.2193091058189633,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 485,
+            "town": 3,
+            "sector": "tools",
+            "cash": 5.0534419818069,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 486,
+            "town": 1,
+            "sector": "wood",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 487,
+            "town": 4,
+            "sector": "tools",
+            "cash": 7.851609673382704,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1573.72506080244,
+            "cash": 1.1149969202203194,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1313.8186647160906,
+            "cash": 0,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2273.2855410721227,
+            "cash": 2.838094422502791,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1329.804348364125,
+            "cash": 3.76329451446615,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 257,
+        "units": 538,
+        "paid": 1364.8599999999992
+      },
+      "urgentStore": 9,
+      "urgentFish": 14,
+      "residentDays": 396756,
+      "missed": 1598,
+      "shortfall": 729.4296654991523,
+      "floorTownDays": 5680,
+      "townDays": 7228,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1813,
+      "population": 319,
+      "births": 82,
+      "deaths": 0,
+      "food": 1007.521547864395,
+      "wood": 793.8545088279237,
+      "gifts": 23847,
+      "trades": 19333,
+      "treasury": 8.217766646197987,
+      "newcomers": 117,
+      "pantry": 187.9307573371139,
+      "seller": 229.09823225965152,
+      "public": 86.11776734497039,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19769.000000000004,
+        "directElectric": 690,
+        "lessonSeats": 20538,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 398.014819389244,
+            "inventory": 134.27546273070104,
+            "profit": 6.029999999999999,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 166.858599043205,
+            "inventory": 54.072663859599515,
+            "profit": 7.789999999999999,
+            "shifts": 2
+          },
+          {
+            "id": 479,
+            "town": 4,
+            "sector": "wood",
+            "cash": 10.683063005371057,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 480,
+            "town": 2,
+            "sector": "food",
+            "cash": 47.62785876726829,
+            "inventory": 14.314334736842099,
+            "profit": 2.667290711696517,
+            "shifts": 1
+          },
+          {
+            "id": 481,
+            "town": 1,
+            "sector": "food",
+            "cash": 14.566172532770274,
+            "inventory": 8.122787369795905,
+            "profit": -0.016982605054821288,
+            "shifts": 0
+          },
+          {
+            "id": 482,
+            "town": 3,
+            "sector": "food",
+            "cash": 7.303901938297017,
+            "inventory": 18.31298356271298,
+            "profit": 5.287745665306401,
+            "shifts": 0
+          },
+          {
+            "id": 483,
+            "town": 4,
+            "sector": "food",
+            "cash": 13.812394397185484,
+            "inventory": 0,
+            "profit": -0.03044180441091338,
+            "shifts": 0
+          },
+          {
+            "id": 484,
+            "town": 3,
+            "sector": "wood",
+            "cash": 6.149474108835306,
+            "inventory": 3.2193091058189633,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 485,
+            "town": 3,
+            "sector": "tools",
+            "cash": 5.0534419818069,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 486,
+            "town": 1,
+            "sector": "wood",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 487,
+            "town": 4,
+            "sector": "tools",
+            "cash": 7.851609673382704,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 488,
+            "town": 2,
+            "sector": "food",
+            "cash": 22.095937499999998,
+            "inventory": 0,
+            "profit": -0.0140625,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1634.9358472958402,
+            "cash": 0.5367161762275732,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1595.57509641154,
+            "cash": 2.3482937459308117,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 2622.1473135576143,
+            "cash": 2.1153838165448846,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1450.6423803990199,
+            "cash": 3.217372907494716,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 257,
+        "units": 538,
+        "paid": 1364.8599999999992
+      },
+      "urgentStore": 9,
+      "urgentFish": 15,
+      "residentDays": 398670,
+      "missed": 1599,
+      "shortfall": 730.0343102574155,
+      "floorTownDays": 5704,
+      "townDays": 7252,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1831,
+      "population": 319,
+      "births": 82,
+      "deaths": 0,
+      "food": 860.9879472786877,
+      "wood": 797.2757791192198,
+      "gifts": 24193,
+      "trades": 19502,
+      "treasury": 11.88201528571155,
+      "newcomers": 117,
+      "pantry": 354.14324695936244,
+      "seller": 317.39579090231797,
+      "public": 97.40465109299124,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 209,
+        "railTiles": 0,
+        "directWater": 19985.999999999967,
+        "directElectric": 690,
+        "lessonSeats": 21019,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 8,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 330.3675373470522,
+            "inventory": 10.289096232228317,
+            "profit": 8.66,
+            "shifts": 0
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 101.9102100666944,
+            "inventory": 94.17395739898129,
+            "profit": 8.350000000000001,
+            "shifts": 1
+          },
+          {
+            "id": 480,
+            "town": 2,
+            "sector": "food",
+            "cash": 45.74208805526854,
+            "inventory": 91.19706736842106,
+            "profit": -2.75511293859649,
+            "shifts": 3
+          },
+          {
+            "id": 481,
+            "town": 1,
+            "sector": "food",
+            "cash": 13.006138341946274,
+            "inventory": 40.80501896143612,
+            "profit": -2.8138321764705885,
+            "shifts": 1
+          },
+          {
+            "id": 482,
+            "town": 3,
+            "sector": "food",
+            "cash": 20.36763049626643,
+            "inventory": 68.25161582783944,
+            "profit": -0.0028125,
+            "shifts": 0
+          },
+          {
+            "id": 489,
+            "town": 2,
+            "sector": "wood",
+            "cash": 6.128868350877193,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 490,
+            "town": 4,
+            "sector": "wood",
+            "cash": 1.7937927018943167,
+            "inventory": 13.088180279162515,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 491,
+            "town": 1,
+            "sector": "food",
+            "cash": 24,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 492,
+            "town": 3,
+            "sector": "food",
+            "cash": 19.20441411764706,
+            "inventory": 12.679035113411757,
+            "profit": -4.795585882352942,
+            "shifts": 2
+          },
+          {
+            "id": 493,
+            "town": 3,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 494,
+            "town": 3,
+            "sector": "tools",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 495,
+            "town": 4,
+            "sector": "tools",
+            "cash": 11,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1709.8949887972874,
+            "cash": 0.8717867820836668,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 2158.595330899118,
+            "cash": 1.5220901412641814,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 3336.4246477308657,
+            "cash": 2.0561195257078664,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1881.689628064306,
+            "cash": 7.4320188366558355,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 257,
+        "units": 538,
+        "paid": 1364.8599999999992
+      },
+      "urgentStore": 9,
+      "urgentFish": 16,
+      "residentDays": 404412,
+      "missed": 1601,
+      "shortfall": 730.3422831549863,
+      "floorTownDays": 5775,
+      "townDays": 7324,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    },
+    {
+      "day": 1891,
+      "population": 329,
+      "births": 89,
+      "deaths": 0,
+      "food": 857.0740893354007,
+      "wood": 757.4841864402217,
+      "gifts": 25357,
+      "trades": 20234,
+      "treasury": 12.103599980723263,
+      "newcomers": 120,
+      "pantry": 447.2167225046489,
+      "seller": 483.56102519454396,
+      "public": 209.2480488704,
+      "drought": 0,
+      "causes": {},
+      "economyAudit": {
+        "knowledge": 210,
+        "railTiles": 0,
+        "directWater": 20750.999999999854,
+        "directElectric": 690,
+        "lessonSeats": 22736,
+        "stations": [
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 4,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "coach",
+            "town": 2,
+            "boarded": 1,
+            "arrived": 1
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 6,
+            "arrived": 6
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 16,
+            "arrived": 10
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 5,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 1,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 4,
+            "boarded": 9,
+            "arrived": 8
+          },
+          {
+            "mode": "bus",
+            "town": 1,
+            "boarded": 4,
+            "arrived": 4
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 4,
+            "arrived": 3
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 3,
+            "arrived": 2
+          },
+          {
+            "mode": "bus",
+            "town": 2,
+            "boarded": 0,
+            "arrived": 0
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 6,
+            "arrived": 5
+          },
+          {
+            "mode": "bus",
+            "town": 3,
+            "boarded": 5,
+            "arrived": 4
+          }
+        ],
+        "firms": [
+          {
+            "id": 91,
+            "town": 3,
+            "sector": "food",
+            "cash": 231.18103780573665,
+            "inventory": 95.73466334602165,
+            "profit": 15.006834445752734,
+            "shifts": 1
+          },
+          {
+            "id": 93,
+            "town": 4,
+            "sector": "food",
+            "cash": 22.620991514677424,
+            "inventory": 57.7435697618925,
+            "profit": 0.990040583690134,
+            "shifts": 1
+          },
+          {
+            "id": 480,
+            "town": 2,
+            "sector": "food",
+            "cash": 2.2,
+            "inventory": 72.6384525216935,
+            "profit": 4.810393191099659,
+            "shifts": 0
+          },
+          {
+            "id": 481,
+            "town": 1,
+            "sector": "food",
+            "cash": 12.511574246526111,
+            "inventory": 64.35115784383143,
+            "profit": -4.470620219199264,
+            "shifts": 4
+          },
+          {
+            "id": 482,
+            "town": 3,
+            "sector": "food",
+            "cash": 114.30193244517783,
+            "inventory": 111.26655684922116,
+            "profit": 9.21,
+            "shifts": 0
+          },
+          {
+            "id": 491,
+            "town": 1,
+            "sector": "food",
+            "cash": 139.64646703498354,
+            "inventory": 81.8266248718837,
+            "profit": 1.0212356121686526,
+            "shifts": 3
+          },
+          {
+            "id": 498,
+            "town": 2,
+            "sector": "wood",
+            "cash": 10.359119075170687,
+            "inventory": 21.33544026696681,
+            "profit": -7.290104025119791,
+            "shifts": 3
+          },
+          {
+            "id": 501,
+            "town": 3,
+            "sector": "tools",
+            "cash": 0.16613978054166895,
+            "inventory": 0,
+            "profit": -0.029274572094030622,
+            "shifts": 0
+          },
+          {
+            "id": 502,
+            "town": 4,
+            "sector": "wood",
+            "cash": 3.652637243768182,
+            "inventory": 25.11425602193419,
+            "profit": -4.82578658587996,
+            "shifts": 2
+          },
+          {
+            "id": 505,
+            "town": 1,
+            "sector": "tools",
+            "cash": 0.0004426396244080319,
+            "inventory": 0,
+            "profit": -0.0006639594366120479,
+            "shifts": 0
+          },
+          {
+            "id": 506,
+            "town": 3,
+            "sector": "wood",
+            "cash": 10.138191957614454,
+            "inventory": 0.9082345588371155,
+            "profit": 0,
+            "shifts": 0
+          },
+          {
+            "id": 507,
+            "town": 4,
+            "sector": "tools",
+            "cash": 19.123528698989723,
+            "inventory": 0,
+            "profit": 7.7804366672199325,
+            "shifts": 0
+          },
+          {
+            "id": 508,
+            "town": 3,
+            "sector": "wood",
+            "cash": 9,
+            "inventory": 0,
+            "profit": 0,
+            "shifts": 0
+          }
+        ],
+        "towns": [
+          {
+            "id": 1,
+            "gdp30": 1977.8388281321218,
+            "cash": 1.651832743361202,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 2,
+            "gdp30": 1868.5547933430723,
+            "cash": 1.8613785182531313,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 3,
+            "gdp30": 3160.5151852911276,
+            "cash": 4.732233418983791,
+            "days": 360,
+            "industrial": {}
+          },
+          {
+            "id": 4,
+            "gdp30": 1702.331588339517,
+            "cash": 3.85815530012514,
+            "days": 360,
+            "industrial": {}
+          }
+        ]
+      },
+      "preorders": {
+        "orders": 257,
+        "units": 538,
+        "paid": 1364.8599999999992
+      },
+      "urgentStore": 10,
+      "urgentFish": 16,
+      "residentDays": 423857,
+      "missed": 1605,
+      "shortfall": 732.6122734330679,
+      "floorTownDays": 5991,
+      "townDays": 7564,
+      "matches_observed_fields": {
+        "population": false,
+        "births": false,
+        "deaths": false,
+        "food": false,
+        "wood": false,
+        "gifts": false,
+        "trades": false
+      }
+    }
+  ],
+  "errors": [],
+  "source_files": {
+    "index.html": "e007afabd67e6b059a7bb331e442bb910dcf76c4f082afa2b9b516f30d271871",
+    "civilization.js": "3638f7d8f4b55106e5d3578762505da380ee575700242880eaad069d4795c055",
+    "society.js": "1944287c0122e16078c40f1da1ea468648f5662bf3dbf9ec5b4174e466f6b34a",
+    "civilClock169.js": "411d7492aa88046d041d3c17d9f9acff0555164989bf69e6c537af08737e19c2",
+    "hazards169.js": "85e24294962a0e8f07fa81d141cbe7368e1538116ef28ef9ac79f530e29d0d4f",
+    "weatherVisual169.js": "c4289494351100b36219439335c7e03b8eec21dfb8772c102eda7af660689c49",
+    "warVisual169.js": "4b64b40d4047785a9c4430c8c87c5b60b563c049a613b2e7c3fef8e56798015d",
+    "fencedPasture170.js": "b49886b6fb6a4fe2e25b2a9cc93f67379de1e659e1b902e7028eb346839088a3",
+    "meatMarket170.js": "bff5bed5fe7d4e5f8dc7374d36f88ef855aa05c581d134aaac8772d8d2770a0b",
+    "householdGoods170.js": "ac32e7dfa46362668cf97df67a00604d367902698a2473e84a5fdb9ab3de840e",
+    "armyRoles169.js": "8491c9655e840d00da7de48eb218183132b94d147ac155129400960480a0ac11",
+    "institutions.js": "5f444c9438f3a40253dead7e2c4af83b0b013c0a299fe918efd77712b113e26f",
+    "physics.js": "dcbda890f3f8ca84a203ad58172dde2326c24124998555e89954509a5e28eeb5",
+    "transport.js": "99a7368232481bf59a80de1061e881d65b6adb1a0a6d5e3351e3d1a45c7f65cf",
+    "eras.js": "b7500f68e6267b0c8977627c3cbc3cbcb5d1450c2648f5c4a26d3697b43086fd",
+    "album.js": "d9934a8b053098e0b4df5587df05cf6f6bdb89809e091ec05d592b709730e95f",
+    "atlas.js": "d9c5e331ffe0f34e138a0225b8cfb8465b45c62c91b57970449a176f8740ea80",
+    "three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+    "world3d.js": "3ce854a0c6303beba3c8c48987a9167177adf2d128b013cd2522b0dbd38720eb",
+    "storage.js": "a1e8f0b5abec0d8dcd8f08a3c284a34aa29acfe6a296ccd2f7dbbfef14fc461b",
+    "screen.js": "0b79eb480610984839d1e7951504f4bc46ccf5ebae0ab39326dfca6096ebce16",
+    "valleyLife.js": "1e1103858adb888149370353e5ff96ad5332b3366890f7e57f8274d7fdcb907f",
+    "lifeEconomy148.js": "d9d434da9508d922c600c9c505c3f96f7f51a48102707be6251ca37ebaf782d0",
+    "farmland.js": "2a6d142063e281a8e1c528fb44380b5d0d05d3831b96e98e35a7fa8f318329c5",
+    "cropResearch20.js": "183e90696795d18ceb974029bc4369029035a4fc361d88f4ac27a9b8e05d3f3b",
+    "soilCycle21.js": "ffa8a23437ddf797f6fc45322d2a6aaa383421c75d7a9640c6450b41d9d9c6c9",
+    "civilPowerSupply22.js": "17f08ba917a79b4f1b8c2f9373c407f4b7ef19397f9eddca99a73d949bff83dc",
+    "farmInputs22.js": "1ed424f9bbc66ffc6beb8010f16ea950f2233a865b2abf1f768cfef87ed942d6",
+    "associations.js": "2e745b6baa89348cc0e5f62af95ca23e2ef0a4d8578197172195327db3d55348",
+    "observerWorld.js": "7d61a6cf740b047332521d7b23bda14670c7958b71d43cf5a6eb729f23394c71",
+    "ecologyWorld.js": "086d3efdec44575d423de52b2ac2dc0607832a39e66bd8ed4b2d0e083a604b10",
+    "lineageWorld.js": "e01d7703793c88abe1470ac269d4ac6cd07223d0522257977c33ced4fc469694",
+    "crossKin24.js": "ccee4633825e9ddf42b8a2bdcefd86a87d88924dc0959b5eec14f26a833d7fbf",
+    "crossHousehold24.js": "f837610b801d3654b6cff0ff62ac0b61a66cbc3a5c22b9c258628ef9208cae0e",
+    "homeRoom26.js": "95d7f1f6f484377381fc18e2adf9c7f38c67c9494d6450f880cd944c9888578f",
+    "residency26.js": "2a2e40ad30c1a07d4bc6447829689eef1649dfb766b83038149561f20f225dee",
+    "externalMigration27.js": "9a07ee0bbe3e302754b3d9b379323ad03a21ebdf79305107e4d815d68b67572c",
+    "continuity28.js": "6da390d946d36cf52bf139d01a372d86e35f0039b35d72620a3c40a1eb54816b",
+    "evolution14.js": "b2af076dc06878f3adf434b84771afe1b44d50deeae16e0848475cf97d046b8c",
+    "history14.js": "4374ae0924a4d36592e432a468b9f820b00de00745a276a407f30dd04f334887",
+    "recovery141.js": "2a133057a6effff8e2b672114b8b659e28de91a877852e945f82a2dfbd3bd7e5",
+    "fiscal161.js": "37d252ae221822a7d53e4fc1c52fac6cf2ae2d64426e2e6c0c4d977338855e84",
+    "freight142.js": "8cb6d622b89e30a7c62559d9ed98425c1289d3f7738e31075147f2bce7132e2b",
+    "industry15.js": "536d741e44c4a9b199c0e1b873c495ff02d4d43964aafa928ece0bb42ca34ee5",
+    "supply15.js": "615f8e26365d10fc6aa16f9b14aec3bf846d0cf5f7807e0664ea69bf0b401204",
+    "economy15.js": "0967b5c60f1d10f813cbd3bff50a778e79ab273dd1e91e773e21d875551d44e6",
+    "industryDesk15.js": "7a0fb5cd78a7c3236f77732b00abd9b6167409e79e928754df1bb75c33c544a2",
+    "polityPressure25.js": "81239a3e06c13e2415ccd0d086dc813cf598ef98f3253a5816cce0728bf1e014",
+    "governanceWorld.js": "bb96f10da6aa1120750de2f35a180e83f05b755ba11284182970de6b262e4402",
+    "commonsWorld.js": "b4493ce8b4f557f81c2bfa31ba6b099428727e7d6e6706e9587e00c1032f4d63",
+    "tenancyWorld.js": "341afa8ce3ae8a6f92fe8ec67970ade4d186acccdbdc20227b2238537e360c1e",
+    "adoptionWorld.js": "4f3f64d2f032d58208d8554c560506942cd17da7f8f21158b6d0f787f3871974",
+    "trafficCapacity.js": "0be4f3353cdb3af24445bbce7da5bfc86dc26e8096abfd87871741356946a7d6",
+    "commuteDemand.js": "40eb6b9553bf28b297b053b7ea6d7968607810d1a61f3fbb07fd04943940d4f6",
+    "educationProgress145.js": "6e3f024ac1bb469d72ff8bc094e4acf77a4d69a1ec6b54ee2aaf87d85627a117",
+    "academyProjects164.js": "28c9cea8bbcb86ad8c7c6a27ceb34c03f100ac34677f86b8e84e136789f0c9d8",
+    "educationExam166.js": "2b6b7b8049dcfaf8fbaa5068c25646c5276812897b11f42bd6ec3fe618aece42",
+    "talentMobility145.js": "f33c91ee805c99d72a9f4c15ed174d8f45b65b55d946deec395081bd49db77cf",
+    "roadWorks.js": "36c1bdd8dfef32fe2ebf05cda7608e4e2dc55920fe52a4e6a41fef0eefff1a34",
+    "urbanLand.js": "70016bbf39dd99e1b9b59b74f9d51424c5e156fa3eb5a5f9f087950b8bb81a60",
+    "urbanServices.js": "dd3edeb2797e559bf8a432cca02723ffe8cfdd7c89f8193448501bac0c1ab7c3",
+    "culturalLegacy.js": "14e539206b58b114d6464da10b886a249c0d3e76989fa50ba0c36d5d3e7bd358",
+    "cultureLife148.js": "4e6efb89b8165002bf9d848be5b51d957fd590fad5a64c77d6b237bfea36e596",
+    "trafficView.js": "761ba012cd619136b16e31dd1cc50b9d339e388141fe1c4f61feda6b779dd1f9",
+    "urbanEconomy9.js": "814e339d7686db00ca43aba20a8bede2f942ef800f8d3a0faa44a7eacf883456",
+    "leisureEconomy13.js": "6d92b8f99ca4c002409835fc7ed2b847415231cca6d92e7c4fe0ea011cf14d5c",
+    "recreation29.js": "5ebcf74da3680b3799d4b5bdd524be602c6eaaf9e1e143d0b5b014d6c3b0be5c",
+    "cinemaEconomy149.js": "f88cb124c041e766d050b4793177efbe3af5d5ba65205b975cf97d58675cf25d",
+    "cityPlanning9.js": "6a9714b620d2693f35fec7d49b50a72e6be9805a155f7926dc7f2458e2c2ecef",
+    "cityDesk9.js": "16b28c99a06fb8e6166375d52df37d37e5daf9c9c2bf61147e656fdf2901b538",
+    "roadNetwork10.js": "ce749e0aa4c35614084f0d3b334127095e0a7346ebd1fbd10635bd099c4b2c1e",
+    "publicTransit10.js": "29946b474c8f9252aa025d0ec50aa9fce56ea1266833ced99bb96e5f5cab7719",
+    "urbanUtilities10.js": "64f9cb0e2539b83a8c98f181c0a28a4b4e6a135bb972c77bf7a19c3cb98071ac",
+    "cityAtlas10.js": "a7194783e3d3272719dcd5e775ca619960a542958cf25d1642f0998950fac607",
+    "origins11.js": "c25dea52e125429c9eea032e957f23cdd284a134ddba5fe87a5aeeaeab7edf2b",
+    "traditions11.js": "fb706364177136832e0b6c0b4c1a0fbcaaf4f51e86e1474028f175faff461fd5",
+    "commonwealth11.js": "25793b52b58722fee840ba6b86f6fc25e88e9c0ca56eddfd744da78a09af421d",
+    "stateGovernance23.js": "4c0355290d69d7aa328f691e024603753a5fe06650bcd95ec44640a7fec973bf",
+    "stateServices23.js": "05a47069336b0e310e75e55ba4a1c25d761d42b83831e8e24dc000baa271d212",
+    "voluntaryAccession25.js": "90fe4f01f580560c9dea9d5294f22c99d666f9f56eb367d34db46dc1f8ea2728",
+    "polityContinuity24.js": "a3b9a3298c3e3ee597c714da8c42010be1a7c8c9cf15634752530ec9f3674ee5",
+    "politicalAccession25.js": "094fcda76a10fb736e98841ad5527791ad82da5b675cefe8cc5991408f46df91",
+    "provinceAdministration25.js": "eb3a19c5da57d19970b20fa744f5449592be8f421313279015442e94c02f64e7",
+    "chronicle11.js": "d6c8eabffbaab7e3cfab25a881980f58552c8080bcf38c845f597b21aa215350",
+    "agency12.js": "1ee6e11faa6a9aa5e44abb541feff68f5c13e3784826a259051de1451853c924",
+    "materials12.js": "3926029a5922956ec36b4a1c483a2dfd8d5f06c902ed8eba6fd942532e0ef540",
+    "streets12.js": "4042db73ebca812ba6ddb3c84e05ae7515f3b1325b27c53b39da075fb57e02e6",
+    "digitalServices146.js": "17e05bccc55afce40e6604268bd35e8c79a374027b7ece9efbd4eb1251258b6e",
+    "internet148.js": "78a83e3acc30aeec359c56a741c08a24b9c2d2a0960416ee30645de32106c0e3",
+    "worldDesk12.js": "44f7f7b6598ffff618daa734f95da4b8a9fe28a38dad3de0babe6ce5d4c81c83",
+    "supply163.js": "12761506678420de127ac4ef9a63c024b5245ff0b10786c7e0c01bb64ecd8684",
+    "recovery162.js": "f9205005334535e727f28eb6f10726e7e3ce18bfc91fb5a9a683695591ab60ae",
+    "metropolis17.js": "25a68cf6b02e4072c8c638271cd1c678c05b7e4297594c87e046703d90c4aa64",
+    "development16.js": "a5a6151b65ae36a4efe88bee9d35f1bcd07e66a7ab96cab0daeda02b0bc6a9f1",
+    "industry16.js": "0da0e49faa45775aeb4b738869574008fe97b32aac3dc7bb5be85eb6a12d21c9",
+    "commerce16.js": "e3a9b54e2a0c1dd939f2c0b92c55376ff983a3d8932f1f69494c575d4a37f71d",
+    "networks16.js": "6ccf9a045d54cd25fa982b071299577f84020837b139533284a58d9923c1acb8",
+    "dashboard16.js": "267af41e193ee468e1c5dfddf2947b65ef0289edf61bcb0fcdb8e0e6535e0bb6",
+    "runtime16.js": "24a6b712b63bbeceadd569b3bf43637f53866167ab081e3c1edf97ccd4af300c",
+    "facilities16.js": "7191c51bf6108bfc0ee0aca2214f9a60586a57b56fb2a8b9272987a6aaec375f",
+    "services16.js": "2d78d5623f4e07ff1ea60515cac704a908537f59b23acc80218fe8b37cfd7d16",
+    "operations16.js": "1db9d7161c5d380eecbd768717e7dfdd0e5940a6e5f2114cbfa3149906e70b7f",
+    "serviceArt16.js": "ee473e41b109cd0ce3469e939ea11b880970ce1c96f77728b922ff55745d558f",
+    "districtArt16.js": "a79e537532057e53afda5f887f15c2a1fe1a866514583a0aff1499bc18713425",
+    "gridDistrict16.js": "62c6cf9423211878705531517b65933063319f0c5603ffdc5532d4b8129c8be8",
+    "facilityDesk16.js": "419c783ed27ae7eb67f39cb90735eba6c5ea2ec87f1e3b610f48977d9e25b66e"
+  }
+}

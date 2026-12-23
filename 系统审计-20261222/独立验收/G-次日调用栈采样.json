@@ -1,0 +1,1259 @@
+{
+  "bundle": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "scope": "800人192×128同一人工新局连续4天；按真正day内含render取得V8样本。仅诊断，不碰自然进程。",
+  "days": [
+    {
+      "day": 1,
+      "ms": 198.89999997615814,
+      "rng": 3622326934,
+      "pop": 800,
+      "tribes": 21,
+      "buildings": 100,
+      "samples": 492,
+      "sampledInsideStepMs": 193.96,
+      "availableMiB": 2403,
+      "bands": [
+        [
+          "residentPhase182",
+          100.794
+        ],
+        [
+          "finishDay",
+          64.463
+        ],
+        [
+          "beginDay",
+          22.518
+        ],
+        [
+          "other-step",
+          4.565
+        ],
+        [
+          "finishResidentTurn182",
+          1.615
+        ]
+      ],
+      "exclusive": [
+        [
+          "act@inline:702",
+          15.057
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          8.691
+        ],
+        [
+          "transportLocalReachable@transport.js:472",
+          6.854
+        ],
+        [
+          "consider12@agency12.js:48",
+          5.238
+        ],
+        [
+          "(匿名)@civilization.js:746",
+          5.074
+        ],
+        [
+          "beginDay@inline:857",
+          5.012
+        ],
+        [
+          "perform@origins11.js:215",
+          4.908
+        ],
+        [
+          "domestic164@provinceAdministration25.js:193",
+          4.861
+        ],
+        [
+          "step@inline:901",
+          4.565
+        ],
+        [
+          "aim12@agency12.js:24",
+          4.399
+        ],
+        [
+          "neighbors14@evolution14.js:19",
+          4.341
+        ],
+        [
+          "updateTerritory@civilization.js:742",
+          4.242
+        ],
+        [
+          "residentPhase182@inline:876",
+          3.83
+        ],
+        [
+          "(匿名)@origins11.js:213",
+          3.345
+        ],
+        [
+          "nearestPartner@inline:1135",
+          2.819
+        ],
+        [
+          "relation@inline:642",
+          2.775
+        ],
+        [
+          "cellAt@inline:562",
+          2.752
+        ],
+        [
+          "kinCare11@origins11.js:133",
+          2.75
+        ]
+      ],
+      "inclusive": [
+        [
+          "(匿名)@inline:1",
+          193.955
+        ],
+        [
+          "evaluate@inline:373",
+          193.955
+        ],
+        [
+          "(root)@inline:0",
+          193.955
+        ],
+        [
+          "step@inline:901",
+          193.955
+        ],
+        [
+          "residentPhase182@inline:876",
+          100.794
+        ],
+        [
+          "act@inline:702",
+          96.213
+        ],
+        [
+          "finishDay@inline:974",
+          64.463
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          36.637
+        ],
+        [
+          "beginDay@inline:857",
+          22.518
+        ],
+        [
+          "consider12@agency12.js:48",
+          15.585
+        ],
+        [
+          "beginFarms@valleyLife.js:310",
+          12.796
+        ],
+        [
+          "window.beginFarms@inline:1562",
+          12.796
+        ],
+        [
+          "updateTerritory@civilization.js:742",
+          9.316
+        ],
+        [
+          "spontaneousTribes@civilization.js:372",
+          8.845
+        ],
+        [
+          "kinCare11@origins11.js:133",
+          8.818
+        ],
+        [
+          "settleSociety@society.js:652",
+          8.439
+        ],
+        [
+          "perform@origins11.js:215",
+          7.676
+        ],
+        [
+          "utilities@physics.js:268",
+          7.558
+        ],
+        [
+          "transportLocalReachable@transport.js:472",
+          7.391
+        ],
+        [
+          "domestic164@provinceAdministration25.js:193",
+          7.002
+        ],
+        [
+          "finishNeeds14@inline:818",
+          6.109
+        ],
+        [
+          "farmPlotPlanting170@farmland.js:524",
+          5.651
+        ],
+        [
+          "nearestPartner@inline:1135",
+          5.532
+        ],
+        [
+          "v10DistrictObserve@cityAtlas10.js:18",
+          5.502
+        ],
+        [
+          "aim12@agency12.js:24",
+          5.486
+        ],
+        [
+          "(匿名)@civilization.js:746",
+          5.074
+        ],
+        [
+          "farmClaimCropLand@farmland.js:814",
+          4.503
+        ],
+        [
+          "neighbors14@evolution14.js:19",
+          4.341
+        ],
+        [
+          "relation@inline:642",
+          3.861
+        ],
+        [
+          "evolve14@evolution14.js:520",
+          3.85
+        ]
+      ],
+      "stacks": [
+        [
+          "act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          15.057
+        ],
+        [
+          "dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          8.691
+        ],
+        [
+          "consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          5.238
+        ],
+        [
+          "(匿名)@civilization.js:746 < updateTerritory@civilization.js:742 < dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          5.074
+        ],
+        [
+          "beginDay@inline:857 < step@inline:901",
+          5.012
+        ],
+        [
+          "perform@origins11.js:215 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.908
+        ],
+        [
+          "domestic164@provinceAdministration25.js:193 < utilities@physics.js:268 < settleSociety@society.js:652 < finishDay@inline:974 < step@inline:901",
+          4.861
+        ],
+        [
+          "step@inline:901",
+          4.565
+        ],
+        [
+          "aim12@agency12.js:24 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.399
+        ],
+        [
+          "updateTerritory@civilization.js:742 < dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          4.242
+        ],
+        [
+          "residentPhase182@inline:876 < step@inline:901",
+          3.83
+        ],
+        [
+          "(匿名)@origins11.js:213 < gatherCouncil11@origins11.js:211 < kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.345
+        ],
+        [
+          "nearestPartner@inline:1135 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.819
+        ],
+        [
+          "kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.75
+        ],
+        [
+          "neighbors14@evolution14.js:19 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.714
+        ],
+        [
+          "pantry12@agency12.js:98 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.7
+        ],
+        [
+          "transportLocalReachable@transport.js:472 < beginFarms@valleyLife.js:310 < window.beginFarms@inline:1562 < beginDay@inline:857 < step@inline:901",
+          2.633
+        ],
+        [
+          "transportLocalReachable@transport.js:472 < farmClaimCropLand@farmland.js:814 < farmPlotPlanting170@farmland.js:524 < beginFarms@valleyLife.js:310 < window.beginFarms@inline:1562 < beginDay@inline:857 < step@inline:901",
+          2.583
+        ],
+        [
+          "finishNeeds14@inline:818 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.312
+        ],
+        [
+          "rememberChoice@society.js:647 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.262
+        ]
+      ]
+    },
+    {
+      "day": 2,
+      "ms": 298.60000002384186,
+      "rng": 1778185403,
+      "pop": 800,
+      "tribes": 30,
+      "buildings": 100,
+      "samples": 756,
+      "sampledInsideStepMs": 294.26,
+      "availableMiB": 2360,
+      "bands": [
+        [
+          "residentPhase182",
+          203.645
+        ],
+        [
+          "finishDay",
+          50.77
+        ],
+        [
+          "beginDay",
+          37.577
+        ],
+        [
+          "finishResidentTurn182",
+          2.272
+        ]
+      ],
+      "exclusive": [
+        [
+          "act@inline:702",
+          22.702
+        ],
+        [
+          "climate11@origins11.js:18",
+          16.79
+        ],
+        [
+          "neighbors14@evolution14.js:19",
+          8.628
+        ],
+        [
+          "transportLocalReachable@transport.js:472",
+          6.838
+        ],
+        [
+          "updateTerritory@civilization.js:742",
+          6.607
+        ],
+        [
+          "consider12@agency12.js:48",
+          6.512
+        ],
+        [
+          "aim12@agency12.js:24",
+          6.42
+        ],
+        [
+          "tribeOf@civilization.js:60",
+          5.93
+        ],
+        [
+          "(匿名)@civilization.js:746",
+          5.564
+        ],
+        [
+          "findWalkPath163@transport.js:343",
+          4.794
+        ],
+        [
+          "relation@inline:642",
+          4.372
+        ],
+        [
+          "dist@inline:629",
+          4.231
+        ],
+        [
+          "(匿名)@physics.js:117",
+          3.464
+        ],
+        [
+          "localCouncil@valleyLife.js:95",
+          3.107
+        ],
+        [
+          "shellChoice12@materials12.js:45",
+          2.935
+        ],
+        [
+          "spaceBase@civilization.js:141",
+          2.93
+        ],
+        [
+          "apprentice11@traditions11.js:30",
+          2.894
+        ],
+        [
+          "campaignAssignment@civilization.js:1667",
+          2.741
+        ]
+      ],
+      "inclusive": [
+        [
+          "(匿名)@inline:1",
+          294.264
+        ],
+        [
+          "evaluate@inline:373",
+          294.264
+        ],
+        [
+          "(root)@inline:0",
+          294.264
+        ],
+        [
+          "step@inline:901",
+          294.264
+        ],
+        [
+          "residentPhase182@inline:876",
+          203.645
+        ],
+        [
+          "act@inline:702",
+          201.255
+        ],
+        [
+          "finishDay@inline:974",
+          50.77
+        ],
+        [
+          "beginDay@inline:857",
+          37.577
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          31.898
+        ],
+        [
+          "consider12@agency12.js:48",
+          21.436
+        ],
+        [
+          "socialChoice@society.js:624",
+          18.999
+        ],
+        [
+          "climate11@origins11.js:18",
+          16.79
+        ],
+        [
+          "kinCare11@origins11.js:133",
+          15.221
+        ],
+        [
+          "scienceChoices@physics.js:242",
+          13.949
+        ],
+        [
+          "civChoiceList@civilization.js:1212",
+          13.247
+        ],
+        [
+          "experimentTarget@physics.js:180",
+          12.716
+        ],
+        [
+          "updateTerritory@civilization.js:742",
+          12.171
+        ],
+        [
+          "civilAvailability@civilization.js:937",
+          10.569
+        ],
+        [
+          "unlockedCandidates@physics.js:114",
+          10.375
+        ],
+        [
+          "neighbors14@evolution14.js:19",
+          8.628
+        ],
+        [
+          "travelPath@transport.js:331",
+          8.16
+        ],
+        [
+          "moveToward@transport.js:396",
+          8.155
+        ],
+        [
+          "(匿名)@physics.js:117",
+          8.028
+        ],
+        [
+          "transportLocalReachable@transport.js:472",
+          6.838
+        ],
+        [
+          "window.fieldChoice@inline:1561",
+          6.645
+        ],
+        [
+          "nextInvention@institutions.js:326",
+          6.563
+        ],
+        [
+          "aim12@agency12.js:24",
+          6.42
+        ],
+        [
+          "forage@inline:630",
+          5.978
+        ],
+        [
+          "findWalkPath163@transport.js:343",
+          5.967
+        ],
+        [
+          "relation@inline:642",
+          5.944
+        ]
+      ],
+      "stacks": [
+        [
+          "act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          22.702
+        ],
+        [
+          "climate11@origins11.js:18 < beginDay@inline:857 < step@inline:901",
+          16.79
+        ],
+        [
+          "neighbors14@evolution14.js:19 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          8.068
+        ],
+        [
+          "updateTerritory@civilization.js:742 < dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          6.607
+        ],
+        [
+          "consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          6.512
+        ],
+        [
+          "aim12@agency12.js:24 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          6.42
+        ],
+        [
+          "(匿名)@civilization.js:746 < updateTerritory@civilization.js:742 < dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          5.564
+        ],
+        [
+          "relation@inline:642 < perform@origins11.js:215 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.372
+        ],
+        [
+          "transportLocalReachable@transport.js:472 < beginFarms@valleyLife.js:310 < window.beginFarms@inline:1562 < beginDay@inline:857 < step@inline:901",
+          3.5
+        ],
+        [
+          "shellChoice12@materials12.js:45 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.935
+        ],
+        [
+          "apprentice11@traditions11.js:30 < kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.894
+        ],
+        [
+          "dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          2.708
+        ],
+        [
+          "beginDay@inline:857 < step@inline:901",
+          2.481
+        ],
+        [
+          "transportLocalReachable@transport.js:472 < hunt11@origins11.js:109 < kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.254
+        ],
+        [
+          "prefer@institutions.js:329 < nextInvention@institutions.js:326 < experimentTarget@physics.js:180 < scienceChoices@physics.js:242 < socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876",
+          2.248
+        ],
+        [
+          "(匿名)@urbanEconomy9.js:17 < v9SchoolSites@urbanEconomy9.js:16 < v9CityChoices@urbanEconomy9.js:79 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.211
+        ],
+        [
+          "(匿名)@inline:798 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.205
+        ],
+        [
+          "residentPhase182@inline:876 < step@inline:901",
+          2.197
+        ],
+        [
+          "localCouncil@valleyLife.js:95 < stateServicesFood23@stateServices23.js:142 < stateServicesClose23@stateServices23.js:169 < beginDay@inline:857 < step@inline:901",
+          2.173
+        ],
+        [
+          "(匿名)@inline:807 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          2.096
+        ]
+      ]
+    },
+    {
+      "day": 3,
+      "ms": 328,
+      "rng": 1204838084,
+      "pop": 800,
+      "tribes": 30,
+      "buildings": 100,
+      "samples": 1364,
+      "sampledInsideStepMs": 320.64,
+      "availableMiB": 2287,
+      "bands": [
+        [
+          "residentPhase182",
+          214.041
+        ],
+        [
+          "other-step",
+          79.918
+        ],
+        [
+          "beginDay",
+          22.648
+        ],
+        [
+          "finishResidentTurn182",
+          2.176
+        ],
+        [
+          "finishDay",
+          0.917
+        ],
+        [
+          "v10UtilityClose",
+          0.556
+        ],
+        [
+          "beginResidentTurn182",
+          0.389
+        ]
+      ],
+      "exclusive": [
+        [
+          "(匿名)@transport.js:227",
+          23.721
+        ],
+        [
+          "act@inline:702",
+          14.524
+        ],
+        [
+          "v10RoadObstruction@roadNetwork10.js:310",
+          10.75
+        ],
+        [
+          "consider12@agency12.js:48",
+          10.13
+        ],
+        [
+          "networkChanged@transport.js:194",
+          9.027
+        ],
+        [
+          "nextInvention@institutions.js:326",
+          7.977
+        ],
+        [
+          "groundHeight@physics.js:4",
+          7.783
+        ],
+        [
+          "spaceBase@civilization.js:141",
+          7.639
+        ],
+        [
+          "dist@inline:629",
+          6.476
+        ],
+        [
+          "findWalkPath163@transport.js:343",
+          6.434
+        ],
+        [
+          "unlockedCandidates@physics.js:114",
+          5.863
+        ],
+        [
+          "relationOf@civilization.js:207",
+          5.439
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          5.252
+        ],
+        [
+          "tribeOf@civilization.js:60",
+          5.194
+        ],
+        [
+          "neighbors14@evolution14.js:19",
+          4.955
+        ],
+        [
+          "beginDay@inline:857",
+          4.814
+        ],
+        [
+          "(匿名)@civilization.js:924",
+          4.713
+        ],
+        [
+          "socialChoice@society.js:624",
+          4.572
+        ]
+      ],
+      "inclusive": [
+        [
+          "(匿名)@inline:1",
+          320.645
+        ],
+        [
+          "evaluate@inline:373",
+          320.645
+        ],
+        [
+          "(root)@inline:0",
+          320.645
+        ],
+        [
+          "step@inline:901",
+          320.645
+        ],
+        [
+          "residentPhase182@inline:876",
+          214.041
+        ],
+        [
+          "act@inline:702",
+          212.954
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          69.19
+        ],
+        [
+          "roadInfrastructure@transport.js:324",
+          53.884
+        ],
+        [
+          "desirePaths12@streets12.js:347",
+          52.814
+        ],
+        [
+          "networkChanged@transport.js:194",
+          50.597
+        ],
+        [
+          "(匿名)@transport.js:227",
+          37.778
+        ],
+        [
+          "socialChoice@society.js:624",
+          37.511
+        ],
+        [
+          "scienceChoices@physics.js:242",
+          29.203
+        ],
+        [
+          "civChoiceList@civilization.js:1212",
+          28.145
+        ],
+        [
+          "experimentTarget@physics.js:180",
+          26.926
+        ],
+        [
+          "civilAvailability@civilization.js:937",
+          25.604
+        ],
+        [
+          "consider12@agency12.js:48",
+          25.428
+        ],
+        [
+          "beginDay@inline:857",
+          22.648
+        ],
+        [
+          "nextInvention@institutions.js:326",
+          17.098
+        ],
+        [
+          "unlockedCandidates@physics.js:114",
+          15.159
+        ],
+        [
+          "kinCare11@origins11.js:133",
+          12.705
+        ],
+        [
+          "moveToward@transport.js:396",
+          12.462
+        ],
+        [
+          "travelPath@transport.js:331",
+          11.515
+        ],
+        [
+          "v10RoadObstruction@roadNetwork10.js:310",
+          11.28
+        ],
+        [
+          "availableTechnology@civilization.js:896",
+          10.825
+        ],
+        [
+          "(匿名)@civilization.js:1231",
+          9.234
+        ],
+        [
+          "charityAction@civilization.js:1138",
+          9.234
+        ],
+        [
+          "findWalkPath163@transport.js:343",
+          8.585
+        ],
+        [
+          "forage@inline:630",
+          8.139
+        ],
+        [
+          "groundHeight@physics.js:4",
+          7.783
+        ]
+      ],
+      "stacks": [
+        [
+          "(匿名)@transport.js:227 < networkChanged@transport.js:194 < desirePaths12@streets12.js:347 < roadInfrastructure@transport.js:324 < dailyCivilization@civilization.js:1296 < step@inline:901",
+          23.721
+        ],
+        [
+          "act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          14.524
+        ],
+        [
+          "v10RoadObstruction@roadNetwork10.js:310 < (匿名)@transport.js:227 < networkChanged@transport.js:194 < desirePaths12@streets12.js:347 < roadInfrastructure@transport.js:324 < dailyCivilization@civilization.js:1296 < step@inline:901",
+          10.75
+        ],
+        [
+          "consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          10.13
+        ],
+        [
+          "networkChanged@transport.js:194 < desirePaths12@streets12.js:347 < roadInfrastructure@transport.js:324 < dailyCivilization@civilization.js:1296 < step@inline:901",
+          9.027
+        ],
+        [
+          "nextInvention@institutions.js:326 < experimentTarget@physics.js:180 < scienceChoices@physics.js:242 < socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          7.435
+        ],
+        [
+          "dailyCivilization@civilization.js:1296 < step@inline:901",
+          5.252
+        ],
+        [
+          "beginDay@inline:857 < step@inline:901",
+          4.814
+        ],
+        [
+          "socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.572
+        ],
+        [
+          "shellChoice12@materials12.js:45 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.873
+        ],
+        [
+          "spaceBase@civilization.js:141 < unlockedCandidates@physics.js:114 < experimentTarget@physics.js:180 < scienceChoices@physics.js:242 < socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876",
+          3.869
+        ],
+        [
+          "neighbors14@evolution14.js:19 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.853
+        ],
+        [
+          "aim12@agency12.js:24 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.85
+        ],
+        [
+          "relationOf@civilization.js:207 < (匿名)@civilization.js:945 < civilAvailability@civilization.js:937 < civChoiceList@civilization.js:1212 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.793
+        ],
+        [
+          "dist@inline:629 < shellChoice12@materials12.js:45 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.703
+        ],
+        [
+          "unlockedCandidates@physics.js:114 < availableTechnology@civilization.js:896 < civilAvailability@civilization.js:937 < civChoiceList@civilization.js:1212 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.694
+        ],
+        [
+          "groundHeight@physics.js:4 < networkChanged@transport.js:194 < desirePaths12@streets12.js:347 < roadInfrastructure@transport.js:324 < dailyCivilization@civilization.js:1296 < step@inline:901",
+          3.254
+        ],
+        [
+          "spaceBase@civilization.js:141 < unlockedCandidates@physics.js:114 < availableTechnology@civilization.js:896 < civilAvailability@civilization.js:937 < civChoiceList@civilization.js:1212 < act@inline:702 < residentPhase182@inline:876",
+          3.228
+        ],
+        [
+          "apprentice11@traditions11.js:30 < kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.224
+        ],
+        [
+          "(匿名)@civilization.js:924 < researchPlaces@civilization.js:924 < civilAvailability@civilization.js:937 < civChoiceList@civilization.js:1212 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.046
+        ]
+      ]
+    },
+    {
+      "day": 4,
+      "ms": 373.10000002384186,
+      "rng": 1989012936,
+      "pop": 800,
+      "tribes": 32,
+      "buildings": 100,
+      "samples": 1438,
+      "sampledInsideStepMs": 365.95,
+      "availableMiB": 2262,
+      "bands": [
+        [
+          "residentPhase182",
+          249.582
+        ],
+        [
+          "finishDay",
+          81.547
+        ],
+        [
+          "beginDay",
+          30.169
+        ],
+        [
+          "other-step",
+          2.205
+        ],
+        [
+          "finishResidentTurn182",
+          1.543
+        ],
+        [
+          "v10UtilityClose",
+          0.909
+        ]
+      ],
+      "exclusive": [
+        [
+          "networkChanged@transport.js:194",
+          35.655
+        ],
+        [
+          "act@inline:702",
+          20.621
+        ],
+        [
+          "civilAvailability@civilization.js:937",
+          10.923
+        ],
+        [
+          "prefer@institutions.js:329",
+          10.783
+        ],
+        [
+          "dist@inline:629",
+          7.762
+        ],
+        [
+          "consider12@agency12.js:48",
+          7.683
+        ],
+        [
+          "(匿名)@civilization.js:924",
+          6.757
+        ],
+        [
+          "findWalkPath163@transport.js:343",
+          6.697
+        ],
+        [
+          "groundHeight@physics.js:4",
+          6.553
+        ],
+        [
+          "totalOf@society.js:10",
+          6.206
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          5.962
+        ],
+        [
+          "members@inline:578",
+          5.591
+        ],
+        [
+          "bankSheet@society.js:44",
+          5.28
+        ],
+        [
+          "nextInvention@institutions.js:326",
+          5.129
+        ],
+        [
+          "shellChoice12@materials12.js:45",
+          4.928
+        ],
+        [
+          "socialChoice@society.js:624",
+          4.866
+        ],
+        [
+          "forage@inline:630",
+          4.815
+        ],
+        [
+          "apprentice11@traditions11.js:30",
+          4.33
+        ]
+      ],
+      "inclusive": [
+        [
+          "(匿名)@inline:1",
+          365.955
+        ],
+        [
+          "evaluate@inline:373",
+          365.955
+        ],
+        [
+          "(root)@inline:0",
+          365.955
+        ],
+        [
+          "step@inline:901",
+          365.955
+        ],
+        [
+          "residentPhase182@inline:876",
+          249.582
+        ],
+        [
+          "act@inline:702",
+          244.988
+        ],
+        [
+          "finishDay@inline:974",
+          81.547
+        ],
+        [
+          "dailyCivilization@civilization.js:1296",
+          65.442
+        ],
+        [
+          "socialChoice@society.js:624",
+          44.751
+        ],
+        [
+          "roadInfrastructure@transport.js:324",
+          40.277
+        ],
+        [
+          "desirePaths12@streets12.js:347",
+          39.723
+        ],
+        [
+          "civChoiceList@civilization.js:1212",
+          39.507
+        ],
+        [
+          "networkChanged@transport.js:194",
+          38.358
+        ],
+        [
+          "civilAvailability@civilization.js:937",
+          34.939
+        ],
+        [
+          "scienceChoices@physics.js:242",
+          33.203
+        ],
+        [
+          "beginDay@inline:857",
+          30.169
+        ],
+        [
+          "experimentTarget@physics.js:180",
+          28.767
+        ],
+        [
+          "consider12@agency12.js:48",
+          22.94
+        ],
+        [
+          "nextInvention@institutions.js:326",
+          22.003
+        ],
+        [
+          "kinCare11@origins11.js:133",
+          21.18
+        ],
+        [
+          "availableTechnology@civilization.js:896",
+          13.887
+        ],
+        [
+          "unlockedCandidates@physics.js:114",
+          13.31
+        ],
+        [
+          "workAction@inline:667",
+          12.831
+        ],
+        [
+          "perform@inline:764",
+          12.831
+        ],
+        [
+          "prefer@institutions.js:329",
+          11.567
+        ],
+        [
+          "prepareEconomy@society.js:432",
+          11.147
+        ],
+        [
+          "forage@inline:630",
+          10.278
+        ],
+        [
+          "moveToward@transport.js:396",
+          9.881
+        ],
+        [
+          "bankSheet@society.js:44",
+          9.652
+        ],
+        [
+          "lend@society.js:54",
+          9.652
+        ]
+      ],
+      "stacks": [
+        [
+          "networkChanged@transport.js:194 < desirePaths12@streets12.js:347 < roadInfrastructure@transport.js:324 < dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          35.655
+        ],
+        [
+          "act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          20.621
+        ],
+        [
+          "civilAvailability@civilization.js:937 < civChoiceList@civilization.js:1212 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          10.923
+        ],
+        [
+          "consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          7.683
+        ],
+        [
+          "prefer@institutions.js:329 < nextInvention@institutions.js:326 < experimentTarget@physics.js:180 < scienceChoices@physics.js:242 < socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876",
+          7.454
+        ],
+        [
+          "(匿名)@civilization.js:924 < researchPlaces@civilization.js:924 < civilAvailability@civilization.js:937 < civChoiceList@civilization.js:1212 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          6.09
+        ],
+        [
+          "dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          5.962
+        ],
+        [
+          "bankSheet@society.js:44 < lend@society.js:54 < prepareEconomy@society.js:432 < beginDay@inline:857 < step@inline:901",
+          5.28
+        ],
+        [
+          "nextInvention@institutions.js:326 < experimentTarget@physics.js:180 < scienceChoices@physics.js:242 < socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          5.129
+        ],
+        [
+          "shellChoice12@materials12.js:45 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.928
+        ],
+        [
+          "socialChoice@society.js:624 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.866
+        ],
+        [
+          "totalOf@society.js:10 < bankSheet@society.js:44 < lend@society.js:54 < prepareEconomy@society.js:432 < beginDay@inline:857 < step@inline:901",
+          4.372
+        ],
+        [
+          "apprentice11@traditions11.js:30 < kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          4.33
+        ],
+        [
+          "residentPhase182@inline:876 < step@inline:901",
+          4.048
+        ],
+        [
+          "kinCare11@origins11.js:133 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.818
+        ],
+        [
+          "beginDay@inline:857 < step@inline:901",
+          3.738
+        ],
+        [
+          "forage@inline:630 < workAction@inline:667 < perform@inline:764 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.724
+        ],
+        [
+          "showMajorBanner@inline:1111 < civilizationEvent@civilization.js:133 < recordUrban@eras.js:248 < dailyCivilization@civilization.js:1296 < finishDay@inline:974 < step@inline:901",
+          3.543
+        ],
+        [
+          "aim12@agency12.js:24 < consider12@agency12.js:48 < act@inline:702 < residentPhase182@inline:876 < step@inline:901",
+          3.462
+        ],
+        [
+          "prefer@institutions.js:329 < prefer@institutions.js:329 < nextInvention@institutions.js:326 < experimentTarget@physics.js:180 < scienceChoices@physics.js:242 < socialChoice@society.js:624 < act@inline:702",
+          3.329
+        ]
+      ]
+    }
+  ],
+  "errors": []
+}

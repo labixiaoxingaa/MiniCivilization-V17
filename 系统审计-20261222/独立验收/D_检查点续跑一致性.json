@@ -1,0 +1,458 @@
+{
+  "checkpoint_sha256": "4beaaec12896a43a4ed6f2b5cc4791a05bbec163998c7bd975763d598cd954f9",
+  "startDay": 750,
+  "source": "冻结D/192地图/120人自然测试检查点",
+  "runUTC": "2026-12-22T16:01:48.576783+00:00",
+  "errors": [],
+  "midDay": 765,
+  "immediateMeasured": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "immediateState": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "firstStep": {
+    "different_top_keys": [
+      "rng"
+    ],
+    "examples": [
+      [
+        "$.rng",
+        "912863933",
+        "162306881"
+      ]
+    ]
+  },
+  "endDay": 780,
+  "endMeasured": {
+    "different_top_keys": [
+      "education",
+      "firms",
+      "residents",
+      "rng",
+      "transport",
+      "treasuries",
+      "utilities"
+    ],
+    "examples": [
+      [
+        "$.education",
+        "6329",
+        "6366"
+      ],
+      [
+        "$.firms[0][2]",
+        "89.58152745276989",
+        "90.94465460324075"
+      ],
+      [
+        "$.firms[0][3]",
+        "61.23454052605536",
+        "45.86365471406506"
+      ],
+      [
+        "$.firms[0][5]",
+        "float",
+        "int"
+      ],
+      [
+        "$.firms[0][6]",
+        "4",
+        "2"
+      ],
+      [
+        "$.firms[0][7]",
+        "-6.186301837312829",
+        "-1.25"
+      ],
+      [
+        "$.firms[1][2]",
+        "101.84173996681095",
+        "84.535282617323"
+      ],
+      [
+        "$.firms[1][3]",
+        "24.797436095307457",
+        "52.45265956191939"
+      ],
+      [
+        "$.firms[1][5]",
+        "float",
+        "int"
+      ],
+      [
+        "$.firms[1][6]",
+        "1",
+        "0"
+      ],
+      [
+        "$.firms[1][7]",
+        "14.885264680851064",
+        "6.29"
+      ],
+      [
+        "$.firms[2][2]",
+        "63.77737715900295",
+        "82.65595606767974"
+      ],
+      [
+        "$.firms[2][3]",
+        "56.796468712717655",
+        "29.067631914369432"
+      ],
+      [
+        "$.firms[2][5]",
+        "int",
+        "float"
+      ]
+    ]
+  },
+  "endState": {
+    "different_top_keys": [
+      "activityLog",
+      "buildings",
+      "cells",
+      "civilizationLog",
+      "claims",
+      "conflicts",
+      "conversationLog",
+      "diplomacy",
+      "economy",
+      "friendPairs",
+      "friendships",
+      "gifts",
+      "history",
+      "logs",
+      "randomState",
+      "registry",
+      "trades",
+      "transport",
+      "tribes"
+    ],
+    "examples": [
+      [
+        "$.activityLog[0].action",
+        "创作",
+        "探索"
+      ],
+      [
+        "$.activityLog[0].detail",
+        "创作器物与歌谣",
+        "在小镇玩耍、学习"
+      ],
+      [
+        "$.activityLog[0].from[0]",
+        "123",
+        "90"
+      ],
+      [
+        "$.activityLog[0].from[1]",
+        "91",
+        "79"
+      ],
+      [
+        "$.activityLog[0].id",
+        "5",
+        "181"
+      ],
+      [
+        "$.activityLog[0].name",
+        "小岚 5",
+        "阿禾 181"
+      ],
+      [
+        "$.activityLog[0].reason",
+        "创作器物歌谣，积累技艺 · 以往收益分 0.8",
+        "想了解小镇的新地方 · 以往收益分 -0.1"
+      ],
+      [
+        "$.activityLog[0].result",
+        "创作",
+        "探索"
+      ],
+      [
+        "$.activityLog[0].route.length",
+        1,
+        3
+      ],
+      [
+        "$.activityLog[0].route[0][0]",
+        "123",
+        "90"
+      ],
+      [
+        "$.activityLog[0].route[0][1]",
+        "91",
+        "79"
+      ],
+      [
+        "$.activityLog[0].to[0]",
+        "123",
+        "92"
+      ],
+      [
+        "$.activityLog[0].to[1]",
+        "91",
+        "80"
+      ],
+      [
+        "$.activityLog[0].tribe",
+        "松禾国",
+        "云原部落"
+      ]
+    ]
+  },
+  "daily": [
+    {
+      "day": 766,
+      "rng_equal": false,
+      "economic_differences": [
+        "rng"
+      ],
+      "population": [
+        208,
+        208
+      ]
+    },
+    {
+      "day": 767,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "residents",
+        "rng",
+        "treasuries"
+      ],
+      "population": [
+        208,
+        208
+      ]
+    },
+    {
+      "day": 768,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries"
+      ],
+      "population": [
+        212,
+        212
+      ]
+    },
+    {
+      "day": 769,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries"
+      ],
+      "population": [
+        212,
+        212
+      ]
+    },
+    {
+      "day": 770,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        212,
+        212
+      ]
+    },
+    {
+      "day": 771,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        213,
+        213
+      ]
+    },
+    {
+      "day": 772,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        213,
+        213
+      ]
+    },
+    {
+      "day": 773,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        213,
+        213
+      ]
+    },
+    {
+      "day": 774,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        213,
+        213
+      ]
+    },
+    {
+      "day": 775,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "tech",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        213,
+        213
+      ]
+    },
+    {
+      "day": 776,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "tech",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        213,
+        213
+      ]
+    },
+    {
+      "day": 777,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "tech",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        216,
+        216
+      ]
+    },
+    {
+      "day": 778,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        216,
+        216
+      ]
+    },
+    {
+      "day": 779,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        216,
+        216
+      ]
+    },
+    {
+      "day": 780,
+      "rng_equal": false,
+      "economic_differences": [
+        "education",
+        "firms",
+        "residents",
+        "rng",
+        "transport",
+        "treasuries",
+        "utilities"
+      ],
+      "population": [
+        216,
+        216
+      ]
+    }
+  ],
+  "identicalAllEconomicObservables": false,
+  "identicalNativeStateExceptLogs": false
+}

@@ -1,0 +1,6 @@
+()=>{const t=activeTribes()[0], q={fromFirm:999999,from:54,to:87,path:[1,2,3,4,5,6,7,8,9]},before=JSON.stringify([railways.size,t.money,people.length,buildings.length]),checks=[];function ck(k,v){if(!v)throw Error(k);checks.push(k)}
+ck('physical receipts and dates resolver loaded on top of G',typeof railProject216.plan==='function'&&typeof fieldWireOffer215==='function'&&typeof charterReport212==='function');
+const probe=(rows)=>railProject216.facts({id:t.id,freightRail216:{receipts:rows}},q);const mk=(id,d,n,kind='cart')=>({id,day:d,n,kind,firm:q.fromFirm,from:q.from,to:q.to,treasury:t.id,path:q.path});
+ck('empty physical demand rejected',!probe([]).ok);ck('large single receipt rejected',!probe([mk('a',day,100)]).ok);ck('3 receipts all same day rejected',!probe([1,2,3].map(i=>mk(i,day,12))).ok);
+ck('three dates with insufficient tonnage rejected',!probe([1,2,3].map(i=>mk(i,day-i,1))).ok);ck('past trains cannot self-justify a second new line',!probe([1,2,3].map(i=>mk(i,day-i,12,'train'))).ok);
+const v=probe([1,2,3].map(i=>mk(i,day-i,8)));ck('eligible history creates only a financeable proposal condition, not a rail or paid job',v.ok&&v.total===24&&v.dates===3&&JSON.stringify([railways.size,t.money,people.length,buildings.length])===before);return {checks,guard:'Synthetic receipts only in a local object. No track, sales, worker or rail volume credited.'};}

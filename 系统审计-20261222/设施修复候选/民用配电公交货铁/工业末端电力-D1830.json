@@ -1,0 +1,317 @@
+{
+  "snapshot_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "frozen_code_manifest_sha256": "110909e36515a41a166d9071579e8ddf687d9de6e89b713ee691b71fa8d8ae5c",
+  "note": "Read-only site/path enumeration; alternatives below are not built or energized. No world steps.",
+  "rows": [
+    {
+      "town": 1,
+      "day": 1830,
+      "grid": {
+        "kwh": 7.141679999999999,
+        "demand": 22,
+        "ratio": 0.3246218181818181,
+        "deliveryRatio": 0,
+        "delivered": 0,
+        "benefitsDay": 1830
+      },
+      "wafer": {
+        "id": 109,
+        "x": 85,
+        "y": 51,
+        "powerDay": -1,
+        "last": -1,
+        "uses": 60
+      },
+      "cash": 0,
+      "water": 8,
+      "industrialPool": 0,
+      "allocated": 1830,
+      "feederToWafer": [],
+      "otherFeeders": 0,
+      "recipe": [
+        {
+          "out": {
+            "silicon": 4
+          },
+          "kw": 1,
+          "w": 0.5,
+          "hasInput": true,
+          "stock": {
+            "sand": 3,
+            "carbon": 2
+          },
+          "belowCap": true
+        },
+        {
+          "out": {
+            "chip": 3
+          },
+          "kw": 1.5,
+          "w": 1,
+          "hasInput": false,
+          "stock": {
+            "silicon": 0,
+            "rare": 2
+          },
+          "belowCap": true
+        },
+        {
+          "out": {
+            "fastChip": 2
+          },
+          "kw": 1,
+          "w": 0.5,
+          "hasInput": false,
+          "stock": {
+            "chip": 0,
+            "board": 0
+          },
+          "belowCap": true
+        },
+        {
+          "out": {
+            "aiChip": 1
+          },
+          "kw": 1.5,
+          "w": 0.5,
+          "hasInput": false,
+          "stock": {
+            "fastChip": 0,
+            "rare": 2
+          },
+          "belowCap": true
+        }
+      ],
+      "station": [
+        {
+          "id": 74,
+          "type": "plant16_distribution",
+          "x": 89,
+          "y": 58,
+          "geometry": 8.06225774829855,
+          "roadRoute": null,
+          "date": 1829,
+          "staff": null,
+          "presentNow": false,
+          "used": 0,
+          "capacity": 9,
+          "sourceReach": [
+            {
+              "id": 55,
+              "type": "waterwheel",
+              "x": 94,
+              "y": 57,
+              "roadRoute": 19
+            },
+            {
+              "id": 69,
+              "type": "turbine",
+              "x": 81,
+              "y": 64,
+              "roadRoute": 10
+            },
+            {
+              "id": 206,
+              "type": "wind",
+              "x": 87,
+              "y": 57,
+              "roadRoute": 2.23606797749979
+            }
+          ]
+        }
+      ],
+      "legalExtension": {
+        "enumerated": 395,
+        "possible": 0,
+        "examples": []
+      }
+    },
+    {
+      "town": 2,
+      "day": 1830,
+      "grid": {
+        "kwh": 7.141679999999999,
+        "demand": 43.25,
+        "ratio": 0.16512554913294797,
+        "deliveryRatio": 0.15356485549132945,
+        "delivered": 6.641679999999999,
+        "benefitsDay": 1830
+      },
+      "wafer": {
+        "id": 225,
+        "x": 132,
+        "y": 57,
+        "powerDay": -1,
+        "last": -1,
+        "uses": 60
+      },
+      "cash": 0,
+      "water": 8,
+      "industrialPool": 0.5,
+      "allocated": 1830,
+      "feederToWafer": [],
+      "otherFeeders": 16,
+      "recipe": [
+        {
+          "out": {
+            "silicon": 4
+          },
+          "kw": 1,
+          "w": 0.5,
+          "hasInput": true,
+          "stock": {
+            "sand": 2,
+            "carbon": 3
+          },
+          "belowCap": true
+        },
+        {
+          "out": {
+            "chip": 3
+          },
+          "kw": 1.5,
+          "w": 1,
+          "hasInput": false,
+          "stock": {
+            "silicon": 0,
+            "rare": 1
+          },
+          "belowCap": true
+        },
+        {
+          "out": {
+            "fastChip": 2
+          },
+          "kw": 1,
+          "w": 0.5,
+          "hasInput": false,
+          "stock": {
+            "chip": 0,
+            "board": 0
+          },
+          "belowCap": true
+        },
+        {
+          "out": {
+            "aiChip": 1
+          },
+          "kw": 1.5,
+          "w": 0.5,
+          "hasInput": false,
+          "stock": {
+            "fastChip": 0,
+            "rare": 1
+          },
+          "belowCap": true
+        }
+      ],
+      "station": [
+        {
+          "id": 223,
+          "type": "plant16_distribution",
+          "x": 122,
+          "y": 54,
+          "geometry": 10.44030650891055,
+          "roadRoute": null,
+          "date": 1830,
+          "staff": 14,
+          "presentNow": true,
+          "used": 7.141679999999999,
+          "capacity": 9,
+          "sourceReach": [
+            {
+              "id": 139,
+              "type": "turbine",
+              "x": 121,
+              "y": 64,
+              "roadRoute": 19
+            },
+            {
+              "id": 142,
+              "type": "waterwheel",
+              "x": 106,
+              "y": 53,
+              "roadRoute": 19
+            },
+            {
+              "id": 151,
+              "type": "wind",
+              "x": 121,
+              "y": 61,
+              "roadRoute": 17
+            }
+          ]
+        }
+      ],
+      "legalExtension": {
+        "enumerated": 841,
+        "possible": 0,
+        "examples": []
+      }
+    }
+  ],
+  "controlledDispatchAblation": [
+    {
+      "mode": "base",
+      "generated": 7.141679999999999,
+      "ordinary": 6.641679999999999,
+      "industrial": 0.5,
+      "total": 7.141679999999999,
+      "originalTotal": 7.141679999999999,
+      "sourceRoutesValid": [
+        19
+      ],
+      "waferFeeder": false,
+      "productionJobOffered": false,
+      "shiftFunding": null,
+      "newSilicon": 0
+    },
+    {
+      "mode": "reserve_only",
+      "generated": 7.141679999999999,
+      "ordinary": 6.141679999999999,
+      "industrial": 1,
+      "total": 7.141679999999999,
+      "originalTotal": 7.141679999999999,
+      "sourceRoutesValid": [
+        19
+      ],
+      "waferFeeder": false,
+      "productionJobOffered": false,
+      "shiftFunding": null,
+      "newSilicon": 0
+    },
+    {
+      "mode": "path_only",
+      "generated": 7.141679999999999,
+      "ordinary": 6.641679999999999,
+      "industrial": 0.5,
+      "total": 7.141679999999999,
+      "originalTotal": 7.141679999999999,
+      "sourceRoutesValid": [
+        19
+      ],
+      "waferFeeder": true,
+      "productionJobOffered": false,
+      "shiftFunding": null,
+      "newSilicon": 0
+    },
+    {
+      "mode": "reserve_and_path",
+      "generated": 7.141679999999999,
+      "ordinary": 6.141679999999999,
+      "industrial": 1,
+      "total": 7.141679999999999,
+      "originalTotal": 7.141679999999999,
+      "sourceRoutesValid": [
+        19
+      ],
+      "waferFeeder": true,
+      "productionJobOffered": true,
+      "shiftFunding": null,
+      "newSilicon": 0
+    }
+  ],
+  "ablationNote": "Town 2, one scheduling pass in four disposable restored clones. reserve moves 0.5 kWh from ordinary consumption to industry, does not generate power. path is an explicitly hypothetical link injected only for the one station/wafer pair; it was not built, paid, or physically powered in the saved world. No worker, stock or production is injected.",
+  "errors": []
+}

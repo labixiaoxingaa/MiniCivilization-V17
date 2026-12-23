@@ -1,0 +1,75 @@
+{
+  "day": 360,
+  "pop": 146,
+  "sourceBook": {
+    "orders": 76,
+    "units": 157,
+    "paid": 390.48
+  },
+  "tracked": {
+    "eligible": 0,
+    "actualOrders": 76,
+    "units": 157,
+    "paid": 390.48,
+    "arrivedOrders": 75,
+    "arrivedUnits": 156,
+    "examples": [
+      {
+        "id": 1239,
+        "pid": 71,
+        "home": 46,
+        "day": 131,
+        "unit": 2,
+        "cost": 4.98,
+        "eta": 2,
+        "protected": 5.911743313550682,
+        "stockAfter": 14.445312494143607,
+        "buyerSpent": 4.98,
+        "firmReceived": 4.980000000000004,
+        "removed": 2,
+        "noImmediateIntake": true
+      },
+      {
+        "id": 1247,
+        "pid": 111,
+        "home": 6,
+        "day": 132,
+        "unit": 1,
+        "cost": 2.16,
+        "eta": 2,
+        "protected": 2.9813500730451334,
+        "stockAfter": 9.831646559999989,
+        "buyerSpent": 2.16,
+        "firmReceived": 2.1599999999999966,
+        "removed": 1,
+        "noImmediateIntake": true
+      },
+      {
+        "id": 1355,
+        "pid": 120,
+        "home": 15,
+        "day": 140,
+        "unit": 3,
+        "cost": 7.949999999999999,
+        "eta": 2,
+        "protected": 13.997491373083534,
+        "stockAfter": 30.568906095572636,
+        "buyerSpent": 7.949999999999999,
+        "firmReceived": 7.950000000000003,
+        "removed": 3,
+        "noImmediateIntake": true
+      }
+    ],
+    "errors": []
+  },
+  "openOrders": [
+    {
+      "id": 3808,
+      "n": 1,
+      "blocked": false
+    }
+  ],
+  "pendingOrReturned": 1,
+  "profile": "D",
+  "pageErrors": []
+}

@@ -1,0 +1,654 @@
+{
+  "version": "Observed running desktop save (not the controlled post-fix simulation)",
+  "source": "观察记录\\20261222152011514-pmzvfy84\\运行进度.jsonl",
+  "openingPopulation": 120,
+  "snapshots": [
+    {
+      "day": 2,
+      "observedAt": "2026-12-22T15:20:11.679402+00:00",
+      "population": 120,
+      "births": 0,
+      "deaths": 0,
+      "immigrants": 0,
+      "deathCauses": {},
+      "childDeathCauses": {},
+      "hungry": 0,
+      "drought": 0,
+      "residentGrain": 662.5182293714016,
+      "housePantry": 231,
+      "foodFirmsGrain": 0,
+      "towns": [
+        {
+          "id": 1,
+          "population": 32,
+          "cash": 0,
+          "grain": 6.710123969972776
+        },
+        {
+          "id": 2,
+          "population": 32,
+          "cash": 0,
+          "grain": 4.0607578798267125
+        },
+        {
+          "id": 3,
+          "population": 24,
+          "cash": 0,
+          "grain": 2.2728781209398594
+        },
+        {
+          "id": 4,
+          "population": 32,
+          "cash": 0,
+          "grain": 3.7912181977212773
+        }
+      ],
+      "townTreasury": 0,
+      "publicGrain": 16.834978168460626,
+      "cropSeeds": 0,
+      "seasonalHarvest": 0,
+      "relayReceipts": 0,
+      "relayGrain": 0,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1111,
+      "observedAt": "2026-12-22T15:27:16.497776+00:00",
+      "population": 289,
+      "births": 46,
+      "deaths": 0,
+      "immigrants": 123,
+      "deathCauses": {},
+      "childDeathCauses": {},
+      "hungry": 0,
+      "drought": 0,
+      "residentGrain": 866.7869417614397,
+      "housePantry": 457.82275611114983,
+      "foodFirmsGrain": 347.6030534465445,
+      "towns": [
+        {
+          "id": 1,
+          "population": 107,
+          "cash": 4.4547456434032275,
+          "grain": 76.09999999999987
+        },
+        {
+          "id": 2,
+          "population": 70,
+          "cash": 0.830378725560961,
+          "grain": 49.43062611109718
+        },
+        {
+          "id": 3,
+          "population": 36,
+          "cash": 2.28564356105906,
+          "grain": 9.741955688026872
+        },
+        {
+          "id": 4,
+          "population": 76,
+          "cash": 1.097399163737185,
+          "grain": 54.79999999999992
+        }
+      ],
+      "townTreasury": 8.668167093760434,
+      "publicGrain": 190.07258179912384,
+      "cropSeeds": 29.393824739341667,
+      "seasonalHarvest": 0,
+      "relayReceipts": 21,
+      "relayGrain": 46,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1753,
+      "observedAt": "2026-12-22T15:32:33.501764+00:00",
+      "population": 399,
+      "births": 93,
+      "deaths": 0,
+      "immigrants": 186,
+      "deathCauses": {},
+      "childDeathCauses": {},
+      "hungry": 8,
+      "drought": 1,
+      "residentGrain": 662.4816921025454,
+      "housePantry": 162.3887734656347,
+      "foodFirmsGrain": 429.1807167569392,
+      "towns": [
+        {
+          "id": 1,
+          "population": 143,
+          "cash": 2.2167861156704065,
+          "grain": 30.38312369771401
+        },
+        {
+          "id": 2,
+          "population": 77,
+          "cash": 2.2998401636709183,
+          "grain": 149.80947549947876
+        },
+        {
+          "id": 3,
+          "population": 81,
+          "cash": 0.7885157309745553,
+          "grain": 153.00808980824843
+        },
+        {
+          "id": 4,
+          "population": 98,
+          "cash": 3.8993151199678016,
+          "grain": 181.08714662404043
+        }
+      ],
+      "townTreasury": 9.204457130283682,
+      "publicGrain": 514.2878356294816,
+      "cropSeeds": 346.7571751259286,
+      "seasonalHarvest": 4627,
+      "relayReceipts": 25,
+      "relayGrain": 55,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1783,
+      "observedAt": "2026-12-22T15:32:45.355982+00:00",
+      "population": 402,
+      "births": 97,
+      "deaths": 1,
+      "immigrants": 186,
+      "deathCauses": {
+        "health": 1
+      },
+      "childDeathCauses": {},
+      "hungry": 157,
+      "drought": 1,
+      "residentGrain": 77.6661873419771,
+      "housePantry": 55.55042808448775,
+      "foodFirmsGrain": 100.33055040339758,
+      "towns": [
+        {
+          "id": 1,
+          "population": 143,
+          "cash": 1.6103999999999998,
+          "grain": 0
+        },
+        {
+          "id": 2,
+          "population": 78,
+          "cash": 1.1948959524528713,
+          "grain": 0
+        },
+        {
+          "id": 3,
+          "population": 82,
+          "cash": 0.24000000000000066,
+          "grain": 0
+        },
+        {
+          "id": 4,
+          "population": 99,
+          "cash": 0.4356,
+          "grain": 0
+        }
+      ],
+      "townTreasury": 3.480895952452872,
+      "publicGrain": 0,
+      "cropSeeds": 169.75717512592868,
+      "seasonalHarvest": 4627,
+      "relayReceipts": 25,
+      "relayGrain": 55,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1789,
+      "observedAt": "2026-12-22T15:32:47.671262+00:00",
+      "population": 394,
+      "births": 97,
+      "deaths": 9,
+      "immigrants": 186,
+      "deathCauses": {
+        "health": 6,
+        "hunger": 3
+      },
+      "childDeathCauses": {},
+      "hungry": 240,
+      "drought": 1,
+      "residentGrain": 30.45876956142244,
+      "housePantry": 51.90108513747493,
+      "foodFirmsGrain": 39.33055040339759,
+      "towns": [
+        {
+          "id": 1,
+          "population": 137,
+          "cash": 0,
+          "grain": 0
+        },
+        {
+          "id": 2,
+          "population": 78,
+          "cash": 0.48119999999999996,
+          "grain": 0
+        },
+        {
+          "id": 3,
+          "population": 82,
+          "cash": 0,
+          "grain": 0
+        },
+        {
+          "id": 4,
+          "population": 97,
+          "cash": 1.2995999999999999,
+          "grain": 0
+        }
+      ],
+      "townTreasury": 1.7807999999999997,
+      "publicGrain": 0,
+      "cropSeeds": 40.757175125928704,
+      "seasonalHarvest": 4627,
+      "relayReceipts": 25,
+      "relayGrain": 55,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1795,
+      "observedAt": "2026-12-22T15:32:49.981068+00:00",
+      "population": 356,
+      "births": 98,
+      "deaths": 48,
+      "immigrants": 186,
+      "deathCauses": {
+        "health": 13,
+        "hunger": 35
+      },
+      "childDeathCauses": {
+        "hunger": 4,
+        "health": 1
+      },
+      "hungry": 230,
+      "drought": 1,
+      "residentGrain": 24.45848801969069,
+      "housePantry": 50.24718419166601,
+      "foodFirmsGrain": 12.330550403397588,
+      "towns": [
+        {
+          "id": 1,
+          "population": 116,
+          "cash": 0,
+          "grain": 0
+        },
+        {
+          "id": 2,
+          "population": 74,
+          "cash": 0,
+          "grain": 0
+        },
+        {
+          "id": 3,
+          "population": 82,
+          "cash": 0,
+          "grain": 0
+        },
+        {
+          "id": 4,
+          "population": 84,
+          "cash": 1.3212,
+          "grain": 0
+        }
+      ],
+      "townTreasury": 1.3212,
+      "publicGrain": 0,
+      "cropSeeds": 18.757175125928708,
+      "seasonalHarvest": 4627,
+      "relayReceipts": 25,
+      "relayGrain": 55,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1801,
+      "observedAt": "2026-12-22T15:32:52.225915+00:00",
+      "population": 264,
+      "births": 99,
+      "deaths": 141,
+      "immigrants": 186,
+      "deathCauses": {
+        "health": 36,
+        "hunger": 105
+      },
+      "childDeathCauses": {
+        "hunger": 13,
+        "health": 3
+      },
+      "hungry": 15,
+      "drought": 1,
+      "residentGrain": 327.1629935416545,
+      "housePantry": 49.36258363369557,
+      "foodFirmsGrain": 1.3638365179936116,
+      "towns": [
+        {
+          "id": 1,
+          "population": 85,
+          "cash": 0.15599999999999992,
+          "grain": 0
+        },
+        {
+          "id": 2,
+          "population": 55,
+          "cash": 0,
+          "grain": 0
+        },
+        {
+          "id": 3,
+          "population": 57,
+          "cash": 0.6,
+          "grain": 0
+        },
+        {
+          "id": 4,
+          "population": 67,
+          "cash": 0,
+          "grain": 0
+        }
+      ],
+      "townTreasury": 0.7559999999999999,
+      "publicGrain": 0,
+      "cropSeeds": 18.757175125928708,
+      "seasonalHarvest": 0,
+      "relayReceipts": 25,
+      "relayGrain": 55,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1807,
+      "observedAt": "2026-12-22T15:32:54.486467+00:00",
+      "population": 230,
+      "births": 99,
+      "deaths": 175,
+      "immigrants": 186,
+      "deathCauses": {
+        "health": 70,
+        "hunger": 105
+      },
+      "childDeathCauses": {
+        "hunger": 13,
+        "health": 10
+      },
+      "hungry": 0,
+      "drought": 0,
+      "residentGrain": 900.553806465129,
+      "housePantry": 128.44527720401615,
+      "foodFirmsGrain": 10.485071726230005,
+      "towns": [
+        {
+          "id": 1,
+          "population": 79,
+          "cash": 0.24863096784742697,
+          "grain": 0.10270105116278724
+        },
+        {
+          "id": 2,
+          "population": 45,
+          "cash": 2.104618396743231,
+          "grain": 0
+        },
+        {
+          "id": 3,
+          "population": 44,
+          "cash": 0.6,
+          "grain": 0
+        },
+        {
+          "id": 4,
+          "population": 62,
+          "cash": 1.7207999999999999,
+          "grain": 0.030113071999999998
+        }
+      ],
+      "townTreasury": 4.674049364590658,
+      "publicGrain": 0.13281412316278723,
+      "cropSeeds": 18.757175125928708,
+      "seasonalHarvest": 0,
+      "relayReceipts": 25,
+      "relayGrain": 55,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1813,
+      "observedAt": "2026-12-22T15:32:56.725240+00:00",
+      "population": 222,
+      "births": 99,
+      "deaths": 183,
+      "immigrants": 186,
+      "deathCauses": {
+        "health": 78,
+        "hunger": 105
+      },
+      "childDeathCauses": {
+        "hunger": 13,
+        "health": 10
+      },
+      "hungry": 0,
+      "drought": 0,
+      "residentGrain": 827.3942142137539,
+      "housePantry": 206.0169178650962,
+      "foodFirmsGrain": 12.584131933913895,
+      "towns": [
+        {
+          "id": 1,
+          "population": 79,
+          "cash": 1.0927008235892663,
+          "grain": 0.007765812000000012
+        },
+        {
+          "id": 2,
+          "population": 44,
+          "cash": 2,
+          "grain": 0
+        },
+        {
+          "id": 3,
+          "population": 40,
+          "cash": 0.6,
+          "grain": 0.5027832340907685
+        },
+        {
+          "id": 4,
+          "population": 59,
+          "cash": 2,
+          "grain": 0.45624510813059804
+        }
+      ],
+      "townTreasury": 5.692700823589266,
+      "publicGrain": 0.9667941542213666,
+      "cropSeeds": 18.757175125928708,
+      "seasonalHarvest": 0,
+      "relayReceipts": 27,
+      "relayGrain": 57,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1825,
+      "observedAt": "2026-12-22T15:33:01.495515+00:00",
+      "population": 225,
+      "births": 100,
+      "deaths": 184,
+      "immigrants": 189,
+      "deathCauses": {
+        "health": 79,
+        "hunger": 105
+      },
+      "childDeathCauses": {
+        "hunger": 13,
+        "health": 10
+      },
+      "hungry": 1,
+      "drought": 0,
+      "residentGrain": 778.8571814137144,
+      "housePantry": 313.5485565888945,
+      "foodFirmsGrain": 26.848485577643213,
+      "towns": [
+        {
+          "id": 1,
+          "population": 79,
+          "cash": 2.191456114512394,
+          "grain": 0.12798679503543242
+        },
+        {
+          "id": 2,
+          "population": 35,
+          "cash": 1.9999999999999993,
+          "grain": 0.31509467117785794
+        },
+        {
+          "id": 3,
+          "population": 50,
+          "cash": 0.09999999999999987,
+          "grain": 2.3598244039305443
+        },
+        {
+          "id": 4,
+          "population": 61,
+          "cash": 0.2121889964418038,
+          "grain": 0.9406483208569844
+        }
+      ],
+      "townTreasury": 4.503645110954197,
+      "publicGrain": 3.743554191000819,
+      "cropSeeds": 18.757175125928708,
+      "seasonalHarvest": 0,
+      "relayReceipts": 27,
+      "relayGrain": 57,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1831,
+      "observedAt": "2026-12-22T15:33:03.809256+00:00",
+      "population": 218,
+      "births": 100,
+      "deaths": 191,
+      "immigrants": 189,
+      "deathCauses": {
+        "health": 86,
+        "hunger": 105
+      },
+      "childDeathCauses": {
+        "hunger": 13,
+        "health": 10
+      },
+      "hungry": 0,
+      "drought": 0,
+      "residentGrain": 664.9811264110048,
+      "housePantry": 350.75746183216233,
+      "foodFirmsGrain": 87.20620712590292,
+      "towns": [
+        {
+          "id": 1,
+          "population": 79,
+          "cash": 1.3076625000000002,
+          "grain": 0.0014683843043231568
+        },
+        {
+          "id": 2,
+          "population": 31,
+          "cash": 0.049791264247506906,
+          "grain": 0.06882803076411084
+        },
+        {
+          "id": 3,
+          "population": 47,
+          "cash": 268.28071480855846,
+          "grain": 1.5132965385627948
+        },
+        {
+          "id": 4,
+          "population": 61,
+          "cash": 1.4989364876925317,
+          "grain": 2.1545429902315005
+        }
+      ],
+      "townTreasury": 271.13710506049847,
+      "publicGrain": 3.7381359438627295,
+      "cropSeeds": 18.757175125928708,
+      "seasonalHarvest": 0,
+      "relayReceipts": 27,
+      "relayGrain": 57,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    },
+    {
+      "day": 1891,
+      "observedAt": "2026-12-22T15:33:27.944252+00:00",
+      "population": 228,
+      "births": 101,
+      "deaths": 194,
+      "immigrants": 201,
+      "deathCauses": {
+        "health": 89,
+        "hunger": 105
+      },
+      "childDeathCauses": {
+        "hunger": 13,
+        "health": 10
+      },
+      "hungry": 0,
+      "drought": 0,
+      "residentGrain": 657.4474838779856,
+      "housePantry": 404.1280083005085,
+      "foodFirmsGrain": 247.52604276828757,
+      "towns": [
+        {
+          "id": 1,
+          "population": 85,
+          "cash": 11.99699414083183,
+          "grain": 57.49999999999991
+        },
+        {
+          "id": 2,
+          "population": 36,
+          "cash": 2.0552499609631694,
+          "grain": 8.740139366500092
+        },
+        {
+          "id": 3,
+          "population": 44,
+          "cash": 0.6189501996069227,
+          "grain": 6.597518011910237
+        },
+        {
+          "id": 4,
+          "population": 63,
+          "cash": 1.2253385620166766,
+          "grain": 3.5372385280359855
+        }
+      ],
+      "townTreasury": 15.8965328634186,
+      "publicGrain": 76.37489590644623,
+      "cropSeeds": 16.757175125928708,
+      "seasonalHarvest": 0,
+      "relayReceipts": 28,
+      "relayGrain": 58,
+      "animalFoodProduced": 0,
+      "appliedInputs": 0,
+      "poweredExtraGrain": 0
+    }
+  ]
+}

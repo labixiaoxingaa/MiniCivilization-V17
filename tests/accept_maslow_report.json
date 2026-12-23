@@ -1,0 +1,97 @@
+{
+  "seed": 42,
+  "initial": 80,
+  "target": 1200,
+  "final": {
+    "day": 1202,
+    "pop": 53,
+    "births": 12,
+    "deaths": 42,
+    "nanPeople": 0,
+    "starved": 2,
+    "perCapFood": 3.66,
+    "starving": 0,
+    "starvingForaging": 0,
+    "exhausted": 0,
+    "exhaustedResting": 0,
+    "h0": 8,
+    "h0Foraging": 4,
+    "hHigh": 0,
+    "hHighForaging": 0,
+    "role3plus": 2,
+    "onTrack": 0,
+    "miners": 0,
+    "minersMining": 0,
+    "avgSocial": 0.216,
+    "lowSocial": 36,
+    "socialNow": 3,
+    "married": 38,
+    "marriedRate": 0.717,
+    "adults": 41,
+    "jobless": 21,
+    "joblessRate": 0.512,
+    "wall_seconds": 111.5
+  },
+  "errors": [],
+  "final_day": 1202,
+  "stalled": 0,
+  "verdict": {
+    "A_veto": [
+      [
+        "PASS",
+        "无 pageerror、无 4xx/5xx"
+      ],
+      [
+        "PASS",
+        "人口 53 ∈ (0,20000)"
+      ],
+      [
+        "PASS",
+        "money/food/skill 全有限数"
+      ]
+    ],
+    "L1": [
+      [
+        "PASS",
+        "无濒临饿死居民（营养状况良好）"
+      ],
+      [
+        "PASS",
+        "无极度疲惫居民"
+      ]
+    ],
+    "L2": [
+      [
+        "WARN",
+        "饥饿紧迫度未体现：hunger=0 觅食 4/8，hunger>=2 觅食 0/0"
+      ]
+    ],
+    "L3": [
+      [
+        "WARN",
+        "科技职业 2 人仅 0 人在本职轨道"
+      ],
+      [
+        "WARN",
+        "矿工 0 人，其中 0 人在挖矿"
+      ]
+    ],
+    "L4L5": [
+      [
+        "WARN",
+        "平均社交度偏低 0.216（职业轨道可能压死社交）"
+      ],
+      [
+        "PASS",
+        "已婚率 0.717（生育/社交未被压死）"
+      ]
+    ],
+    "health": [
+      [
+        "PASS",
+        "累计饿亡 2 人"
+      ]
+    ],
+    "overall": "PASS"
+  }
+}

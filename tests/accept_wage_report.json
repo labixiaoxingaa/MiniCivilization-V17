@@ -1,0 +1,51 @@
+{
+  "seed": 2029,
+  "target": 400,
+  "wall": 61.2,
+  "final": {
+    "day": 402,
+    "pop": 66,
+    "specN": 12,
+    "specHungry": 9,
+    "specForageDays": 1,
+    "specBuyDays": 0,
+    "specBuy": 832,
+    "specForage": 456,
+    "specWage": 369,
+    "wageBuyDays": 182.2,
+    "onDutyRate": 1,
+    "specDidCore": 473,
+    "treasury": 71.5,
+    "price": 2.02,
+    "nanPeople": 0,
+    "starved": 0
+  },
+  "errors": [],
+  "verdict": {
+    "W1_duty": [
+      [
+        "PASS",
+        "脱产者全天在岗判定率 100.0%（修复前约25%，样本473）"
+      ]
+    ],
+    "W2_wage": [
+      [
+        "PASS",
+        "脱产者人均累计工资可买 15.2 份粮（修复前 <1 份），累计工资 369.0 币/粮价 2.02"
+      ]
+    ],
+    "W3_buy": [
+      [
+        "PASS",
+        "末日仍在亲自觅食的脱产者 1/12 (8%)≤34%（有钱就去市场，累计购粮832/觅食456）"
+      ]
+    ],
+    "W4_health": [
+      [
+        "PASS",
+        "errors=[] pop=66 NaN=0 国库=71.5 饿亡=0"
+      ]
+    ],
+    "overall": "PASS"
+  }
+}

@@ -1,0 +1,1056 @@
+{
+  "seed": 2026,
+  "days_limit": 4200,
+  "map": 96,
+  "initial": 80,
+  "origin": "wild",
+  "finished": true,
+  "snapshots": [
+    {
+      "day": 16,
+      "pop": 80,
+      "towns": 4,
+      "eduTowns": 0,
+      "universities": 0,
+      "registered": 0,
+      "seats": 0,
+      "graduates": {},
+      "exams": {},
+      "stages": {},
+      "projects": 0,
+      "firstDegree": {},
+      "firstExam": {},
+      "firstBoost": null,
+      "boost": 0,
+      "total": 48,
+      "byDegree": {},
+      "maximum": 1
+    },
+    {
+      "day": 180,
+      "pop": 83,
+      "towns": 4,
+      "eduTowns": 2,
+      "universities": 0,
+      "registered": 4,
+      "seats": 60,
+      "graduates": {},
+      "exams": {},
+      "stages": {
+        "primary": 4
+      },
+      "projects": 37,
+      "firstDegree": {},
+      "firstExam": {},
+      "firstBoost": null,
+      "boost": 0,
+      "total": 634,
+      "byDegree": {},
+      "maximum": 1
+    },
+    {
+      "day": 244,
+      "pop": 86,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 1,
+      "registered": 10,
+      "seats": 194,
+      "graduates": {
+        "primary": 1
+      },
+      "exams": {},
+      "stages": {
+        "primary": 9,
+        "junior": 1
+      },
+      "projects": 43,
+      "firstDegree": {
+        "primary": 242
+      },
+      "firstExam": {},
+      "firstBoost": null,
+      "boost": 0,
+      "total": 1006,
+      "byDegree": {},
+      "maximum": 1
+    },
+    {
+      "day": 360,
+      "pop": 102,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 1,
+      "registered": 15,
+      "seats": 414,
+      "graduates": {
+        "primary": 4
+      },
+      "exams": {},
+      "stages": {
+        "junior": 4,
+        "primary": 11
+      },
+      "projects": 45,
+      "firstDegree": {
+        "primary": 242
+      },
+      "firstExam": {},
+      "firstBoost": null,
+      "boost": 0,
+      "total": 1498,
+      "byDegree": {},
+      "maximum": 1
+    },
+    {
+      "day": 540,
+      "pop": 118,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 2,
+      "registered": 21,
+      "seats": 1259,
+      "graduates": {
+        "primary": 9
+      },
+      "exams": {},
+      "stages": {
+        "junior": 9,
+        "primary": 12
+      },
+      "projects": 45,
+      "firstDegree": {
+        "primary": 242
+      },
+      "firstExam": {},
+      "firstBoost": null,
+      "boost": 0,
+      "total": 2799,
+      "byDegree": {},
+      "maximum": 1
+    },
+    {
+      "day": 720,
+      "pop": 136,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 25,
+      "seats": 2338,
+      "graduates": {
+        "primary": 12
+      },
+      "exams": {},
+      "stages": {
+        "junior": 12,
+        "primary": 13
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242
+      },
+      "firstExam": {},
+      "firstBoost": null,
+      "boost": 0,
+      "total": 4210,
+      "byDegree": {},
+      "maximum": 1
+    },
+    {
+      "day": 736,
+      "pop": 136,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 25,
+      "seats": 2501,
+      "graduates": {
+        "primary": 12,
+        "junior": 1
+      },
+      "exams": {
+        "中考": {
+          "sat": 1,
+          "passed": 1
+        }
+      },
+      "stages": {
+        "junior": 11,
+        "primary": 13,
+        "senior": 1
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 2,
+      "total": 4316,
+      "byDegree": {
+        "primary": 1,
+        "junior": 1
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 900,
+      "pop": 167,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 34,
+      "seats": 4049,
+      "graduates": {
+        "primary": 12,
+        "junior": 5
+      },
+      "exams": {
+        "中考": {
+          "sat": 5,
+          "passed": 5
+        }
+      },
+      "stages": {
+        "senior": 5,
+        "junior": 7,
+        "primary": 22
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 66,
+      "total": 5387,
+      "byDegree": {
+        "primary": 14,
+        "junior": 52
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1080,
+      "pop": 191,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 47,
+      "seats": 5976,
+      "graduates": {
+        "primary": 19,
+        "junior": 9
+      },
+      "exams": {
+        "中考": {
+          "sat": 9,
+          "passed": 9
+        }
+      },
+      "stages": {
+        "senior": 9,
+        "junior": 10,
+        "primary": 28
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 255,
+      "total": 6842,
+      "byDegree": {
+        "primary": 15,
+        "junior": 240
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1260,
+      "pop": 223,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 57,
+      "seats": 9329,
+      "graduates": {
+        "primary": 22,
+        "junior": 11
+      },
+      "exams": {
+        "中考": {
+          "sat": 11,
+          "passed": 11
+        }
+      },
+      "stages": {
+        "senior": 11,
+        "junior": 11,
+        "primary": 35
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 8191,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1440,
+      "pop": 264,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 72,
+      "seats": 11802,
+      "graduates": {
+        "primary": 26,
+        "junior": 12
+      },
+      "exams": {
+        "中考": {
+          "sat": 12,
+          "passed": 12
+        }
+      },
+      "stages": {
+        "senior": 12,
+        "junior": 14,
+        "primary": 46
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 8753,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1620,
+      "pop": 293,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 84,
+      "seats": 16238,
+      "graduates": {
+        "primary": 35,
+        "junior": 17
+      },
+      "exams": {
+        "中考": {
+          "sat": 17,
+          "passed": 17
+        }
+      },
+      "stages": {
+        "senior": 17,
+        "junior": 18,
+        "primary": 49
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 8804,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1800,
+      "pop": 306,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 100,
+      "seats": 19267,
+      "graduates": {
+        "primary": 47,
+        "junior": 19
+      },
+      "exams": {
+        "中考": {
+          "sat": 19,
+          "passed": 19
+        }
+      },
+      "stages": {
+        "senior": 19,
+        "junior": 28,
+        "primary": 53
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725
+      },
+      "firstExam": {
+        "中考": 725
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 8804,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1816,
+      "pop": 306,
+      "towns": 4,
+      "eduTowns": 4,
+      "universities": 4,
+      "registered": 101,
+      "seats": 19649,
+      "graduates": {
+        "primary": 48,
+        "junior": 20,
+        "senior": 1
+      },
+      "exams": {
+        "中考": {
+          "sat": 20,
+          "passed": 20
+        },
+        "高考": {
+          "sat": 1,
+          "passed": 1
+        }
+      },
+      "stages": {
+        "senior": 19,
+        "collegeEligible": 1,
+        "junior": 28,
+        "primary": 53
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 8804,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 1980,
+      "pop": 337,
+      "towns": 5,
+      "eduTowns": 5,
+      "universities": 5,
+      "registered": 112,
+      "seats": 24536,
+      "graduates": {
+        "primary": 60,
+        "junior": 25,
+        "senior": 3
+      },
+      "exams": {
+        "中考": {
+          "sat": 25,
+          "passed": 25
+        },
+        "高考": {
+          "sat": 3,
+          "passed": 3
+        }
+      },
+      "stages": {
+        "senior": 22,
+        "college": 3,
+        "junior": 35,
+        "primary": 52
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 8804,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 2160,
+      "pop": 357,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 126,
+      "seats": 27953,
+      "graduates": {
+        "primary": 68,
+        "junior": 31,
+        "senior": 7
+      },
+      "exams": {
+        "中考": {
+          "sat": 31,
+          "passed": 31
+        },
+        "高考": {
+          "sat": 7,
+          "passed": 7
+        }
+      },
+      "stages": {
+        "senior": 24,
+        "collegeEligible": 3,
+        "college": 4,
+        "junior": 37,
+        "primary": 58
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9005,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 2340,
+      "pop": 377,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 138,
+      "seats": 33290,
+      "graduates": {
+        "primary": 79,
+        "junior": 43,
+        "senior": 7
+      },
+      "exams": {
+        "中考": {
+          "sat": 43,
+          "passed": 43
+        },
+        "高考": {
+          "sat": 7,
+          "passed": 7
+        }
+      },
+      "stages": {
+        "senior": 36,
+        "college": 6,
+        "collegeEligible": 1,
+        "junior": 36,
+        "primary": 59
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9080,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 2520,
+      "pop": 402,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 160,
+      "seats": 37033,
+      "graduates": {
+        "primary": 94,
+        "junior": 48,
+        "senior": 7
+      },
+      "exams": {
+        "中考": {
+          "sat": 48,
+          "passed": 48
+        },
+        "高考": {
+          "sat": 7,
+          "passed": 7
+        }
+      },
+      "stages": {
+        "senior": 41,
+        "college": 6,
+        "collegeEligible": 1,
+        "junior": 46,
+        "primary": 66
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9080,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 2700,
+      "pop": 443,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 179,
+      "seats": 42518,
+      "graduates": {
+        "primary": 109,
+        "junior": 61,
+        "senior": 11
+      },
+      "exams": {
+        "中考": {
+          "sat": 65,
+          "passed": 61
+        },
+        "高考": {
+          "sat": 11,
+          "passed": 11
+        }
+      },
+      "stages": {
+        "senior": 50,
+        "college": 9,
+        "collegeEligible": 2,
+        "junior": 48,
+        "primary": 70
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9080,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 2880,
+      "pop": 375,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 201,
+      "seats": 45749,
+      "graduates": {
+        "primary": 120,
+        "junior": 65,
+        "senior": 11
+      },
+      "exams": {
+        "中考": {
+          "sat": 69,
+          "passed": 65
+        },
+        "高考": {
+          "sat": 11,
+          "passed": 11
+        }
+      },
+      "stages": {
+        "senior": 54,
+        "college": 9,
+        "collegeEligible": 2,
+        "junior": 55,
+        "primary": 81
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9080,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 3060,
+      "pop": 356,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 220,
+      "seats": 50455,
+      "graduates": {
+        "primary": 139,
+        "junior": 75,
+        "senior": 13
+      },
+      "exams": {
+        "中考": {
+          "sat": 79,
+          "passed": 74
+        },
+        "高考": {
+          "sat": 13,
+          "passed": 13
+        }
+      },
+      "stages": {
+        "senior": 61,
+        "college": 9,
+        "collegeEligible": 4,
+        "junior": 65,
+        "primary": 81
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9466,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 3240,
+      "pop": 362,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 239,
+      "seats": 54477,
+      "graduates": {
+        "primary": 159,
+        "junior": 89,
+        "senior": 15
+      },
+      "exams": {
+        "中考": {
+          "sat": 96,
+          "passed": 89
+        },
+        "高考": {
+          "sat": 15,
+          "passed": 15
+        }
+      },
+      "stages": {
+        "senior": 74,
+        "college": 12,
+        "collegeEligible": 3,
+        "junior": 70,
+        "primary": 80
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9466,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 3420,
+      "pop": 396,
+      "towns": 6,
+      "eduTowns": 6,
+      "universities": 6,
+      "registered": 252,
+      "seats": 60788,
+      "graduates": {
+        "primary": 177,
+        "junior": 100,
+        "senior": 21
+      },
+      "exams": {
+        "中考": {
+          "sat": 107,
+          "passed": 100
+        },
+        "高考": {
+          "sat": 22,
+          "passed": 19
+        }
+      },
+      "stages": {
+        "senior": 81,
+        "college": 15,
+        "collegeEligible": 4,
+        "junior": 77,
+        "primary": 75
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9466,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    },
+    {
+      "day": 3495,
+      "pop": 400,
+      "towns": 8,
+      "eduTowns": 8,
+      "universities": 8,
+      "registered": 264,
+      "seats": 63485,
+      "graduates": {
+        "primary": 184,
+        "junior": 107,
+        "senior": 24,
+        "college": 1
+      },
+      "exams": {
+        "中考": {
+          "sat": 117,
+          "passed": 107
+        },
+        "高考": {
+          "sat": 26,
+          "passed": 23
+        }
+      },
+      "stages": {
+        "senior": 84,
+        "college": 19,
+        "collegeEligible": 3,
+        "complete": 1,
+        "junior": 77,
+        "primary": 80
+      },
+      "projects": 59,
+      "firstDegree": {
+        "primary": 242,
+        "junior": 725,
+        "senior": 1802,
+        "college": 3495
+      },
+      "firstExam": {
+        "中考": 725,
+        "高考": 1802
+      },
+      "firstBoost": {
+        "day": 725,
+        "degree": "primary",
+        "tech": "logic14"
+      },
+      "boost": 342,
+      "total": 9466,
+      "byDegree": {
+        "primary": 15,
+        "junior": 327
+      },
+      "maximum": 1.2000000000000002
+    }
+  ],
+  "page_errors": [],
+  "source_sha256": "549072c9ac977d22901bb79674787ddec1729cb80a3e138f07b92d0f2471b64a",
+  "started_utc": "2026-12-22T15:39:32.053050+00:00",
+  "stop": "college"
+}

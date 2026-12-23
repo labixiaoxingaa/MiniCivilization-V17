@@ -1,0 +1,45 @@
+{
+  "checkpoint_sha256": "4beaaec12896a43a4ed6f2b5cc4791a05bbec163998c7bd975763d598cd954f9",
+  "startDay": 750,
+  "source": "冻结D/192地图/120人自然测试检查点",
+  "runUTC": "2026-12-22T16:31:03.887279+00:00",
+  "errors": [],
+  "candidateSources": {
+    "transport.js": "99a7368232481bf59a80de1061e881d65b6adb1a0a6d5e3351e3d1a45c7f65cf",
+    "civilization.js": "3638f7d8f4b55106e5d3578762505da380ee575700242880eaad069d4795c055",
+    "runtime16.js": "24a6b712b63bbeceadd569b3bf43637f53866167ab081e3c1edf97ccd4af300c",
+    "metricsWorker16.js": "85a738e5ffdcf2badcde231c669b1a10f116802471755ca4223e28df45e1ac68"
+  },
+  "testSeed": 2026,
+  "midContinuation": {
+    "v": 1,
+    "archive": "20261222155847712-mkwvappw",
+    "day": 765,
+    "w": 192,
+    "h": 128,
+    "graph": "3705976860:2990344561:174949",
+    "routes": 122,
+    "orders": 2,
+    "cool": 0
+  },
+  "controls": {
+    "nativeSnapshotDay": 765,
+    "actor": 3,
+    "samplesAvailable": 122,
+    "result": {
+      "validAccepted": true,
+      "oldSaveRejected": true,
+      "otherArchiveRejected": true,
+      "staleDayRejected": true,
+      "wrongGraphRejected": true,
+      "deadOrUnknownIdRejected": true,
+      "wrongFromRejected": true,
+      "wrongDestinationRejected": true,
+      "nonadjacentStepRejected": true,
+      "cycleRejected": true,
+      "closedBeforeLoadRejected": true,
+      "closedAfterLoadStopped": true
+    }
+  },
+  "allPass": true
+}

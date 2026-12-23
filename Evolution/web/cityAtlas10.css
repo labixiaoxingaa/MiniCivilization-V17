@@ -1,0 +1,29 @@
+#v10CityAtlas{background:#2b7469!important;color:#eaffea!important;font-weight:700}
+#lifePanel .v10-atlas{font-size:13px;color:#d2e1df}
+#lifePanel .v10-atlas h3{margin:16px 0 8px}
+#lifePanel .v10-atlas .lf-line select{width:auto;max-width:48%}
+#lifePanel .v10-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}
+#lifePanel .v10-layout section{min-width:0;display:block}
+#lifePanel .v10-layout section+section{border-left:1px solid #38515e;padding-left:18px}
+#lifePanel .v10-map{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:3px;padding:10px;background:#0c202a;border:1px solid #344d59;border-radius:8px;margin:10px 0;min-height:170px}
+#lifePanel .v10-map button{aspect-ratio:1;min-width:0;border-radius:3px;border:1px solid #486260;background:var(--fill);color:#14282c;font-weight:bold;padding:1px;font-size:10px;overflow:hidden}
+#lifePanel .v10-map button.selected{border:2px solid #fff4c7;box-shadow:0 0 0 2px #f8ce77}
+#lifePanel .v10-map button:disabled{opacity:.42;border-color:#33464a}
+#lifePanel .v10-legend{display:flex;gap:8px;flex-wrap:wrap}
+#lifePanel .v10-legend span{font-size:11px;display:flex;align-items:center;gap:4px}
+#lifePanel .v10-legend span:before{content:"";width:9px;height:9px;border-radius:2px;background:var(--fill)}
+#lifePanel .v10-project-row{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #37505b;gap:8px;padding:10px 0}
+#lifePanel .v10-project-row>div{min-width:0}
+#lifePanel .v10-project-row b{display:block;color:#e2edd8;font-size:13px}
+#lifePanel .v10-project-row small{display:block;color:#9bb6bd;line-height:1.5;font-size:11px}
+#lifePanel .v10-project-row button{white-space:nowrap}
+#lifePanel .v10-layout select{width:100%}
+@media(max-width:700px){
+ #lifePanel .v10-layout{grid-template-columns:1fr}
+ #lifePanel .v10-layout section+section{border:0;padding:0}
+ #lifePanel .v10-map{gap:2px;padding:6px;min-height:120px}
+ #lifePanel .v10-atlas .v9-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #lifePanel nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #lifePanel .v10-map button{font-size:8px}
+}
+

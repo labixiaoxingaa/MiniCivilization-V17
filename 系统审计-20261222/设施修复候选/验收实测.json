@@ -1,0 +1,112 @@
+[
+  {
+    "variant": "original",
+    "sha256": "95a1d8166af17154fb244a8a5e59af10fe5cc66c0b5ba1a6151d54b5f4ed95a5",
+    "result": {
+      "oldBranch": true,
+      "town": 1,
+      "firm": 1,
+      "blocked": [
+        0,
+        0
+      ],
+      "depot": [
+        41,
+        34
+      ],
+      "route": [
+        41,
+        36
+      ],
+      "noRoute": {
+        "source": 6,
+        "atPayment": 2,
+        "wage": 1.1,
+        "firmSpend": 1.1,
+        "shifts": 1,
+        "orders": 0,
+        "dispatched": 0,
+        "blockedLogged": true
+      },
+      "sameSite": {
+        "source": 6,
+        "atPayment": 2,
+        "wage": 1.1,
+        "firmSpend": 1.1,
+        "shifts": 1,
+        "orders": 0,
+        "dispatched": 0,
+        "blockedLogged": false
+      },
+      "dispatchAndReceive": {
+        "source": 6,
+        "atPayment": 0,
+        "wage": 1.1,
+        "firmSpend": 1.1,
+        "shifts": 1,
+        "orders": 1,
+        "dispatched": 2,
+        "blockedLogged": false,
+        "atReceipt": 2,
+        "elapsed": 1,
+        "unloadedOnce": true
+      }
+    },
+    "errors": []
+  },
+  {
+    "variant": "candidate",
+    "sha256": "1944287c0122e16078c40f1da1ea468648f5662bf3dbf9ec5b4174e466f6b34a",
+    "result": {
+      "oldBranch": false,
+      "town": 1,
+      "firm": 1,
+      "blocked": [
+        0,
+        0
+      ],
+      "depot": [
+        41,
+        34
+      ],
+      "route": [
+        41,
+        36
+      ],
+      "noRoute": {
+        "source": 8,
+        "atPayment": 0,
+        "wage": 0,
+        "firmSpend": 0,
+        "shifts": 0,
+        "orders": 0,
+        "dispatched": 0,
+        "blockedLogged": true
+      },
+      "sameSite": {
+        "source": 6,
+        "atPayment": 2,
+        "wage": 1.1,
+        "firmSpend": 1.1,
+        "shifts": 1,
+        "orders": 0,
+        "dispatched": 0,
+        "blockedLogged": false
+      },
+      "dispatchAndReceive": {
+        "source": 6,
+        "atPayment": 0,
+        "wage": 1.1,
+        "firmSpend": 1.1,
+        "shifts": 1,
+        "orders": 1,
+        "dispatched": 2,
+        "blockedLogged": false,
+        "atReceipt": 2,
+        "elapsed": 1,
+        "unloadedOnce": true
+      }
+    },
+    "errors": []
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "ui": {
+    "pages": 6,
+    "viewports": 3,
+    "export": {
+      "day": 60,
+      "retained": 189,
+      "total": 189,
+      "escrow": 0,
+      "inTransit": {},
+      "grainInTransit": 0,
+      "reportedIssues": 0
+    },
+    "badGrainRejected": true,
+    "readOnlyLedger": true
+  },
+  "small": {
+    "from": 60,
+    "to": 75,
+    "backend": "localStorage",
+    "identical": true,
+    "diff": [],
+    "sameRandom": true,
+    "errors": 0,
+    "isolatedStreams": true
+  },
+  "replay": {
+    "baselineReplay": {
+      "routes": {
+        "openEdges": 1,
+        "firstPairLegal": false
+      },
+      "oneAffordable": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "oneNeeded": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "noSaleableInventory": true,
+      "noCash": true,
+      "empty": true,
+      "unreachable": true,
+      "alternate": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "fullReversalBeforeTravel": true,
+      "stockAfterCancelReplay": 4,
+      "receipt": {
+        "ledger": [
+          {
+            "day": 84,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "签收"
+          },
+          {
+            "day": 83,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "发货"
+          }
+        ],
+        "n": 1,
+        "sourceBefore": 4,
+        "sourceAfter": 3,
+        "buyerBefore": 0,
+        "buyerAfter": 1,
+        "sellerGain": 1.3999999999999986,
+        "duplicatePrevented": true
+      },
+      "afterRepeat": 1,
+      "replayedLedger": 2,
+      "boundary": "Paid steel received; no claim that this small fixture has a commissioned electric source or a plant site."
+    },
+    "stale": {
+      "duplicateCopy": true,
+      "refundOnce": true,
+      "stock": 4
+    }
+  },
+  "large": {
+    "from": 32,
+    "to": 47,
+    "backend": "IndexedDB",
+    "identical": true,
+    "diff": [],
+    "sameRandom": true,
+    "errors": 0,
+    "isolatedStreams": true
+  },
+  "negative": {
+    "maxDetails": 400,
+    "total": 702,
+    "duplicate": true,
+    "illegal": true,
+    "closedOnce": true,
+    "middaySaveBlocked": true
+  }
+}

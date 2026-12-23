@@ -1,0 +1,26 @@
+#desk15{width:min(1060px,94vw);height:min(820px,90vh);padding:0;border:1px solid #59746f;border-radius:16px;background:#102226;color:#e8f1e9;box-shadow:0 30px 90px #05101588;font:14px/1.55 "Microsoft YaHei UI",sans-serif;color-scheme:dark}
+#desk15[open]{display:flex;flex-direction:column;animation:enter15 .22s ease-out}
+#desk15::backdrop{background:#071417ad;backdrop-filter:blur(4px)}
+#desk15 header,#tabs15{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 22px;background:#183237}
+#desk15 header strong{font-size:20px;margin-right:auto;color:#ffe0a7}
+#desk15 button,#desk15 select{border:1px solid #476067;padding:7px 13px;background:#203b40;color:#eef7f4;border-radius:7px;cursor:pointer}
+#tabs15{background:none;border-bottom:1px solid #385152;padding-block:10px}
+#desk15 button:hover,#desk15 button[aria-pressed=true]{background:#a6dfcb;color:#112d2e}
+#report15{overflow:auto;padding:20px 24px;scrollbar-color:#557573 transparent}
+#report15 h3{font-size:15px;color:#ffdda3;margin:22px 0 10px}
+#report15 .metrics15,#report15 .steps15{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:0 0 14px}
+#report15 article,#report15 .steps15 span,#report15 .plot15{padding:12px 16px;background:#193339;border-radius:9px;color:#b4cfc7}
+#report15 article strong{display:block;font:600 24px/1.6 Consolas,monospace;color:#f5ead1}
+#report15 .grid15{overflow:auto;margin:10px 0}
+#report15 table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+#report15 td,#report15 th{padding:9px 12px;text-align:left;border-bottom:1px solid #30494d}
+#report15 th{color:#9ccbbc;background:#203b40}
+#report15 tr:hover td{background:#224249}
+#report15 .steps15 .done{color:#a4efce;border-bottom:3px solid #69c6ae}
+#report15 .steps15 .active{color:#ffdc9c;border-bottom:3px solid #ecaf5d;animation:pulse15 1.8s ease-in-out infinite alternate}
+#report15 progress{width:100%;accent-color:#e7b464}
+#report15 .plot15{margin:14px 0}
+#report15 svg{display:block;width:100%;height:80px;color:#70d2ba;margin-top:8px;background:repeating-linear-gradient(transparent 0 19px,#36545a 19px 20px)}
+@keyframes enter15{from{opacity:0;transform:translateY(12px)}}
+@keyframes pulse15{to{background:#51432e}}
+@media(prefers-reduced-motion:reduce){#desk15[open],#report15 .steps15 .active{animation:none}}

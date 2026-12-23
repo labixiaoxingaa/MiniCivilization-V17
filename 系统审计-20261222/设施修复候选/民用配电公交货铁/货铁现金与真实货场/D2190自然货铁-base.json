@@ -1,0 +1,398 @@
+{
+  "variant": "base",
+  "baseDay": 2190,
+  "sourceSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+  "H_SHA256": null,
+  "mode": "原档只读，不造订单、不干预；每期恢复同一世界",
+  "snaps": [
+    {
+      "day": 2205,
+      "pop": 418,
+      "rail": 0,
+      "log": {
+        "arrived": 34,
+        "publicInvoice": 0,
+        "centres": 31,
+        "other": 3,
+        "trains": 0
+      },
+      "freight": {
+        "built": 1,
+        "available": 0,
+        "inUse": 0,
+        "returning": 1,
+        "availableCapacity": 0,
+        "activeDemand": 3,
+        "workshops": 0,
+        "truckTrips": 21,
+        "truckUnits": 42,
+        "relayTrips": 21,
+        "relayUnits": 42,
+        "cartTrips": 3907,
+        "cartUnits": 17438.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "utility10",
+            "type": "fieldCable215",
+            "phase": "funding",
+            "used": 1,
+            "need": 6
+          }
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": []
+    },
+    {
+      "day": 2235,
+      "pop": 420,
+      "rail": 0,
+      "log": {
+        "arrived": 94,
+        "publicInvoice": 0,
+        "centres": 88,
+        "other": 6,
+        "trains": 0
+      },
+      "freight": {
+        "built": 1,
+        "available": 1,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 24,
+        "activeDemand": 3,
+        "workshops": 0,
+        "truckTrips": 25,
+        "truckUnits": 50,
+        "relayTrips": 25,
+        "relayUnits": 50,
+        "cartTrips": 3963,
+        "cartUnits": 17758.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "utility10",
+            "type": "fieldCable215",
+            "phase": "funding",
+            "used": 3,
+            "need": 7
+          }
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": []
+    },
+    {
+      "day": 2280,
+      "pop": 425,
+      "rail": 0,
+      "log": {
+        "arrived": 188,
+        "publicInvoice": 0,
+        "centres": 179,
+        "other": 9,
+        "trains": 0
+      },
+      "freight": {
+        "built": 2,
+        "available": 1,
+        "inUse": 0,
+        "returning": 1,
+        "availableCapacity": 24,
+        "activeDemand": 4,
+        "workshops": 0,
+        "truckTrips": 31,
+        "truckUnits": 62,
+        "relayTrips": 31,
+        "relayUnits": 62,
+        "cartTrips": 4051,
+        "cartUnits": 18213.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": []
+    },
+    {
+      "day": 2310,
+      "pop": 429,
+      "rail": 0,
+      "log": {
+        "arrived": 260,
+        "publicInvoice": 0,
+        "centres": 247,
+        "other": 13,
+        "trains": 0
+      },
+      "freight": {
+        "built": 2,
+        "available": 2,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 48,
+        "activeDemand": 4,
+        "workshops": 0,
+        "truckTrips": 34,
+        "truckUnits": 68,
+        "relayTrips": 34,
+        "relayUnits": 68,
+        "cartTrips": 4120,
+        "cartUnits": 18562.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1348 @@
+{
+  "profile": "I",
+  "controlled": true,
+  "fixtureSet": "G",
+  "cases": {
+    "acuteFood": {
+      "day": 0,
+      "result": [
+        "river bank found",
+        "fish option is available in isolation",
+        "real urgent route catches fish",
+        "actual habitat stock transferred only once",
+        "no second catch in a day",
+        "minimum age retained",
+        "walkable pair found",
+        "not an onsite sale before physical arrival",
+        "real urgent route walks to the affordable shop",
+        "food and cash transfer exactly once",
+        "no shipment or duplicate credit",
+        "no purchase without budget",
+        "no purchase in transit",
+        "no purchase without inventory",
+        "no long distance transfer"
+      ],
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {},
+        "sums": {}
+      }
+    },
+    "education": {
+      "day": 2,
+      "result": [
+        "unconverted council candidate only",
+        "foreign council ineligible",
+        "built annex eligible for class",
+        "annex not college or second project",
+        "no teacher no exam",
+        "under age no exam",
+        "zero units no exam",
+        "number of units cannot substitute for topic mastery",
+        "junior standard paper -> senior without author",
+        "senior standard -> college eligibility not diploma",
+        "real credential enters eligible civil research",
+        "same-field actual harvest with vs without irrigation 178 -> 194",
+        "valid university academy exists in isolated fixture",
+        "on-campus college registration does not grant diploma",
+        "eight real college lessons and assessment yield degree",
+        "manual mode waits until custom exam",
+        "custom replaces standard"
+      ],
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 3,
+          "grain.funded": 3,
+          "grain.dispatched": 1,
+          "grain.delivered": 3,
+          "grain.settled": 3
+        },
+        "sums": {
+          "grainCash": 4.98,
+          "grainBought": 3,
+          "grainReceived": 3
+        }
+      }
+    },
+    "publicPipeline": {
+      "day": 90,
+      "result": {
+        "target": 25,
+        "partialInTransit": 23.4,
+        "bought": 1,
+        "price": 1.85,
+        "oldShipmentReceived": 0,
+        "nominalDemandNotCredited": true
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 97,
+          "grain.funded": 97,
+          "grain.dispatched": 70,
+          "grain.delivered": 96,
+          "grain.settled": 96,
+          "industry.mine": 2,
+          "industry.smelt": 1
+        },
+        "sums": {
+          "grainCash": 312.61999999999983,
+          "grainBought": 171,
+          "grainReceived": 169,
+          "output.carbon": 2,
+          "wages": 3.4,
+          "grainWages": 0,
+          "energy": 0,
+          "water": 0,
+          "wear": 0,
+          "output.iron": 3,
+          "input.carbon": 1,
+          "input.iron": 2,
+          "output.metal": 1
+        }
+      }
+    },
+    "corporateDispatch": {
+      "day": 2,
+      "result": {
+        "oldBranch": false,
+        "town": 1,
+        "firm": 1,
+        "blocked": [
+          0,
+          0
+        ],
+        "depot": [
+          41,
+          34
+        ],
+        "route": [
+          41,
+          36
+        ],
+        "noRoute": {
+          "source": 8,
+          "atPayment": 0,
+          "wage": 0,
+          "firmSpend": 0,
+          "shifts": 0,
+          "orders": 0,
+          "dispatched": 0,
+          "blockedLogged": true
+        },
+        "sameSite": {
+          "source": 6,
+          "atPayment": 2,
+          "wage": 1.1,
+          "firmSpend": 1.1,
+          "shifts": 1,
+          "orders": 0,
+          "dispatched": 0,
+          "blockedLogged": false
+        },
+        "dispatchAndReceive": {
+          "source": 6,
+          "atPayment": 0,
+          "wage": 1.1,
+          "firmSpend": 1.1,
+          "shifts": 1,
+          "orders": 1,
+          "dispatched": 2,
+          "blockedLogged": false,
+          "atReceipt": 2,
+          "elapsed": 1,
+          "unloadedOnce": true
+        }
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 22,
+          "grain.funded": 22,
+          "grain.dispatched": 17,
+          "grain.delivered": 22,
+          "grain.settled": 22
+        },
+        "sums": {
+          "grainCash": 91.18,
+          "grainBought": 50,
+          "grainReceived": 50
+        }
+      }
+    },
+    "passengerRail": {
+      "day": 70,
+      "result": {
+        "fixture": "Controlled existing town, real map and production entry points. Demand, capital, jobs, technologies and directed labor are fixture inputs; no station, track, train or ticket is injected.",
+        "checks": [
+          "existing legal corridor found",
+          "starts with no rail and no passenger platforms",
+          "one observed day cannot justify stations",
+          "two dated observed commutes qualify a station proposal {\"rows\":[[3109,2634,3,2]],\"offer\":{\"kind\":\"transit10\",\"wood\":8,\"money\":8,\"labor\":6,\"line\":{\"a\":3109,\"b\":2634,\"mode\":\"platformWork211\",\"builds\":[{\"stop\":3109,\"type\":\"passengerStop211\",\"x\":36,\"y\":32},{\"stop\":2634,\"type\":\"passengerStop211\",\"x\":42,\"y\":28}],\"people\":3,\"asOf\":72,\"journeys\":[\"commute:32:71\",\"commute:50:71\",\"commute:51:71\",\"commute:32:72\",\"commute:50:72\",\"commute:51:72\"]},\"why\":\"近21日多日实名通勤；有 3 名在职乘客按预计票价与步行接驳可节时。申请公建 2 座客站；未铺轨、未开行。\"},\"preview\":[{\"path\":[3109,3110,3111,3015,2919,2823,2824,2825,2729,2633,2634],\"fit\":{\"covered\":3,\"willing\":3,\"unaffordable\":0,\"notFaster\":0,\"needsFood\":0},\"asOf\":72,\"demand\":[\"commute:32:71\",\"commute:50:71\",\"commute:51:71\",\"commute:32:72\",\"commute:50:72\",\"commute:51:72\"]}]}",
+          "two distinct legal station plots",
+          "road track tile cannot double as station land",
+          "zero-cost fabricated station offer rejected",
+          "no public cash => no platform proposal",
+          "station real public proposal",
+          "station voted {\"yes\":28,\"all\":28,\"people\":28,\"votersFor\":28}",
+          "station funded from inventory",
+          "station escrow debits",
+          "station workers actually paid {\"used\":6,\"tries\":8,\"labor\":6,\"worker\":12,\"at\":[42,27],\"target\":2634}",
+          "station formally closed",
+          "two commissioned identities",
+          "passenger stations are not freight hubs",
+          "stations are not tracks and not a train",
+          "real worker available to build track",
+          "no metal => no rail works",
+          "first-track authorised on passenger certificates",
+          "complete continuous greenfield rail {\"stage\":{\"day\":104,\"stage\":\"两端实际轨道已接通，列车经营另验\",\"note\":null},\"worker\":false,\"at\":2634}",
+          "metal and individual rail wages reconcile",
+          "connected rail not yet a passenger service",
+          "separate train operating project {\"kind\":\"transit10\",\"wood\":12,\"money\":20,\"labor\":8,\"line\":{\"a\":3109,\"b\":2634,\"mode\":\"train\",\"people\":3},\"why\":\"近期真实通勤记录中 3 人能从这条线路节省时间并负担票价；拟开办往返客运（不是已登车人数）\"}",
+          "train real public proposal",
+          "train voted {\"yes\":28,\"all\":28,\"people\":28,\"votersFor\":28}",
+          "train funded from inventory",
+          "train escrow debits",
+          "train workers actually paid {\"used\":8,\"tries\":10,\"labor\":8,\"worker\":12,\"at\":[42,27],\"target\":2634}",
+          "train formally closed",
+          "new line has zero fabricated riders",
+          "first queuing without driver",
+          "absent driver means no ride and no fare",
+          "real rider queues",
+          "physical passenger arrived {\"line\":\"到达终点\",\"boarded\":1,\"completed\":1,\"driver\":21,\"career\":\"transit\",\"fares\":0.45,\"waiting\":{\"32\":{\"id\":32,\"stop\":3109,\"target\":2634,\"final\":2634,\"firm\":99001,\"day\":119,\"first\":118}}}",
+          "fare, driver wages and town treasury balance",
+          "destroyed registration suspends service without inventing trips"
+        ],
+        "openingDay": 70,
+        "stops": [
+          3109,
+          2634
+        ],
+        "town": 1,
+        "platformProject": {
+          "id": 11,
+          "wood": 8,
+          "paid": 8,
+          "labor": 6,
+          "workers": {
+            "12": 6
+          }
+        },
+        "track": {
+          "newTiles": 11,
+          "wood": 11,
+          "metal": 5.5,
+          "wages": 8.8,
+          "evidence": 11,
+          "terminals": [
+            "passenger:23",
+            "passenger:24"
+          ]
+        },
+        "trainProject": {
+          "id": 12,
+          "wood": 12,
+          "paid": 20,
+          "labor": 8,
+          "workers": {
+            "12": 8
+          }
+        },
+        "passenger": {
+          "boarded": 1,
+          "arrived": 1,
+          "fare": 0.45,
+          "driverWages": 1.8,
+          "stop": 2634
+        },
+        "budgets": {
+          "woodUsed": 31,
+          "metalUsed": 5.5,
+          "cashChange": -38.150000000000034
+        },
+        "line": "pt1"
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 59,
+          "grain.funded": 59,
+          "grain.dispatched": 44,
+          "grain.delivered": 57,
+          "grain.settled": 57
+        },
+        "sums": {
+          "grainCash": 201.47999999999993,
+          "grainBought": 109,
+          "grainReceived": 105
+        }
+      }
+    },
+    "paidMunicipalClock": {
+      "day": 0,
+      "result": {
+        "checks": [
+          "old placement accepts legal land without a generator",
+          "house requiring real power exists",
+          "new placement rejects generatorless catchment",
+          "real waterwheel site built in controlled catchment",
+          "eligible feeder with source and load is offered",
+          "eligible feeder reaches real source",
+          "eligible feeder reaches occupied home",
+          "real commissioned distribution building",
+          "unattended present source cannot deliver",
+          "same-day operator paid only once",
+          "metered end-load receives physically generated power",
+          "service receipt names the actual operator at the real station",
+          "operator actually left before closing",
+          "physically completed shift can settle after worker leaves",
+          "yesterday handoff cannot deliver on a new day",
+          "wage without physical phase handoff is not delivery",
+          "isolated flat test region found",
+          "two real industrial premises",
+          "road plan exists",
+          "physically valid initial untracked corridor {\"x0\":3,\"y0\":3,\"path\":[291,292,293,294,295,296,297,298,299],\"exp\":[291,292,293,294,295,296,297,298,299,300,301,302,303,304,305],\"checks\":[[291,true,null,1,1],[292,true,null,1,1],[293,true,null,1,1],[294,true,null,1,1],[295,true,null,1,1],[296,true,null,1,1],[297,true,null,1,1],[298,true,null,1,1],[299,true,null,1,1]],\"from\":387,\"to\":401}",
+          "real available builder",
+          "real shipment dispatched",
+          "physical freight pending",
+          "dated delivery receipt",
+          "first delivery by road cart",
+          "single receipt cannot open rail work",
+          "real shipment dispatched",
+          "physical freight pending",
+          "dated delivery receipt",
+          "second delivery by road cart",
+          "real cargo quantity conservation {\"wood0\":300,\"now\":300,\"receipts\":[{\"id\":\"l5\",\"day\":30,\"from\":\"audit sender\",\"to\":\"石原部落\",\"resource\":\"wood\",\"amount\":4,\"mode\":\"cart\",\"path\":[291,292,293,294,295,296,297,298,299],\"fromSite\":387,\"toSite\":401,\"originAccess\":[387,291],\"destinationAccess\":[299,396,397,398,399,400,401],\"depart\":28,\"rate\":4,\"trafficWaitDays\":0,\"trafficDetours\":0},{\"id\":\"l4\",\"day\":28,\"from\":\"audit sender\",\"to\":\"石原部落\",\"resource\":\"wood\",\"amount\":4,\"mode\":\"cart\",\"path\":[291,292,293,294,295,296,297,298,299],\"fromSite\":387,\"toSite\":401,\"originAccess\":[387,291],\"destinationAccess\":[299,396,397,398,399,400,401],\"depart\":26,\"rate\":4,\"trafficWaitDays\":0,\"trafficDetours\":0}]}",
+          "two different physical receipt dates",
+          "old rail cannot see a supply of initial legal terminals",
+          "cash floor denies initial transfer platforms",
+          "funded first-platform project opened without initial rail",
+          "not yet a real railway or a station",
+          "arrival and paid construction shift 0",
+          "partial station not registered",
+          "one worker not double booked 0",
+          "arrival and paid construction shift 1",
+          "one worker not double booked 1",
+          "arrival and paid construction shift 2",
+          "one worker not double booked 2",
+          "arrival and paid construction shift 3",
+          "one worker not double booked 3",
+          "two distinct freight-only platforms delivered",
+          "platform wages and materials conserved",
+          "original full-track escrow opens",
+          "paid physical laying shift 0",
+          "paid physical laying shift 1",
+          "paid physical laying shift 2",
+          "paid physical laying shift 3",
+          "paid physical laying shift 4",
+          "paid physical laying shift 5",
+          "paid physical laying shift 6",
+          "paid physical laying shift 7",
+          "paid physical laying shift 8",
+          "track is continuous in the real graph",
+          "full track budget conserved",
+          "real shipment dispatched",
+          "physical freight pending",
+          "dated delivery receipt",
+          "freight physically delivered by train",
+          "real home next to boarding district",
+          "valid bus commute pair",
+          "unconfirmed waiting label not counted",
+          "old sampler misses verified waiting",
+          "confirmed queue counted once",
+          "record is not a completed ride",
+          "genuine eligible second resident for driver",
+          "real commissioned bus in service-window fixture",
+          "eligible passenger actually queues",
+          "driver present at vehicle",
+          "real departure with ticket",
+          "no repeat daily movement or second fare/pay",
+          "paid real rider physically reaches destination"
+        ],
+        "powerSite": {
+          "old": {
+            "type": "substation",
+            "x": 44,
+            "y": 28,
+            "score": 7.212607383860756
+          },
+          "selected": {
+            "type": "substation",
+            "x": 43,
+            "y": 26,
+            "score": 8.552678066724715
+          },
+          "generator": 14,
+          "station": 15,
+          "actualGeneration": 7.141679999999999,
+          "metered": 7.141679999999999,
+          "pay": 1.1
+        },
+        "phasePower": {
+          "afterNightDeparture": 7.141679999999999,
+          "generated": 7.141679999999999
+        },
+        "corridor": {
+          "actual": 9,
+          "ends": [
+            291,
+            299
+          ],
+          "from": 16,
+          "to": 17
+        },
+        "freight": {
+          "lineTiles": 9,
+          "platforms": 2,
+          "stationShifts": 4,
+          "laid": 9,
+          "wages": 10.4,
+          "lastArrival": 4
+        },
+        "bus": {
+          "qualified": 1,
+          "boardingsCreated": 0
+        },
+        "phaseBus": {
+          "boarded": 1,
+          "arrived": 1,
+          "fare": 0.35,
+          "wage": 1.25,
+          "driver": 6,
+          "rider": 2
+        }
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 2,
+          "grain.funded": 2,
+          "grain.dispatched": 1,
+          "grain.delivered": 2,
+          "grain.settled": 2
+        },
+        "sums": {
+          "grainCash": 3.33,
+          "grainBought": 2,
+          "grainReceived": 2
+        }
+      }
+    },
+    "voluntaryService": {
+      "day": 70,
+      "result": {
+        "checks": [
+          "real host, legal office, protected guest household and footpaths located",
+          "guardianship, peace, real contact, populations qualify",
+          "two household majorities pass at baseline",
+          "host has grain and cash reserve",
+          "political council building predicate unchanged",
+          "candidate resolves actual host office",
+          "no-office town not given a fake office",
+          "insufficient real reserve cannot register",
+          "lack of host majority vetoes actual proposal",
+          "separate recorded votes",
+          "production daily planner registers after refusal cooldown; same carrier and real office",
+          "cannot collect at home or mint cargo",
+          "walker physically reaches office; exactly 2 grain removed and carried",
+          "cannot deliver from host office",
+          "receipt from real home enables expiring public-service affiliation",
+          "physical grain conserved through delivery",
+          "real travel, no fabricated cash",
+          "no fabricated merger, people, titles or household move",
+          "expiry restores unaffiliated administration without altering sovereignty"
+        ],
+        "host": 1,
+        "guest": 5,
+        "office": 23,
+        "home": 1,
+        "moves": 4,
+        "pop": 80,
+        "grainRemoved": 2,
+        "grainDelivered": 2,
+        "cashDelta": 0
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 59,
+          "grain.funded": 59,
+          "grain.dispatched": 44,
+          "grain.delivered": 57,
+          "grain.settled": 57
+        },
+        "sums": {
+          "grainCash": 201.47999999999993,
+          "grainBought": 109,
+          "grainReceived": 105
+        }
+      }
+    },
+    "industrialMaterials": {
+      "day": 60,
+      "result": {
+        "routes": {
+          "openEdges": 1,
+          "firstPairLegal": false
+        },
+        "oneAffordable": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "oneNeeded": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "noSaleableInventory": true,
+        "noCash": true,
+        "empty": true,
+        "unreachable": true,
+        "alternate": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "fullReversalBeforeTravel": true,
+        "receipt": {
+          "ledger": [
+            {
+              "day": 72,
+              "id": 1,
+              "from": 2,
+              "to": 1,
+              "goods": "steel",
+              "n": 1,
+              "price": 1.4,
+              "action": "签收"
+            },
+            {
+              "day": 71,
+              "id": 1,
+              "from": 2,
+              "to": 1,
+              "goods": "steel",
+              "n": 1,
+              "price": 1.4,
+              "action": "发货"
+            }
+          ],
+          "n": 1,
+          "sourceBefore": 4,
+          "sourceAfter": 3,
+          "buyerBefore": 0,
+          "buyerAfter": 1,
+          "sellerGain": 1.3999999999999986,
+          "duplicatePrevented": true
+        },
+        "boundary": "Paid steel received; no claim that this small fixture has a commissioned electric source or a plant site."
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 40,
+          "grain.funded": 40,
+          "grain.dispatched": 29,
+          "grain.delivered": 40,
+          "grain.settled": 40,
+          "material.accepted": 5,
+          "material.funded": 5,
+          "material.dispatched": 5,
+          "material.refunded": 1,
+          "material.delivered": 1,
+          "material.settled": 1
+        },
+        "sums": {
+          "grainCash": 148.60999999999999,
+          "grainBought": 80,
+          "grainReceived": 80,
+          "escrowIn": 7,
+          "sent.steel": 5,
+          "refunded": 1.4,
+          "cancelled.steel": 1,
+          "materialPaid": 1.4,
+          "received.steel": 1
+        }
+      }
+    },
+    "paidMaterialToWiredSite": {
+      "day": 1830,
+      "result": {
+        "fixedDay": 1830,
+        "steelOrder": 1,
+        "steelPrice": 1.4,
+        "steelSigned": 1,
+        "realPartsUsed": 1,
+        "realWireUsed": 2,
+        "source": 142,
+        "station": 223,
+        "newPlant": 236,
+        "sourceToStation": 19,
+        "stationToNewBuiltPlant": 15,
+        "crew": 3,
+        "shifts": 5,
+        "wages": 7.000000000000001,
+        "oldSiteUnmoved": true,
+        "industrialEnergyInjected": 0,
+        "siliconProducedByFixture": 0,
+        "boundary": "planned import, physical construction and reachability; current site staffing, electricity delivered and production are not claimed"
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "material.accepted": 1,
+          "material.funded": 1,
+          "material.dispatched": 1,
+          "material.delivered": 1,
+          "material.settled": 1
+        },
+        "sums": {
+          "escrowIn": 1.4,
+          "sent.steel": 1,
+          "materialPaid": 1.4,
+          "received.steel": 1
+        }
+      }
+    },
+    "constitution": {
+      "day": 70,
+      "result": {
+        "checks": [
+          "mature host and legal office 1",
+          "available officer 1",
+          "mature host and legal office 2",
+          "available officer 2",
+          "two actual home-origin employees located",
+          "no actual trade or paid commute cannot propose",
+          "actual employer wage and goods leave firm for 2 D71",
+          "actual employer wage and goods leave firm for 6 D71",
+          "actual employer wage and goods leave firm for 2 D72",
+          "actual employer wage and goods leave firm for 6 D72",
+          "actual employer wage and goods leave firm for 2 D73",
+          "actual employer wage and goods leave firm for 6 D73",
+          "actual two workers and three dated workdays constitute an auditable link",
+          "insolvent local cannot propose",
+          "diplomatic distrust cannot propose",
+          "bilateral plan from funded competent towns",
+          "officer cannot sign another towns office",
+          "first local household majority authorized by real officer",
+          "second majority rejected; no union, nor fee",
+          "actual employer wage and goods leave firm for 2 D110",
+          "actual employer wage and goods leave firm for 6 D110",
+          "actual employer wage and goods leave firm for 2 D111",
+          "actual employer wage and goods leave firm for 6 D111",
+          "actual employer wage and goods leave firm for 2 D112",
+          "actual employer wage and goods leave firm for 6 D112",
+          "actual daily planner reopens after cooling off",
+          "normal resident turn offers ratification",
+          "normal resident turn offers ratification",
+          "even unanimous proposals do not create sovereignty before service",
+          "actual employer wage and goods leave firm for 2 D121",
+          "withheld service if either treasury below protected floor",
+          "work town has a real residential address",
+          "actual employer wage and goods leave firm for 2 D122",
+          "different passport while home and workplace share town cannot activate public commuter benefit",
+          "actual employer wage and goods leave firm for 2 D123",
+          "charter activates after service only; same federal but distinct municipal sovereignty",
+          "each member pays .25; worker receives .50 in addition to actual employer wage; cash conserved",
+          "auditable grant with identities, allocation and amount",
+          "same signed shift cannot pay again",
+          "member government cannot declare internal conflict",
+          "no legacy imperial 7% remittance between consenting peers",
+          "federal roll is sum of unique member registers",
+          "metro counts only actually connected worker households, not both whole town rolls",
+          "actual employer wage and goods leave firm for 7 D123",
+          "new domestic-only payroll must not inflate a cross-center catchment",
+          "no birth, reassignment, house transfer or disappearance"
+        ],
+        "ids": [
+          1,
+          2
+        ],
+        "day": 123,
+        "union": "f1",
+        "seat": 1,
+        "sovereign": 60,
+        "metro": {
+          "centers": [
+            1,
+            2
+          ],
+          "verifiedHomeHouseholds": 2,
+          "workers": 2,
+          "servedResidents": 16
+        },
+        "paid": 0.5,
+        "receipt": {
+          "day": 123,
+          "union": "f1",
+          "person": 2,
+          "firm": 99872,
+          "from": 1,
+          "to": 2,
+          "left": 0.25,
+          "right": 0.25,
+          "received": 0.5
+        },
+        "people": 80
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 59,
+          "grain.funded": 59,
+          "grain.dispatched": 44,
+          "grain.delivered": 57,
+          "grain.settled": 57
+        },
+        "sums": {
+          "grainCash": 201.47999999999993,
+          "grainBought": 109,
+          "grainReceived": 105
+        }
+      }
+    },
+    "fieldCrop": {
+      "day": 70,
+      "result": {
+        "checks": [
+          "真实产权及家庭存在",
+          "原田两季未做满不扩张",
+          "非产权本人不能擅开田",
+          "无个人、同住或实存耐用工具时不提案",
+          "存在真实可达且未占用的同辖区邻地",
+          "本人在家领取既有耐用农具和两份实木",
+          "两次实际农具寿命和两木离开原库存，无新工具",
+          "备料拿走的口粮来自家庭余粮，至少保留三份每人",
+          "同人同日不能再领一套",
+          "真实携带的耗材抵田后施工第一班",
+          "第二班消耗第二木，原农具不重复扣/凭空返还",
+          "首个清垦工班只登记未完工",
+          "首班实耗1木1工具",
+          "一名工人一天不能在副田重复劳动",
+          "第二个真实工班完成、实耗第二份木",
+          "野采土地改农田后不保留同时产两份粮的容量",
+          "农户自带实物播种 0",
+          "农户自带实物播种 1",
+          "农户自带实物播种 2",
+          "农户自带实物播种 3",
+          "4个播种单位真实自携粮被扣除",
+          "不可越过单个已开垦地面积",
+          "实际季节工作 spring0",
+          "实际季节工作 spring1",
+          "实际季节工作 spring2",
+          "实际季节工作 spring3",
+          "实际季节工作 summer0",
+          "实际季节工作 summer1",
+          "实际季节工作 summer2",
+          "实际季节工作 summer3",
+          "春、夏工班分别实记",
+          "未到成熟期不可收",
+          "到场完成一次秋收",
+          "总收=待取食粮+待运实物税+原地留种",
+          "地头收获不直接加国库、家仓、居民口粮",
+          "不能重收",
+          "在田才可实际领取；田头库减=个人所得",
+          "实物税在途不算国库",
+          "到真实公库坐标后才入公仓"
+        ],
+        "capBefore": 4,
+        "wood": 2,
+        "tools": 1,
+        "sown": 4,
+        "shifts": 8,
+        "fieldGross": 91,
+        "heldSeed": 4,
+        "publicDelivery": 4,
+        "fieldFood": 65,
+        "previousLevy": 18
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "grain.accepted": 59,
+          "grain.funded": 59,
+          "grain.dispatched": 44,
+          "grain.delivered": 57,
+          "grain.settled": 57
+        },
+        "sums": {
+          "grainCash": 201.47999999999993,
+          "grainBought": 109,
+          "grainReceived": 105
+        }
+      }
+    },
+    "industrialSiting": {
+      "day": 1830,
+      "result": [
+        {
+          "town": 1,
+          "alternativeOrigins": [],
+          "old": 109,
+          "plan": null,
+          "station": null,
+          "newProject": null,
+          "verifiedRoute": null,
+          "materialAfter": [
+            1,
+            2,
+            1
+          ],
+          "reason": "缺合规工业用地或现有电源→配电站→厂址的可达线路",
+          "oldStayed": true
+        },
+        {
+          "town": 2,
+          "alternativeOrigins": [
+            {
+              "origin": 225,
+              "plot": [
+                132,
+                49
+              ],
+              "poweredRoad": 11
+            },
+            {
+              "origin": 166,
+              "plot": [
+                132,
+                49
+              ],
+              "poweredRoad": 11
+            },
+            {
+              "origin": 231,
+              "plot": [
+                132,
+                49
+              ],
+              "poweredRoad": 11
+            },
+            {
+              "origin": 158,
+              "plot": [
+                132,
+                49
+              ],
+              "poweredRoad": 11
+            }
+          ],
+          "old": 225,
+          "plan": [
+            127,
+            45
+          ],
+          "station": 223,
+          "newProject": 236,
+          "verifiedRoute": 15,
+          "materialAfter": [
+            0,
+            0,
+            0
+          ],
+          "reason": null,
+          "oldStayed": true
+        }
+      ],
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {},
+        "sums": {}
+      }
+    },
+    "paidIndustrialShifts": {
+      "day": 1830,
+      "result": {
+        "receipts": [
+          {
+            "n": 2,
+            "price": 16.31,
+            "id": 1
+          },
+          {
+            "n": 2,
+            "price": 17.64,
+            "id": 2
+          }
+        ],
+        "paidSales": 33.95,
+        "sellerCashBefore": 7,
+        "sellerCashAfter": 38.150000000000006,
+        "shifts": 2,
+        "wages": 2.8,
+        "workers": [
+          3,
+          7
+        ],
+        "serverMade": 4,
+        "sellerServerAfter": 6,
+        "chipsUsed": 4,
+        "partsUsed": 2,
+        "powerUsed": 2.4,
+        "wear": 2,
+        "negativeGuards": {
+          "noPower": true,
+          "noInputs": true,
+          "noCash": true,
+          "fullStock": true,
+          "noDemand": true,
+          "noFeeder": true,
+          "broken": true,
+          "smallFloor": true,
+          "sameWorker": true,
+          "noCooling": true,
+          "staleSalesExpire": true
+        }
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {
+          "material.accepted": 2,
+          "material.funded": 2,
+          "material.dispatched": 2,
+          "material.delivered": 2,
+          "material.settled": 2,
+          "industry.produce": 2
+        },
+        "sums": {
+          "escrowIn": 33.95,
+          "sent.server": 4,
+          "materialPaid": 33.95,
+          "received.server": 4,
+          "output.server": 4,
+          "input.part": 2,
+          "input.chip": 4,
+          "wages": 2.8,
+          "grainWages": 0,
+          "energy": 2.4,
+          "water": 0,
+          "wear": 2
+        }
+      }
+    },
+    "paidGrid:naturalBallot": {
+      "day": 1830,
+      "result": {
+        "day": 1830,
+        "mode": "naturalBallot",
+        "checks": [
+          "real wafer is proposed from a surviving station",
+          "actual lawful path has 23 edges; ordinary feeder impossible",
+          "cannot draw from foreign land",
+          "existing real eligible builder on record",
+          "real council accepts novel project and cost",
+          "cannot fund before the vote",
+          "native electorate voted"
+        ],
+        "snapshotOpen": "roadWiden",
+        "ballot": {
+          "phase": "funding",
+          "yes": 102,
+          "all": 135,
+          "supporters": 64
+        },
+        "unlocked": true,
+        "stage": {
+          "sources": [
+            {
+              "who": 168,
+              "amount": 0.3748653162584276,
+              "left": 0.3748653162584276
+            },
+            {
+              "who": 239,
+              "amount": 0.9010838647130335,
+              "left": 0.9010838647130335
+            },
+            {
+              "who": 249,
+              "amount": 0.12405081902853898,
+              "left": 0.12405081902853898
+            }
+          ],
+          "lifetime": {
+            "168": 0.3748653162584276,
+            "239": 0.9010838647130335,
+            "249": 0.12405081902853898
+          },
+          "stages": [],
+          "fundingDay": 1833,
+          "begun": true
+        },
+        "escrow": {
+          "money": 1.4000000000000001,
+          "wood": 1,
+          "metal": 0.25,
+          "wire": 1,
+          "food": 0
+        },
+        "project": {
+          "kind": "utility10",
+          "utility": {
+            "type": "fieldCable215",
+            "x": 132,
+            "y": 57,
+            "from": 223,
+            "to": 225,
+            "path": [
+              10490,
+              10491,
+              10492,
+              10493,
+              10494,
+              10495,
+              10303,
+              10304,
+              10112,
+              9920,
+              9921,
+              9922,
+              9730,
+              9731,
+              9732,
+              9733,
+              9925,
+              10117,
+              10309,
+              10501,
+              10693,
+              10885,
+              11077,
+              11076
+            ]
+          },
+          "money": 8.4,
+          "wood": 6,
+          "labor": 6,
+          "food": 0,
+          "why": "实体配电支线 223→225，23格、6段；每段消耗1电缆、1木、0.25金属及实名工薪，未验收不送电。",
+          "score": 6.2
+        },
+        "stockCashBeforeAllocation": 0,
+        "note": "Forced proposal slot and voting date in this disposable clone; original people, ballots, budgets and wages. Not a naturally chosen proposal."
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {},
+        "sums": {}
+      }
+    },
+    "paidGrid:refund": {
+      "day": 1830,
+      "result": {
+        "mode": "refund",
+        "checks": [
+          "real wafer is proposed from a surviving station",
+          "actual lawful path has 23 edges; ordinary feeder impossible",
+          "cannot draw from foreign land",
+          "existing real eligible builder on record",
+          "real council accepts novel project and cost",
+          "cannot fund before the vote",
+          "native electorate voted",
+          "existing cash rather than money creation supplies the controlled matched budget",
+          "protected treasury cannot pay next wage",
+          "observable consenting household exists",
+          "only the actual recorded supporter contributes under protected floor",
+          "unspent private cash returns to original supporter",
+          "unspent material returned with no completed line"
+        ],
+        "ballot": {
+          "phase": "funding",
+          "yes": 102,
+          "all": 135,
+          "supporters": 64
+        },
+        "refund": 0
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {},
+        "sums": {}
+      }
+    },
+    "paidGrid:build": {
+      "day": 1830,
+      "result": {
+        "mode": "build",
+        "checks": [
+          "real wafer is proposed from a surviving station",
+          "actual lawful path has 23 edges; ordinary feeder impossible",
+          "cannot draw from foreign land",
+          "existing real eligible builder on record",
+          "real council accepts novel project and cost",
+          "cannot fund before the vote",
+          "native electorate voted",
+          "existing cash rather than money creation supplies the controlled matched budget",
+          "protected treasury cannot pay next wage",
+          "wages in escrow, no wire => no shovel or power",
+          "next installment funded without paying full budget 0",
+          "offsite shift does not pay or complete 0",
+          "real onsite paid stage 0",
+          "no second wage for the same person/day 0",
+          "incomplete cable cannot energize anything 0",
+          "next installment funded without paying full budget 1",
+          "offsite shift does not pay or complete 1",
+          "real onsite paid stage 1",
+          "no second wage for the same person/day 1",
+          "incomplete cable cannot energize anything 1",
+          "next installment funded without paying full budget 2",
+          "offsite shift does not pay or complete 2",
+          "real onsite paid stage 2",
+          "no second wage for the same person/day 2",
+          "incomplete cable cannot energize anything 2",
+          "next installment funded without paying full budget 3",
+          "offsite shift does not pay or complete 3",
+          "real onsite paid stage 3",
+          "no second wage for the same person/day 3",
+          "incomplete cable cannot energize anything 3",
+          "next installment funded without paying full budget 4",
+          "offsite shift does not pay or complete 4",
+          "real onsite paid stage 4",
+          "no second wage for the same person/day 4",
+          "incomplete cable cannot energize anything 4",
+          "next installment funded without paying full budget 5",
+          "offsite shift does not pay or complete 5",
+          "real onsite paid stage 5",
+          "no second wage for the same person/day 5",
+          "signed contractor receipts commission a real nonteleport cable",
+          "total cash held by participants and escrow balances",
+          "six paid wages and full materials obey conservation",
+          "real commissioned route is exactly 23; unrelated distance thresholds unchanged",
+          "broken ownership interrupts physical cable",
+          "commissioning a cable without signed grid operator delivers no usable feeder",
+          "real waterwheel + staffed connected station funds live wafer feeder",
+          "new physical cable yields genuine eligible silicon job"
+        ],
+        "ballot": {
+          "phase": "funding",
+          "yes": 102,
+          "all": 135,
+          "supporters": 64
+        },
+        "originalCash": 4.394975045197677,
+        "controlledTransfer": 12.405024964802319,
+        "stagePayments": [
+          {
+            "day": 1834,
+            "site": 10494,
+            "treasury": 8.400000010000001,
+            "escrow": 0,
+            "pay": 1.4000000000000001
+          },
+          {
+            "day": 1835,
+            "site": 10112,
+            "treasury": 8.400000010000001,
+            "escrow": 0,
+            "pay": 1.4000000000000001
+          },
+          {
+            "day": 1836,
+            "site": 9730,
+            "treasury": 8.400000010000001,
+            "escrow": 0,
+            "pay": 1.4000000000000004
+          },
+          {
+            "day": 1837,
+            "site": 9925,
+            "treasury": 8.400000010000001,
+            "escrow": 0,
+            "pay": 1.4000000000000004
+          },
+          {
+            "day": 1838,
+            "site": 10693,
+            "treasury": 8.400000010000001,
+            "escrow": 0,
+            "pay": 1.4000000000000004
+          },
+          {
+            "day": 1839,
+            "site": 11076,
+            "treasury": 8.400000010000001,
+            "escrow": 0,
+            "pay": 1.3999999999999995
+          }
+        ],
+        "cost": {
+          "wages": 8.4,
+          "wood": 6,
+          "metal": 1.5,
+          "wire": 6
+        },
+        "cable": {
+          "from": 223,
+          "to": 225,
+          "path": [
+            10490,
+            10491,
+            10492,
+            10493,
+            10494,
+            10495,
+            10303,
+            10304,
+            10112,
+            9920,
+            9921,
+            9922,
+            9730,
+            9731,
+            9732,
+            9733,
+            9925,
+            10117,
+            10309,
+            10501,
+            10693,
+            10885,
+            11077,
+            11076
+          ],
+          "length": 23,
+          "capacityPerDay": 2
+        },
+        "measured": {
+          "generated": 7.141679999999999,
+          "ordinary": 6.141679999999999,
+          "industrial": 1,
+          "own": true,
+          "feeder": {
+            "from": 223,
+            "to": 225,
+            "key": "wafer",
+            "live": true
+          },
+          "industryMaterial": 0,
+          "funding": null
+        },
+        "note": "Forced vote and moved a real eligible builder to each site, transferred existing household money in finite installments; no minting or gifts. Conditional engineering proof, not spontaneous construction."
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {},
+        "sums": {}
+      }
+    },
+    "urbanDistrict": {
+      "day": 14,
+      "result": {
+        "checks": [
+          "two separate legal test neighborhoods; remote job patch farther than existing vacancies",
+          "genuine touching, registered housing and workplace footprints",
+          "genuine touching, registered housing and workplace footprints",
+          "local workers, provider, applicant and builder available",
+          "remote neighborhoods existing legal beds fully occupied",
+          "two built components with same municipal registration are not one city by label",
+          "one day of real work still insufficient to join centers",
+          "three dated two-way commutes join two physically distinct employed centers",
+          "metro count equals unique housed members only, not world or municipal total",
+          "native planner recognizes an actual homeless applicant",
+          "work and buildings alone do not authorize new fringe land without past delivered spare water",
+          "real paid well shift actually delivered water and retains measurable spare capacity",
+          "existing automatic construction offer selects a legal job-center plot beyond old central radius",
+          "same remote parcel was unreachable by old candidate search",
+          "one standard paid house, not free apartment capacity",
+          "no treasury headroom: no infill",
+          "outside jurisdiction excluded even when real jobs and utility exist",
+          "original civic proposal accepted",
+          "real vote and public appropriation cleared",
+          "no housing capacity until all shifts performed",
+          "authorized onsite paid labor 0",
+          "authorized onsite paid labor 1",
+          "authorized onsite paid labor 2",
+          "authorized onsite paid labor 3",
+          "materials and wages cleared; four shifts produced exactly one municipally registered house",
+          "actual finish does not create phantom residents",
+          "original whole-household reservation succeeds",
+          "reservation or a distant household is not settled",
+          "occupied via real arrival with fee to local treasury; no newly invented citizen"
+        ],
+        "city": {
+          "id": 11,
+          "components": [
+            11,
+            14
+          ],
+          "municipalLand": [
+            1
+          ],
+          "lawfullyHoused": 25,
+          "occupiedHomes": 4,
+          "overcrowdingExcluded": 0,
+          "paidWorkSites": 2,
+          "employmentCenters": 2,
+          "verifiedCrossCenterWorkers": 4,
+          "directCommuterHouseholdResidents": 25,
+          "polycentric": true,
+          "registeredByTown": {
+            "1": 18,
+            "2": 2,
+            "3": 3,
+            "4": 2
+          },
+          "registeredBySovereign": {
+            "1": 18,
+            "2": 2,
+            "3": 3,
+            "4": 2
+          }
+        },
+        "newHome": {
+          "site": 18,
+          "beds": 8,
+          "occupants": 1,
+          "wood": 5,
+          "wages": 8,
+          "shifts": 4,
+          "fee": 0.6000000000000227,
+          "legacyRadius": 10,
+          "distanceFromSeat": 42
+        },
+        "water": {
+          "day": 21,
+          "site": 17,
+          "town": 1,
+          "person": 16,
+          "served": 8.8,
+          "spare": 3.1999999999999993
+        },
+        "population": 80,
+        "day": 28
+      },
+      "audit": {
+        "errors": 0,
+        "issues": [],
+        "counts": {},
+        "sums": {}
+      }
+    }
+  },
+  "errors": {}
+}

@@ -1,0 +1,51 @@
+{
+  "baseline": {
+    "checks": [
+      "real host, legal office, protected guest household and footpaths located",
+      "guardianship, peace, real contact, populations qualify",
+      "two household majorities pass at baseline",
+      "host has grain and cash reserve",
+      "political council building predicate unchanged",
+      "baseline later global rejects town despite real office",
+      "baseline despite valid votes and resources no case"
+    ],
+    "day": 70,
+    "host": 1,
+    "office": 23,
+    "guest": 5,
+    "pageErrors": []
+  },
+  "candidate": {
+    "checks": [
+      "real host, legal office, protected guest household and footpaths located",
+      "guardianship, peace, real contact, populations qualify",
+      "two household majorities pass at baseline",
+      "host has grain and cash reserve",
+      "political council building predicate unchanged",
+      "candidate resolves actual host office",
+      "no-office town not given a fake office",
+      "insufficient real reserve cannot register",
+      "lack of host majority vetoes actual proposal",
+      "separate recorded votes",
+      "production daily planner registers after refusal cooldown; same carrier and real office",
+      "cannot collect at home or mint cargo",
+      "walker physically reaches office; exactly 2 grain removed and carried",
+      "cannot deliver from host office",
+      "receipt from real home enables expiring public-service affiliation",
+      "physical grain conserved through delivery",
+      "real travel, no fabricated cash",
+      "no fabricated merger, people, titles or household move",
+      "expiry restores unaffiliated administration without altering sovereignty"
+    ],
+    "host": 1,
+    "guest": 5,
+    "office": 23,
+    "home": 1,
+    "moves": 4,
+    "pop": 80,
+    "grainRemoved": 2,
+    "grainDelivered": 2,
+    "cashDelta": 0,
+    "pageErrors": []
+  }
+}

@@ -1,0 +1,45 @@
+#reset{display:inline-block!important}
+#cityDesk9{background:#2d695c!important;color:#eafff5!important;font-weight:700}
+#lifePanel .v9-desk{font-size:13px;color:#c4d6dc}
+#lifePanel .v9-intro{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:1px 0 14px}
+#lifePanel .v9-intro h2{font-size:24px;color:#e1f3de}
+#lifePanel .v9-intro small{color:#a0dcc7;letter-spacing:.12em}
+#lifePanel .v9-intro select{width:auto;max-width:48%}
+#lifePanel .v9-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:5px 0 15px}
+#lifePanel .v9-card{border:1px solid #35505e;background:#1b3540;border-radius:8px;padding:10px;min-width:0}
+#lifePanel .v9-card small,#lifePanel .v9-card span{display:block;color:#a9c0c7;font-size:11px}
+#lifePanel .v9-card strong{display:block;font-size:21px;font-weight:650;color:#a8efd1;margin:2px 0}
+#lifePanel .v9-columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#lifePanel .v9-columns section{display:block;min-width:0}
+#lifePanel .v9-columns section+section{border-left:1px solid #38515e;padding-left:18px}
+#lifePanel .v9-columns section h3{margin-top:17px}
+#lifePanel .v9-policies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#lifePanel .v9-policies button{text-align:left;padding:9px;min-height:65px}
+#lifePanel .v9-policies small{display:block;line-height:1.4;margin-top:4px;font-size:11px}
+#lifePanel .v9-policies .chosen{background:#285b50;opacity:1}
+#lifePanel .v9-project{padding:12px;background:#223c43;border:1px solid #4c6a6a;border-radius:8px;margin:8px 0}
+#lifePanel .v9-project p{margin:5px 0}
+#lifePanel .v9-era{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+#lifePanel .v9-era span{background:#162b36;color:#9daeb7;padding:7px 3px;text-align:center;border-radius:5px;font-size:11px}
+#lifePanel .v9-era .ready{background:#5a4929;color:#ffe5a5}
+#lifePanel .v9-era .done{background:#28574b;color:#e3ffeb}
+#lifePanel .v9-condition,#lifePanel .v9-row{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid #36505d;padding:6px 0}
+#lifePanel .v9-condition b{color:#d1a76d;font-size:11px}
+#lifePanel .v9-condition b.done{color:#9ce0b8}
+#lifePanel .v9-columns .v9-cards{grid-template-columns:1fr 1fr}
+@media(max-width:700px){
+ #lifePanel .v9-columns{grid-template-columns:1fr}
+ #lifePanel .v9-columns section+section{border:0;padding:0}
+ #lifePanel .v9-card{padding:7px}
+ #lifePanel .v9-card strong{font-size:16px}
+ #lifePanel .v9-desk .v9-intro h2{font-size:17px}
+ #lifePanel .v9-intro{gap:6px}
+ #lifePanel nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+#v9WorldDialog{max-width:min(400px,90vw);background:#16313a;color:#e2f3e6;border-radius:12px;border:1px solid #598378;padding:24px}
+#v9WorldDialog::backdrop{background:#07151bae}
+#v9WorldDialog h2{margin:0 0 8px;color:#b9e7cc}
+#v9WorldDialog p{line-height:1.6}
+#v9WorldDialog label{display:grid;grid-template-columns:1fr 2fr;align-items:center;margin:9px 0;gap:12px}
+#v9WorldDialog .lf-buttons{display:flex;gap:10px;margin-top:16px}

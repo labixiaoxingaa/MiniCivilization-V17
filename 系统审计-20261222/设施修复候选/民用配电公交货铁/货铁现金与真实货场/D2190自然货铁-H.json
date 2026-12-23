@@ -1,0 +1,1733 @@
+{
+  "variant": "H",
+  "baseDay": 2190,
+  "sourceSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+  "H_SHA256": "9ab0ff0ab1fa03a9532782c26c160445d7f617e2f4f2a83bbe46db2cea3342e0",
+  "mode": "原档只读，不造订单、不干预；每期恢复同一世界",
+  "snaps": [
+    {
+      "day": 2205,
+      "pop": 418,
+      "rail": 0,
+      "log": {
+        "arrived": 34,
+        "publicInvoice": 0,
+        "centres": 31,
+        "other": 3,
+        "trains": 0
+      },
+      "freight": {
+        "built": 1,
+        "available": 0,
+        "inUse": 0,
+        "returning": 1,
+        "availableCapacity": 0,
+        "activeDemand": 3,
+        "workshops": 0,
+        "truckTrips": 21,
+        "truckUnits": 42,
+        "relayTrips": 21,
+        "relayUnits": 42,
+        "cartTrips": 3907,
+        "cartUnits": 17438.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 5,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 8,
+          "links": [],
+          "last": null,
+          "offer": {
+            "total": 44,
+            "ids": [
+              "l3949",
+              "l3953",
+              "l3960",
+              "l3963"
+            ],
+            "dates": 4,
+            "ok": true
+          },
+          "project": {
+            "kind": "utility10",
+            "type": "fieldCable215",
+            "phase": "funding",
+            "used": 1,
+            "need": 6
+          }
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": []
+    },
+    {
+      "day": 2235,
+      "pop": 420,
+      "rail": 0,
+      "log": {
+        "arrived": 95,
+        "publicInvoice": 0,
+        "centres": 89,
+        "other": 6,
+        "trains": 0
+      },
+      "freight": {
+        "built": 1,
+        "available": 1,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 24,
+        "activeDemand": 4,
+        "workshops": 0,
+        "truckTrips": 25,
+        "truckUnits": 50,
+        "relayTrips": 25,
+        "relayUnits": 50,
+        "cartTrips": 3964,
+        "cartUnits": 17758.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 0,
+        "trainUnits": 0
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 12,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 28,
+          "links": [],
+          "last": 2228,
+          "offer": null,
+          "project": {
+            "kind": "utility10",
+            "type": "fieldRail216",
+            "phase": "funding",
+            "used": 4,
+            "need": 13
+          }
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 2,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": [
+        {
+          "id": 645,
+          "day": 2228,
+          "town": 2,
+          "kind": "utility10",
+          "state": "提案",
+          "reason": "洛洛 240：粮企#337 → 本镇公库有实名实收106单位、10个交付日；两端用合法货场用地或表决划出两格公路限时装卸区，逐格施工，不征作私宅。",
+          "delta": {
+            "wood": 13,
+            "money": 10.4,
+            "food": 0,
+            "labor": 13
+          }
+        }
+      ]
+    },
+    {
+      "day": 2280,
+      "pop": 431,
+      "rail": 9,
+      "log": {
+        "arrived": 182,
+        "publicInvoice": 0,
+        "centres": 173,
+        "other": 9,
+        "trains": 21
+      },
+      "freight": {
+        "built": 1,
+        "available": 1,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 24,
+        "activeDemand": 4,
+        "workshops": 0,
+        "truckTrips": 27,
+        "truckUnits": 54,
+        "relayTrips": 27,
+        "relayUnits": 54,
+        "cartTrips": 4028,
+        "cartUnits": 18014.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 21,
+        "trainUnits": 108
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 20,
+          "links": [],
+          "last": null,
+          "offer": {
+            "total": 26,
+            "ids": [
+              "l3946",
+              "l3950",
+              "l3986",
+              "l3989",
+              "l4071",
+              "l4093",
+              "l4096"
+            ],
+            "dates": 7,
+            "ok": true
+          },
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 58,
+          "links": [
+            {
+              "id": 645,
+              "fromFirm": 337,
+              "from": 11260,
+              "to": 11247,
+              "a": 11259,
+              "b": 11637,
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "bays": [
+                "curb:2:11259:645",
+                "curb:2:11637:645"
+              ],
+              "kinds": [
+                "signed curb",
+                "signed curb"
+              ],
+              "opened": 2247,
+              "backing": {
+                "total": 106,
+                "ids": [
+                  "l3949",
+                  "l3953",
+                  "l3960",
+                  "l3963",
+                  "l3981",
+                  "l3983",
+                  "l3985",
+                  "l3995",
+                  "l4005",
+                  "l4007"
+                ],
+                "dates": 10,
+                "ok": true
+              },
+              "crew": [
+                {
+                  "day": 2232,
+                  "worker": 29,
+                  "site": 11259,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2233,
+                  "worker": 29,
+                  "site": 11259,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2234,
+                  "worker": 29,
+                  "site": 11637,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2235,
+                  "worker": 29,
+                  "site": 11637,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2237,
+                  "worker": 29,
+                  "site": 11259,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2238,
+                  "worker": 29,
+                  "site": 11451,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2239,
+                  "worker": 29,
+                  "site": 11643,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2240,
+                  "worker": 29,
+                  "site": 11642,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2241,
+                  "worker": 29,
+                  "site": 11641,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2242,
+                  "worker": 29,
+                  "site": 11640,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2244,
+                  "worker": 29,
+                  "site": 11639,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2245,
+                  "worker": 29,
+                  "site": 11638,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2246,
+                  "worker": 29,
+                  "site": 11637,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                }
+              ],
+              "funders": [
+                {
+                  "who": 29,
+                  "n": 0.8
+                },
+                {
+                  "who": 29,
+                  "n": 0.32650604509701897
+                },
+                {
+                  "who": 142,
+                  "n": 0.4734939549029811
+                },
+                {
+                  "who": 7,
+                  "n": 0.27206499999999995
+                },
+                {
+                  "who": 29,
+                  "n": 0.527935
+                },
+                {
+                  "who": 7,
+                  "n": 0.21007550100000005
+                },
+                {
+                  "who": 29,
+                  "n": 0.34555895490298094
+                },
+                {
+                  "who": 78,
+                  "n": 0.24436554409701905
+                },
+                {
+                  "who": 7,
+                  "n": 0.04145905349540016
+                },
+                {
+                  "who": 142,
+                  "n": 0.7585409465045999
+                },
+                {
+                  "who": 7,
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.26793460590009843
+                },
+                {
+                  "who": 7,
+                  "n": 0.19479844462615753
+                },
+                {
+                  "who": 82,
+                  "n": 0.3372669494737441
+                },
+                {
+                  "who": 7,
+                  "n": 0.050059561922421385
+                },
+                {
+                  "who": 59,
+                  "n": 0.42398305161272387
+                },
+                {
+                  "who": 129,
+                  "n": 0.32595738646485484
+                },
+                {
+                  "who": "town",
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.17322959752657852
+                },
+                {
+                  "who": 7,
+                  "n": 0.18509298124999987
+                },
+                {
+                  "who": 142,
+                  "n": 0.4416774212234217
+                },
+                {
+                  "who": "town",
+                  "n": 0.6822289847370442
+                },
+                {
+                  "who": 177,
+                  "n": 0.11777101526295586
+                }
+              ],
+              "loads": 21,
+              "delivered": 108,
+              "last": 2279,
+              "arrivals": [
+                {
+                  "id": "l4077",
+                  "day": 2254,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2254,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2254,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4078",
+                  "day": 2255,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2255,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2255,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4081",
+                  "day": 2257,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2257,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2257,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4082",
+                  "day": 2258,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2258,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2258,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4085",
+                  "day": 2259,
+                  "n": 10,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2259,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2259,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4087",
+                  "day": 2260,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2260,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2260,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4088",
+                  "day": 2261,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2261,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2261,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4089",
+                  "day": 2262,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2262,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2262,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4097",
+                  "day": 2267,
+                  "n": 12,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2267,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2267,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4102",
+                  "day": 2269,
+                  "n": 8,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2269,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2269,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4103",
+                  "day": 2270,
+                  "n": 12,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2270,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2270,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4109",
+                  "day": 2272,
+                  "n": 8,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2272,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2272,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4110",
+                  "day": 2273,
+                  "n": 8,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2273,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2273,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4112",
+                  "day": 2274,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2274,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2274,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4117",
+                  "day": 2276,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2276,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2276,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4120",
+                  "day": 2277,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2277,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2277,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4124",
+                  "day": 2278,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2278,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2278,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4125",
+                  "day": 2279,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2279,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2279,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                }
+              ]
+            }
+          ],
+          "last": 2228,
+          "offer": null,
+          "project": {
+            "kind": "maintenance",
+            "type": null,
+            "phase": "debate",
+            "used": 0,
+            "need": 2
+          }
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 10,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "roadWiden",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 4
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": [
+        {
+          "id": 645,
+          "day": 2228,
+          "town": 2,
+          "kind": "utility10",
+          "state": "提案",
+          "reason": "洛洛 240：粮企#337 → 本镇公库有实名实收106单位、10个交付日；两端用合法货场用地或表决划出两格公路限时装卸区，逐格施工，不征作私宅。",
+          "delta": {
+            "wood": 13,
+            "money": 10.4,
+            "food": 0,
+            "labor": 13
+          }
+        }
+      ]
+    },
+    {
+      "day": 2310,
+      "pop": 441,
+      "rail": 9,
+      "log": {
+        "arrived": 245,
+        "publicInvoice": 0,
+        "centres": 234,
+        "other": 11,
+        "trains": 36
+      },
+      "freight": {
+        "built": 1,
+        "available": 1,
+        "inUse": 0,
+        "returning": 0,
+        "availableCapacity": 24,
+        "activeDemand": 4,
+        "workshops": 0,
+        "truckTrips": 27,
+        "truckUnits": 54,
+        "relayTrips": 27,
+        "relayUnits": 54,
+        "cartTrips": 4076,
+        "cartUnits": 18202.568369206478,
+        "porterTrips": 21,
+        "porterUnits": 45.85199999999999,
+        "trainTrips": 36,
+        "trainUnits": 186
+      },
+      "town": [
+        {
+          "id": 1,
+          "tech": true,
+          "cargo": 26,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "transit10",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 6
+          }
+        },
+        {
+          "id": 2,
+          "tech": true,
+          "cargo": 73,
+          "links": [
+            {
+              "id": 645,
+              "fromFirm": 337,
+              "from": 11260,
+              "to": 11247,
+              "a": 11259,
+              "b": 11637,
+              "path": [
+                11259,
+                11451,
+                11643,
+                11642,
+                11641,
+                11640,
+                11639,
+                11638,
+                11637
+              ],
+              "bays": [
+                "curb:2:11259:645",
+                "curb:2:11637:645"
+              ],
+              "kinds": [
+                "signed curb",
+                "signed curb"
+              ],
+              "opened": 2247,
+              "backing": {
+                "total": 106,
+                "ids": [
+                  "l3949",
+                  "l3953",
+                  "l3960",
+                  "l3963",
+                  "l3981",
+                  "l3983",
+                  "l3985",
+                  "l3995",
+                  "l4005",
+                  "l4007"
+                ],
+                "dates": 10,
+                "ok": true
+              },
+              "crew": [
+                {
+                  "day": 2232,
+                  "worker": 29,
+                  "site": 11259,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2233,
+                  "worker": 29,
+                  "site": 11259,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2234,
+                  "worker": 29,
+                  "site": 11637,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2235,
+                  "worker": 29,
+                  "site": 11637,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2237,
+                  "worker": 29,
+                  "site": 11259,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2238,
+                  "worker": 29,
+                  "site": 11451,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2239,
+                  "worker": 29,
+                  "site": 11643,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2240,
+                  "worker": 29,
+                  "site": 11642,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2241,
+                  "worker": 29,
+                  "site": 11641,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2242,
+                  "worker": 29,
+                  "site": 11640,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2244,
+                  "worker": 29,
+                  "site": 11639,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2245,
+                  "worker": 29,
+                  "site": 11638,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                },
+                {
+                  "day": 2246,
+                  "worker": 29,
+                  "site": 11637,
+                  "wage": 0.8,
+                  "wood": 1,
+                  "wire": 0,
+                  "metal": 0.5
+                }
+              ],
+              "funders": [
+                {
+                  "who": 29,
+                  "n": 0.8
+                },
+                {
+                  "who": 29,
+                  "n": 0.32650604509701897
+                },
+                {
+                  "who": 142,
+                  "n": 0.4734939549029811
+                },
+                {
+                  "who": 7,
+                  "n": 0.27206499999999995
+                },
+                {
+                  "who": 29,
+                  "n": 0.527935
+                },
+                {
+                  "who": 7,
+                  "n": 0.21007550100000005
+                },
+                {
+                  "who": 29,
+                  "n": 0.34555895490298094
+                },
+                {
+                  "who": 78,
+                  "n": 0.24436554409701905
+                },
+                {
+                  "who": 7,
+                  "n": 0.04145905349540016
+                },
+                {
+                  "who": 142,
+                  "n": 0.7585409465045999
+                },
+                {
+                  "who": 7,
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.26793460590009843
+                },
+                {
+                  "who": 7,
+                  "n": 0.19479844462615753
+                },
+                {
+                  "who": 82,
+                  "n": 0.3372669494737441
+                },
+                {
+                  "who": 7,
+                  "n": 0.050059561922421385
+                },
+                {
+                  "who": 59,
+                  "n": 0.42398305161272387
+                },
+                {
+                  "who": 129,
+                  "n": 0.32595738646485484
+                },
+                {
+                  "who": "town",
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.8
+                },
+                {
+                  "who": "town",
+                  "n": 0.17322959752657852
+                },
+                {
+                  "who": 7,
+                  "n": 0.18509298124999987
+                },
+                {
+                  "who": 142,
+                  "n": 0.4416774212234217
+                },
+                {
+                  "who": "town",
+                  "n": 0.6822289847370442
+                },
+                {
+                  "who": 177,
+                  "n": 0.11777101526295586
+                }
+              ],
+              "loads": 36,
+              "delivered": 186,
+              "last": 2308,
+              "arrivals": [
+                {
+                  "id": "l4120",
+                  "day": 2277,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2277,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2277,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4124",
+                  "day": 2278,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2278,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2278,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4125",
+                  "day": 2279,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2279,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2279,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4131",
+                  "day": 2281,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2281,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2281,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4134",
+                  "day": 2282,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2282,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2282,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4138",
+                  "day": 2284,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2284,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2284,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4144",
+                  "day": 2286,
+                  "n": 10,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2286,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2286,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4148",
+                  "day": 2288,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2288,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2288,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4150",
+                  "day": 2289,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2289,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2289,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4153",
+                  "day": 2290,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2290,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2290,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4155",
+                  "day": 2291,
+                  "n": 8,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2291,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2291,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4158",
+                  "day": 2293,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2293,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2293,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4169",
+                  "day": 2301,
+                  "n": 2,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2301,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2301,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4173",
+                  "day": 2303,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2303,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2303,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4174",
+                  "day": 2304,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2304,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2304,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4179",
+                  "day": 2305,
+                  "n": 6,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2305,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2305,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4182",
+                  "day": 2307,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2307,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2307,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                },
+                {
+                  "id": "l4185",
+                  "day": 2308,
+                  "n": 4,
+                  "from": 11259,
+                  "to": 11637,
+                  "load": {
+                    "day": 2308,
+                    "pad": "curb:2:11259:645",
+                    "start": 0,
+                    "end": 3
+                  },
+                  "unload": {
+                    "day": 2308,
+                    "pad": "curb:2:11637:645",
+                    "start": 20,
+                    "end": 23
+                  }
+                }
+              ]
+            }
+          ],
+          "last": 2228,
+          "offer": null,
+          "project": {
+            "kind": "utility10",
+            "type": "fieldCable215",
+            "phase": "funding",
+            "used": 2,
+            "need": 7
+          }
+        },
+        {
+          "id": 3,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        },
+        {
+          "id": 4,
+          "tech": true,
+          "cargo": 20,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": {
+            "kind": "roadWiden",
+            "type": null,
+            "phase": "funding",
+            "used": 0,
+            "need": 4
+          }
+        },
+        {
+          "id": 5,
+          "tech": true,
+          "cargo": 0,
+          "links": [],
+          "last": null,
+          "offer": null,
+          "project": null
+        }
+      ],
+      "ledger": [
+        {
+          "id": 645,
+          "day": 2228,
+          "town": 2,
+          "kind": "utility10",
+          "state": "提案",
+          "reason": "洛洛 240：粮企#337 → 本镇公库有实名实收106单位、10个交付日；两端用合法货场用地或表决划出两格公路限时装卸区，逐格施工，不征作私宅。",
+          "delta": {
+            "wood": 13,
+            "money": 10.4,
+            "food": 0,
+            "labor": 13
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "postRunControls": {
+    "checks": [
+      "both independently constructed named loading ends",
+      "freight bays never grant passenger station rights",
+      "two stations require four signed construction shifts",
+      "new rail tiles each have own onsite signed labor",
+      "cash collected matches wages and no double credited shift",
+      "native freight reached the public receiving stock with two physical paid-in-kind terminal handoffs",
+      "no train due to one short stretch of existing track",
+      "intact fully commissioned connected line can run",
+      "one physical gap prevents through train",
+      "station platform physically lies on original local public road, not the dwelling",
+      "loss of local right-of-way disqualifies the freight bay",
+      "occupied road cannot be magically cleared for loading",
+      "actual three-slot local booking",
+      "only one train may use this platform on one day",
+      "one receipt cannot back an additional line",
+      "five same-day loads cannot substitute for repeat dated demand"
+    ],
+    "notes": "All negative interventions are applied only after the natural run in a throwaway browser context. No artificial cargo dispatch or production was introduced into saved natural statistics.",
+    "actualLoads": 36,
+    "actualUnits": 186,
+    "publicFunding": 10.399999999999999,
+    "wages": 10.4,
+    "timber": 13,
+    "metal": 6.5
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "n": 1536,
+  "catalog": 43,
+  "before": {
+    "port": 6144,
+    "academy": 2640,
+    "rank": 5532,
+    "field": 4206
+  },
+  "after": {
+    "port": 192,
+    "academy": 1824,
+    "rank": 1536,
+    "field": 4206
+  },
+  "mismatch": 0,
+  "note": "低内存单元测试：原G及候选的unlockedCandidates/experimentTarget/nextInvention原函数，主目录与制度/物理附加目录，固定研究证据/现场/库存/人口边界替身。不是原生游戏计时，也非全世界一致性证明。",
+  "bundle": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520"
+}

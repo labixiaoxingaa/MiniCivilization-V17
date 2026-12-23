@@ -1,0 +1,679 @@
+{
+  "day": 90,
+  "other": -86.00784698819038,
+  "count": 34,
+  "abs": 86.00784698819038,
+  "sums": {
+    "at collectCashTax166 (fiscal161.js:50:13)": {
+      "n": 2168,
+      "net": 311.9733784979997,
+      "badNet": 43.17868165699999,
+      "first": [
+        6,
+        1,
+        0.15916
+      ]
+    },
+    "at Object.perform (eras.js:187:15)": {
+      "n": 32,
+      "net": -20.137846988999996,
+      "badNet": -20.137846988999996,
+      "first": [
+        7,
+        1,
+        -0.65
+      ]
+    },
+    "at settlePublicPayroll182 (civilization.js:1854:13)": {
+      "n": 121,
+      "net": -15.436461829000008,
+      "badNet": -0.8345627729999998,
+      "first": [
+        9,
+        1,
+        -0.45
+      ]
+    },
+    "at offices (institutions.js:317:14)": {
+      "n": 197,
+      "net": -23.64000000000002,
+      "badNet": -3.7200000000000024,
+      "first": [
+        10,
+        1,
+        -0.12
+      ]
+    },
+    "at fiscal14 (evolution14.js:163:17)": {
+      "n": 38,
+      "net": -12.291184334999992,
+      "badNet": -1.973082867,
+      "first": [
+        11,
+        1,
+        -0.35
+      ]
+    },
+    "at Object.perform (recovery162.js:113:14)": {
+      "n": 6,
+      "net": -1.8,
+      "badNet": -0.8999999999999999,
+      "first": [
+        12,
+        1,
+        -0.3
+      ]
+    },
+    "at settleSociety (society.js:668:14)": {
+      "n": 147,
+      "net": 228.26460805400004,
+      "badNet": 24.944867439999996,
+      "first": [
+        14,
+        1,
+        0.41814528
+      ]
+    },
+    "at orderPublicGrain (valleyLife.js:935:38)": {
+      "n": 96,
+      "net": -310.7699999999998,
+      "badNet": -20.61,
+      "first": [
+        15,
+        1,
+        -1.69
+      ]
+    },
+    "at Object.perform (streets12.js:391:13)": {
+      "n": 3,
+      "net": -2.1500000000000004,
+      "badNet": -2.1500000000000004,
+      "first": [
+        16,
+        1,
+        -0.8
+      ]
+    },
+    "at executeResourceTrade182 (civilization.js:1949:12)": {
+      "n": 18,
+      "net": 0,
+      "badNet": 0.1784338419999999,
+      "first": [
+        19,
+        1,
+        -0.588000471
+      ]
+    },
+    "at academyShift11 (institutions.js:169:125)": {
+      "n": 31,
+      "net": -15.5,
+      "badNet": -4.5,
+      "first": [
+        26,
+        1,
+        -0.5
+      ]
+    },
+    "at Object.perform (supply163.js:47:95)": {
+      "n": 6,
+      "net": -8.1005,
+      "badNet": 0,
+      "first": [
+        27,
+        1,
+        -1.53
+      ]
+    },
+    "at Object.govFunds [as fund] (governanceWorld.js:201:10)": {
+      "n": 11,
+      "net": -63,
+      "badNet": -63,
+      "first": [
+        29,
+        1,
+        -8
+      ]
+    },
+    "at punishCrime (civilization.js:1057:66)": {
+      "n": 1,
+      "net": 5,
+      "badNet": 0,
+      "first": [
+        30,
+        1,
+        5
+      ]
+    },
+    "at academyPerformProject164 (academyProjects164.js:92:13)": {
+      "n": 19,
+      "net": -9.5,
+      "badNet": -0.5,
+      "first": [
+        31,
+        1,
+        -0.5
+      ]
+    },
+    "at civicMatch17 (governanceWorld.js:169:16)": {
+      "n": 4,
+      "net": 5.575939271999999,
+      "badNet": 5.575939271999999,
+      "first": [
+        35,
+        2,
+        1.396749054
+      ]
+    },
+    "at civilPowerSurvey22 (civilPowerSupply22.js:197:10)": {
+      "n": 4,
+      "net": -0.72,
+      "badNet": -0.72,
+      "first": [
+        40,
+        1,
+        -0.18
+      ]
+    },
+    "at gridPayroll163 (recovery162.js:12:13)": {
+      "n": 44,
+      "net": -48.500000000000036,
+      "badNet": -3.4,
+      "first": [
+        40,
+        2,
+        -1.1
+      ]
+    },
+    "at householdGrant16 (development16.js:148:11)": {
+      "n": 2,
+      "net": -0.449216157,
+      "badNet": 0,
+      "first": [
+        60,
+        1,
+        -0.306526358
+      ]
+    },
+    "at settleDeliveredWater210 (urbanUtilities10.js:338:19)": {
+      "n": 5,
+      "net": 2.2,
+      "badNet": 0,
+      "first": [
+        62,
+        1,
+        0.44
+      ]
+    },
+    "at academyShift11 (institutions.js:169:21)": {
+      "n": 7,
+      "net": -3.5,
+      "badNet": 0,
+      "first": [
+        79,
+        1,
+        -0.5
+      ]
+    },
+    "at fiscal14 (evolution14.js:154:12)": {
+      "n": 1,
+      "net": 2.91077356,
+      "badNet": 0,
+      "first": [
+        88,
+        1,
+        2.91077356
+      ]
+    }
+  },
+  "sample": [
+    {
+      "day": 7,
+      "t": 1,
+      "money": -0.821445,
+      "items": [
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.171445
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.156670738
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.08096
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.008575406
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.174125525
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.037292344
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.079693786
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.054625
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.158575455
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.008625
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.172066128
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.008625
+        ]
+      ],
+      "flows": {},
+      "tax": 0.9398343812000001,
+      "corporate": 0,
+      "wages": 0,
+      "aid": 0,
+      "material": 0
+    },
+    {
+      "day": 10,
+      "t": 2,
+      "money": -0.53185774268255,
+      "items": [
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.531857743
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.157029766
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.00855897
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.008575406
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.154857923
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.11125258
+        ]
+      ],
+      "flows": {},
+      "tax": 0.4402746455628825,
+      "corporate": 0,
+      "wages": 0,
+      "aid": 0,
+      "material": 0
+    },
+    {
+      "day": 13,
+      "t": 1,
+      "money": -1.3000000000000005,
+      "items": [
+        [
+          "at Object.perform (recovery162.js:113:14)",
+          -0.3
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.180027877
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.113970172
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.1335997
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.145383739
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.175190579
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.15579127
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.165449439
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.130956922
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.033338783
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.14666762
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.033559907
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.153715489
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.052073749
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.170659497
+        ]
+      ],
+      "flows": {
+        "书院重建": -0.3
+      },
+      "tax": 1.7903847412966267,
+      "corporate": 0,
+      "wages": 0,
+      "aid": 0,
+      "material": 0
+    },
+    {
+      "day": 14,
+      "t": 1,
+      "money": -2.534544245507816,
+      "items": [
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at Object.perform (recovery162.js:113:14)",
+          -0.3
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.584544246
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.176594096
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.00438795
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.110659704
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.171841532
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.0638597
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.06125885
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.128382707
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.086895336
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.058781041
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.154574566
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.067230815
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.043124552
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.002366214
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.170588139
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.16738982
+        ],
+        [
+          "at settleSociety (society.js:668:14)",
+          0.41814528
+        ]
+      ],
+      "flows": {
+        "书院重建": -0.3
+      },
+      "tax": 1.4679350215834877,
+      "corporate": 0.41814528000000006,
+      "wages": 0,
+      "aid": 0,
+      "material": 0
+    },
+    {
+      "day": 16,
+      "t": 1,
+      "money": -0.8000000000000007,
+      "items": [
+        [
+          "at Object.perform (recovery162.js:113:14)",
+          -0.3
+        ],
+        [
+          "at Object.perform (streets12.js:391:13)",
+          -0.8
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.169901017
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.111132972
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.140676237
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.150685611
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.165313494
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.064117855
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.084026412
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.047119612
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.151306377
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.065492609
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.04264075
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.002144895
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.161016376
+        ],
+        [
+          "at settleSociety (society.js:668:14)",
+          0.596
+        ],
+        [
+          "at fiscal14 (evolution14.js:163:17)",
+          -0.35
+        ],
+        [
+          "at fiscal14 (evolution14.js:163:17)",
+          -0.35
+        ],
+        [
+          "at fiscal14 (evolution14.js:163:17)",
+          -0.223082867
+        ]
+      ],
+      "flows": {
+        "书院重建": -0.3,
+        "养老与失业津贴": -0.9230828672876343
+      },
+      "tax": 1.3555742163059379,
+      "corporate": 0.596,
+      "wages": 0,
+      "aid": 0,
+      "material": 0
+    },
+    {
+      "day": 17,
+      "t": 1,
+      "money": -2,
+      "items": [
+        [
+          "at Object.perform (streets12.js:391:13)",
+          -0.8
+        ],
+        [
+          "at Object.perform (eras.js:187:15)",
+          -0.65
+        ],
+        [
+          "at Object.perform (streets12.js:391:13)",
+          -0.55
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.157856033
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.028355834
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.004814429
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.129860999
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.161016387
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.060879489
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.035570496
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.099680535
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.139337087
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.147254629
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.090650566
+        ],
+        [
+          "at collectCashTax166 (fiscal161.js:50:13)",
+          0.149783168
+        ]
+      ],
+      "flows": {},
+      "tax": 1.2050596516413905,
+      "corporate": 0,
+      "wages": 0,
+      "aid": 0,
+      "material": 0
+    }
+  ]
+}

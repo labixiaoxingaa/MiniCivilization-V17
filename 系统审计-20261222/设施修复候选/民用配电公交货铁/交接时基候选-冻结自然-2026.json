@@ -1,0 +1,349 @@
+{
+  "baseline": false,
+  "phase": true,
+  "fingerprint": "110909e36515a41a166d9071579e8ddf687d9de6e89b713ee691b71fa8d8ae5c",
+  "seed": 2026,
+  "snaps": [
+    {
+      "day": 100,
+      "pop": 80,
+      "infra": [
+        {
+          "town": 1,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 14,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 2,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 3,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 4,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 4,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        }
+      ],
+      "railTiles": 0,
+      "facilities": {
+        "townDays": 397,
+        "powerTech": 0,
+        "zeroGen": 0,
+        "noStation": 0,
+        "noStaff": 0,
+        "noConnectedSource": 0,
+        "noMeteredLoad": 0,
+        "delivering": 0,
+        "fullGen": 0,
+        "homeAndFirm": 0,
+        "industrialReserve": 0
+      },
+      "phaseProof": {
+        "gridGate": {},
+        "gridDuty": {},
+        "busDuty": {},
+        "boardLoss": {},
+        "pickups": {},
+        "examples": []
+      },
+      "modes": [],
+      "bus": {
+        "confirmed": 0,
+        "boarded": 0,
+        "completed": 0
+      },
+      "freight": 0,
+      "errors": 0
+    },
+    {
+      "day": 300,
+      "pop": 97,
+      "infra": [
+        {
+          "town": 1,
+          "rail": false,
+          "source": 19.14168,
+          "gridDemand": 20.5,
+          "houseFirmReceived": 9,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 2,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12.75,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 3,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 12.75,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 4,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 6.25,
+          "houseFirmReceived": null,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        }
+      ],
+      "railTiles": 0,
+      "facilities": {
+        "townDays": 1197,
+        "powerTech": 74,
+        "zeroGen": 0,
+        "noStation": 42,
+        "noStaff": 31,
+        "noConnectedSource": 0,
+        "noMeteredLoad": 0,
+        "delivering": 1,
+        "fullGen": 674.8114080000003,
+        "homeAndFirm": 215.909136,
+        "industrialReserve": 0
+      },
+      "phaseProof": {
+        "gridGate": {
+          "positiveGenNoStation": 42,
+          "cashBelow13": 42,
+          "open_none": 25,
+          "open_roadWiden_debate": 3,
+          "open_utility10_well_debate": 3,
+          "open_utility10_well_funding": 2,
+          "open_utility10_well_work": 9
+        },
+        "gridDuty": {
+          "noPaidShift": 2,
+          "paidShifts": 30,
+          "absentAtClose": 29,
+          "physicallyAtPriorPhase": 6,
+          "atClose": 1
+        },
+        "busDuty": {
+          "paidDays": 11,
+          "atClose": 7,
+          "absentAtClose": 4,
+          "paidDay_realQueueDispersed": 2,
+          "atPriorPhase": 1,
+          "missedPhysicalRendezvous": 1
+        },
+        "boardLoss": {},
+        "pickups": {
+          "atBoardingOpportunity": 3,
+          "otherStop": 2
+        },
+        "examples": []
+      },
+      "modes": [
+        {
+          "mode": "bus",
+          "dormant": false,
+          "boarded": 3,
+          "done": 3,
+          "paid": 6.25,
+          "shifts": 5
+        }
+      ],
+      "bus": {
+        "confirmed": 1,
+        "boarded": 3,
+        "completed": 3
+      },
+      "freight": 0,
+      "errors": 0
+    },
+    {
+      "day": 600,
+      "pop": 141,
+      "infra": [
+        {
+          "town": 1,
+          "rail": true,
+          "source": 7.141679999999999,
+          "gridDemand": 20.75,
+          "houseFirmReceived": 7.141679999999999,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 29
+        },
+        {
+          "town": 2,
+          "rail": false,
+          "source": 7.141679999999999,
+          "gridDemand": 12.25,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 3,
+          "rail": true,
+          "source": 7.141679999999999,
+          "gridDemand": 13.75,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        },
+        {
+          "town": 4,
+          "rail": false,
+          "source": 0,
+          "gridDemand": 4.5,
+          "houseFirmReceived": 0,
+          "industrialReserved": 0,
+          "hasPlatforms": 0,
+          "railRows": 0
+        }
+      ],
+      "railTiles": 0,
+      "facilities": {
+        "townDays": 2397,
+        "powerTech": 665,
+        "zeroGen": 267,
+        "noStation": 66,
+        "noStaff": 313,
+        "noConnectedSource": 0,
+        "noMeteredLoad": 0,
+        "delivering": 19,
+        "fullGen": 3694.024080000024,
+        "homeAndFirm": 2009.2973759999936,
+        "industrialReserve": 0
+      },
+      "phaseProof": {
+        "gridGate": {
+          "positiveGenNoStation": 66,
+          "cashBelow13": 66,
+          "open_none": 43,
+          "open_roadWiden_debate": 3,
+          "open_utility10_well_debate": 3,
+          "open_utility10_well_funding": 2,
+          "open_utility10_well_work": 9,
+          "open_roadWiden_funding": 1,
+          "open_roadWiden_work": 5
+        },
+        "gridDuty": {
+          "noPaidShift": 45,
+          "paidShifts": 287,
+          "absentAtClose": 268,
+          "physicallyAtPriorPhase": 44,
+          "atClose": 19
+        },
+        "busDuty": {
+          "paidDays": 98,
+          "atClose": 59,
+          "absentAtClose": 39,
+          "paidDay_realQueueDispersed": 5,
+          "atPriorPhase": 7,
+          "missedPhysicalRendezvous": 1
+        },
+        "boardLoss": {
+          "stalled": 1,
+          "food": 2
+        },
+        "pickups": {
+          "atBoardingOpportunity": 12,
+          "otherStop": 12,
+          "leftStop": 3
+        },
+        "examples": []
+      },
+      "modes": [
+        {
+          "mode": "bus",
+          "dormant": true,
+          "boarded": 4,
+          "done": 4,
+          "paid": 7.5,
+          "shifts": 6
+        },
+        {
+          "mode": "bus",
+          "dormant": false,
+          "boarded": 4,
+          "done": 1,
+          "paid": 26.25,
+          "shifts": 21
+        },
+        {
+          "mode": "bus",
+          "dormant": false,
+          "boarded": 3,
+          "done": 3,
+          "paid": 23.75,
+          "shifts": 19
+        },
+        {
+          "mode": "coach",
+          "dormant": true,
+          "boarded": 0,
+          "done": 0,
+          "paid": 0,
+          "shifts": 0
+        },
+        {
+          "mode": "bus",
+          "dormant": false,
+          "boarded": 1,
+          "done": 1,
+          "paid": 3.75,
+          "shifts": 3
+        },
+        {
+          "mode": "bus",
+          "dormant": true,
+          "boarded": 0,
+          "done": 0,
+          "paid": 0,
+          "shifts": 0
+        }
+      ],
+      "bus": {
+        "confirmed": 23,
+        "boarded": 12,
+        "completed": 9
+      },
+      "freight": 0,
+      "errors": 0
+    }
+  ],
+  "errors": []
+}

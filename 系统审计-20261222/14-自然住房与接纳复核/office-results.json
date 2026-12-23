@@ -1,0 +1,1359 @@
+{
+  "sourceSHA256": "9bc5d6a34e8c8cbc001e066c2cdd651668a9b94af63cbfe41e93d4d8d0c923f9",
+  "opportunity": {
+    "days": {
+      "2910": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 1,
+          "ownerAvailable": 1,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 1,
+          "ownerStepsMin": 14,
+          "siteStepsMin": 19,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2911": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 3,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 3,
+          "shorterAndAvailable": 3,
+          "ownerStepsMin": 14,
+          "siteStepsMin": 19,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2912": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 3,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 3,
+          "ownerStepsMin": 18,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 20,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2913": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 18,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 20,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2914": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 3,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 12,
+          "siteStepsMin": 19,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "117": {
+          "owner": 35,
+          "property": 117,
+          "town": 4,
+          "office": 136,
+          "observed": 1,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 12,
+          "siteStepsMin": 20,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 17,
+          "siteStepsMin": 28,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2915": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 9,
+          "siteStepsMin": 19,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 16,
+          "siteStepsMin": 26,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2916": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 2,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 8,
+          "siteStepsMin": 20,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 20,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2917": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 7,
+          "siteStepsMin": 17,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 17,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 17,
+          "siteStepsMin": 27,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 17,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2918": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 1,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 1,
+          "ownerStepsMin": 6,
+          "siteStepsMin": 20,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 19,
+          "clerkIDs": [
+            13
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 15,
+          "siteStepsMin": 25,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 19,
+          "clerkIDs": [
+            13
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2919": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 10,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 14,
+          "siteStepsMin": 24,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2920": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 10,
+          "siteStepsMin": 24,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 16,
+          "siteStepsMin": 27,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2921": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 8,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 19,
+          "siteStepsMin": 30,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 12,
+          "clerkIDs": [
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2922": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 8,
+          "siteStepsMin": 23,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "117": {
+          "owner": 35,
+          "property": 117,
+          "town": 4,
+          "office": 136,
+          "observed": 2,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 13,
+          "siteStepsMin": 19,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 16,
+          "siteStepsMin": 27,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2923": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 12,
+          "siteStepsMin": 26,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "117": {
+          "owner": 35,
+          "property": 117,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 13,
+          "siteStepsMin": 19,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 20,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2924": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 10,
+          "siteStepsMin": 27,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "117": {
+          "owner": 35,
+          "property": 117,
+          "town": 4,
+          "office": 136,
+          "observed": 1,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 1,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 17,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 14,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 20,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2925": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 1,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 1,
+          "ownerStepsMin": 8,
+          "siteStepsMin": 25,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 20,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2926": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 10,
+          "siteStepsMin": 20,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 21,
+          "siteStepsMin": 31,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2927": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 1,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 1,
+          "ownerStepsMin": 17,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 18,
+          "siteStepsMin": 30,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 11,
+          "clerkIDs": [
+            13,
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2928": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 3,
+          "shorterAndAvailable": 2,
+          "ownerStepsMin": 18,
+          "siteStepsMin": 22,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 18,
+          "siteStepsMin": 30,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 16,
+          "clerkIDs": [
+            95
+          ],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2929": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 15,
+          "siteStepsMin": 21,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 17,
+          "siteStepsMin": 28,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2930": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 13,
+          "siteStepsMin": 21,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 13,
+          "siteStepsMin": 23,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      },
+      "2931": {
+        "81": {
+          "owner": 20,
+          "property": 81,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 0,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 12,
+          "siteStepsMin": 20,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        },
+        "155": {
+          "owner": 58,
+          "property": 155,
+          "town": 4,
+          "office": 136,
+          "observed": 3,
+          "ownerAvailable": 2,
+          "there": 0,
+          "together": 0,
+          "nearClerk": 0,
+          "shorterAndAvailable": 0,
+          "ownerStepsMin": 10,
+          "siteStepsMin": 20,
+          "simultaneousNear": 0,
+          "clerkAt": 0,
+          "clerkStepsMin": 999,
+          "clerkIDs": [],
+          "actualClerkAt": [],
+          "eligibleOnsite": 0
+        }
+      }
+    },
+    "start": {
+      "81": {
+        "owner": 20,
+        "property": 81,
+        "town": 4,
+        "office": 136,
+        "observed": 1,
+        "ownerAvailable": 1,
+        "there": 0,
+        "together": 0,
+        "nearClerk": 1,
+        "shorterAndAvailable": 1,
+        "ownerStepsMin": 14,
+        "siteStepsMin": 19,
+        "simultaneousNear": 0,
+        "clerkAt": 0,
+        "clerkStepsMin": 16,
+        "clerkIDs": [
+          13,
+          95
+        ],
+        "actualClerkAt": [],
+        "eligibleOnsite": 0
+      }
+    }
+  },
+  "pageErrors": {
+    "opportunity": [],
+    "controlled": [],
+    "natural": []
+  },
+  "moduleSHA256": "5f2cbd2acad7335d3966c50d47de1acf250e6c3e16e42c785f376c5f329f159f",
+  "combinedMetropolisSHA256": "82b41aa09309e1827ccc138d0a328f14c1848b8064a55587e2db02022e6355c6",
+  "controlled": {
+    "checks": [
+      "固定G2910真办事处#136、不另造地块",
+      "真实辖内已获薪财政/工务官；比业主直接前往空院更近",
+      "保留原本人自愿选择，不加分",
+      "教育官不可代办财政/工务登记",
+      "无资金、不到岗的官员没有办事权",
+      "靠近地图坐标不等于同一场地面对面",
+      "房东亲至同一公共场地交件，双方各自留有实际坐标",
+      "交件不等于核签、挂牌、收租或新增人口",
+      "第三人不能撤销产权人委托",
+      "办事员不与房东当面，不能远程核签",
+      "突然有原农租，托管流程停办",
+      "该办事员另花自己的动作，真实见证业主、核对两份权证；还未挂牌",
+      "非具名办事员不能拿走委托",
+      "面交与核签不扣多余费用也不制造另一份官员薪水",
+      "办事员在路上，不能先开房",
+      "办事员在路上，不能先开房",
+      "办事员在路上，不能先开房",
+      "办事员在路上，不能先开房",
+      "办事员在路上，不能先开房",
+      "办事员在路上，不能先开房",
+      "跨日由原生国库发放真实官员津贴，绝不伪造值勤证明",
+      "业主没有去空院，具名办事员真走到门内勘验后才挂牌",
+      "挂牌时人口和租金均不增加",
+      "原生食物/就业/路况筛核后才派出真实家庭",
+      "家庭亲自走完全程，三人入住；业主0.48和市库0.12现金实收",
+      "仅住宅租约，新人没有获得原田契",
+      "存读后仍能对齐本人、账簿、租户和委托",
+      "独立退档分支：业主亲自撤销后不能验房、他人不得续办"
+    ],
+    "n": 28,
+    "owner": 20,
+    "clerk": 13,
+    "office": 136,
+    "filingVenue": 28,
+    "property": 81,
+    "ownerToVenueOrClerk": 1,
+    "directSteps": 19,
+    "clerkActualMoves": 7,
+    "existingPayrollDays": 3,
+    "allOfficerCashPaid": 1.0799999999999992,
+    "firstRent": 0.6,
+    "regularImmigrationTravelDays": 15
+  },
+  "natural": [
+    {
+      "day": 2916,
+      "world": 410,
+      "births": 170,
+      "deaths": 0,
+      "arrivalsAll": 120,
+      "submitted": 0,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [],
+      "cases": {},
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2922,
+      "world": 410,
+      "births": 170,
+      "deaths": 0,
+      "arrivalsAll": 120,
+      "submitted": 0,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [],
+      "cases": {},
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2928,
+      "world": 410,
+      "births": 170,
+      "deaths": 0,
+      "arrivalsAll": 120,
+      "submitted": 0,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [],
+      "cases": {},
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2934,
+      "world": 410,
+      "births": 170,
+      "deaths": 0,
+      "arrivalsAll": 120,
+      "submitted": 0,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [],
+      "cases": {},
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2940,
+      "world": 414,
+      "births": 171,
+      "deaths": 0,
+      "arrivalsAll": 123,
+      "submitted": 0,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [],
+      "cases": {},
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2946,
+      "world": 421,
+      "births": 172,
+      "deaths": 0,
+      "arrivalsAll": 129,
+      "submitted": 0,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [],
+      "cases": {},
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2952,
+      "world": 421,
+      "births": 172,
+      "deaths": 0,
+      "arrivalsAll": 129,
+      "submitted": 1,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [
+        {
+          "day": 2952,
+          "type": "业主与本人面交委托，待核签",
+          "case": 1,
+          "town": 4,
+          "home": 117,
+          "owner": 35,
+          "clerk": 13,
+          "venue": 28
+        }
+      ],
+      "cases": {
+        "117": {
+          "id": 1,
+          "town": 4,
+          "home": 117,
+          "owner": 35,
+          "clerk": 13,
+          "post": "财政",
+          "term": 2583,
+          "office": 136,
+          "venue": 28,
+          "phase": "submitted",
+          "filed": 2952,
+          "until": 2954,
+          "ownerX": 105,
+          "ownerY": 85,
+          "clerkX": 105,
+          "clerkY": 85
+        }
+      },
+      "rentPaidAllNew": 0
+    },
+    {
+      "day": 2958,
+      "world": 421,
+      "births": 172,
+      "deaths": 0,
+      "arrivalsAll": 129,
+      "submitted": 1,
+      "witnessed": 0,
+      "signed": 0,
+      "arrived": 0,
+      "events": [
+        {
+          "day": 2952,
+          "type": "业主与本人面交委托，待核签",
+          "case": 1,
+          "town": 4,
+          "home": 117,
+          "owner": 35,
+          "clerk": 13,
+          "venue": 28
+        }
+      ],
+      "cases": {
+        "117": {
+          "id": 1,
+          "town": 4,
+          "home": 117,
+          "owner": 35,
+          "clerk": 13,
+          "post": "财政",
+          "term": 2583,
+          "office": 136,
+          "venue": 28,
+          "phase": "submitted",
+          "filed": 2952,
+          "until": 2954,
+          "ownerX": 105,
+          "ownerY": 85,
+          "clerkX": 105,
+          "clerkY": 85
+        }
+      },
+      "rentPaidAllNew": 0
+    }
+  ],
+  "naturalOptions": {
+    "owners": {
+      "20": {
+        "options": 6,
+        "taken": 0,
+        "days": [
+          2911,
+          2928,
+          2934
+        ]
+      },
+      "35": {
+        "options": 7,
+        "taken": 1,
+        "days": [
+          2941,
+          2942,
+          2943,
+          2946,
+          2949,
+          2952
+        ]
+      }
+    },
+    "clerks": {
+      "13": {
+        "options": 1,
+        "taken": 0,
+        "days": [
+          2952
+        ]
+      }
+    }
+  }
+}

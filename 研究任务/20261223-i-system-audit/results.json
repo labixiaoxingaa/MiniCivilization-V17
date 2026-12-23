@@ -1,0 +1,2111 @@
+{
+  "before": {
+    "G": {
+      "manifest": 106,
+      "files": 116,
+      "bundle": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+      "traceFiles": 98
+    },
+    "H": {
+      "manifest": 106,
+      "files": 116,
+      "bundle": "a34efa04dc0936308e314f6399492d00c5485e166dc75d4c6f9c1d7833259ccc",
+      "traceFiles": 98
+    },
+    "I": {
+      "manifest": 121,
+      "files": 121,
+      "bundle": "301db6cab0e69af51ef34864e58eccc6b09ffeae0b05d01eaebd0962a46bcecc",
+      "traceFiles": 101
+    },
+    "G_to_H": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "index.html"
+      ]
+    },
+    "G_to_I": {
+      "added": [
+        "accountsI.css",
+        "accountsI.js",
+        "kernelI.js",
+        "ledgerI.js",
+        "productionI.js"
+      ],
+      "removed": [],
+      "changed": [
+        "civilization.js",
+        "commerce16.js",
+        "index.html",
+        "industry16.js",
+        "storage.js",
+        "transport.js",
+        "valleyLife.js"
+      ]
+    },
+    "archive": "39b729dac00499f15861a41ea5a42c6d47f341542b8bea8caee25b4ca3dcd10e",
+    "root_to_G": [
+      "civilClock169.js",
+      "civilization.js",
+      "commerce16.js",
+      "continuity28.js",
+      "educationExam166.js",
+      "educationProgress145.js",
+      "evolution14.js",
+      "index.html",
+      "institutions.js",
+      "lineageWorld.js",
+      "metropolis17.js",
+      "networks16.js",
+      "origins11.js",
+      "politicalAccession25.js",
+      "publicTransit10.js",
+      "runtime16.js",
+      "society.js",
+      "streets12.js",
+      "transport.js",
+      "urbanUtilities10.js",
+      "valleyLife.js",
+      "voluntaryAccession25.js"
+    ]
+  },
+  "natural": [
+    {
+      "seed": 2026,
+      "initial": 80,
+      "size": 96,
+      "start": 0,
+      "windows": [
+        {
+          "first": 1,
+          "rows": 233,
+          "mealDays": 4800,
+          "personDays": 4800,
+          "shortMeals": 0,
+          "missing": 0,
+          "required": 3615.000000000291,
+          "eaten": 3615.000000000291,
+          "other": {
+            "net": -64.20784698819037,
+            "abs": 64.2078469881904,
+            "n": 24,
+            "peak": 8,
+            "first": {
+              "day": 7,
+              "town": 1,
+              "x": -0.821445
+            },
+            "max": {
+              "day": 35,
+              "town": 2,
+              "x": -8
+            }
+          },
+          "grainUnclassified": {
+            "net": -3.663389036567821e-14,
+            "abs": 2.7988375506105e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 229,
+          "end": 60
+        },
+        {
+          "first": 61,
+          "rows": 240,
+          "mealDays": 4800,
+          "personDays": 4800,
+          "shortMeals": 1,
+          "missing": 0.1222362282143068,
+          "required": 3615.000000000291,
+          "eaten": 3614.8777637720764,
+          "other": {
+            "net": -55.89999999999999,
+            "abs": 57.72051046721095,
+            "n": 28,
+            "peak": 8,
+            "first": {
+              "day": 70,
+              "town": 1,
+              "x": -1.5000000000000013
+            },
+            "max": {
+              "day": 89,
+              "town": 1,
+              "x": -8
+            }
+          },
+          "grainUnclassified": {
+            "net": -3.296529715868246e-13,
+            "abs": 6.092210069752468e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 120
+        },
+        {
+          "first": 121,
+          "rows": 240,
+          "mealDays": 4953,
+          "personDays": 4956,
+          "shortMeals": 0,
+          "missing": 0,
+          "required": 3724.6500000003184,
+          "eaten": 3724.6500000003184,
+          "other": {
+            "net": -66.79494679608533,
+            "abs": 75.3949467960854,
+            "n": 46,
+            "peak": 12,
+            "first": {
+              "day": 121,
+              "town": 2,
+              "x": -1.2999999999999992
+            },
+            "max": {
+              "day": 150,
+              "town": 1,
+              "x": -12
+            }
+          },
+          "grainUnclassified": {
+            "net": -1.3971462875517204e-13,
+            "abs": 3.9563491371907844e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 180
+        },
+        {
+          "first": 181,
+          "rows": 240,
+          "mealDays": 5130,
+          "personDays": 5136,
+          "shortMeals": 0,
+          "missing": 6.661338147750939e-16,
+          "required": 3851.5000000003497,
+          "eaten": 3851.5000000003497,
+          "other": {
+            "net": -20.626696413929107,
+            "abs": 62.014696413929194,
+            "n": 33,
+            "peak": 18,
+            "first": {
+              "day": 181,
+              "town": 1,
+              "x": -0.6499999999999977
+            },
+            "max": {
+              "day": 221,
+              "town": 1,
+              "x": 18
+            }
+          },
+          "grainUnclassified": {
+            "net": -7.832900994486636e-13,
+            "abs": 9.30075461091917e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 240
+        },
+        {
+          "first": 241,
+          "rows": 240,
+          "mealDays": 5420,
+          "personDays": 5425,
+          "shortMeals": 1,
+          "missing": 0.6289799999999997,
+          "required": 4052.500000000401,
+          "eaten": 4051.871020000401,
+          "other": {
+            "net": -39.93119969896979,
+            "abs": 57.72652988950709,
+            "n": 37,
+            "peak": 9,
+            "first": {
+              "day": 241,
+              "town": 1,
+              "x": -0.6500000000000012
+            },
+            "max": {
+              "day": 255,
+              "town": 2,
+              "x": -9
+            }
+          },
+          "grainUnclassified": {
+            "net": -7.252531908363835e-14,
+            "abs": 1.972727536880825e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 300
+        },
+        {
+          "first": 301,
+          "rows": 240,
+          "mealDays": 5717,
+          "personDays": 5719,
+          "shortMeals": 9,
+          "missing": 3.454338633245594,
+          "required": 4239.350000000449,
+          "eaten": 4235.895661367203,
+          "other": {
+            "net": -53.56787299503936,
+            "abs": 57.55236019673249,
+            "n": 33,
+            "peak": 14,
+            "first": {
+              "day": 301,
+              "town": 1,
+              "x": -0.05911394264093062
+            },
+            "max": {
+              "day": 320,
+              "town": 1,
+              "x": -14
+            }
+          },
+          "grainUnclassified": {
+            "net": -4.763290456510916e-14,
+            "abs": 1.4293167344137103e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 360
+        }
+      ],
+      "samples": [
+        {
+          "day": 60,
+          "pop": 80,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 0,
+          "trades": 371,
+          "rng": 2798420620,
+          "food": 47.1599178,
+          "cash": 15.806552,
+          "firms": 6,
+          "techDiscoveries": 17
+        },
+        {
+          "day": 120,
+          "pop": 80,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 0,
+          "trades": 1097,
+          "rng": 2964515789,
+          "food": 47.514007,
+          "cash": 16.7029756,
+          "firms": 11,
+          "techDiscoveries": 28
+        },
+        {
+          "day": 180,
+          "pop": 83,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 3,
+          "trades": 1781,
+          "rng": 1377592849,
+          "food": 36.0759702,
+          "cash": 24.2806239,
+          "firms": 7,
+          "techDiscoveries": 41
+        },
+        {
+          "day": 240,
+          "pop": 89,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 9,
+          "trades": 2230,
+          "rng": 160388950,
+          "food": 28.648445,
+          "cash": 13.1489811,
+          "firms": 12,
+          "techDiscoveries": 63
+        },
+        {
+          "day": 300,
+          "pop": 94,
+          "births": 2,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 2740,
+          "rng": 209319380,
+          "food": 13.908683,
+          "cash": 27.6133115,
+          "firms": 12,
+          "techDiscoveries": 70
+        },
+        {
+          "day": 360,
+          "pop": 96,
+          "births": 4,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 3224,
+          "rng": 623572986,
+          "food": 56.9742416,
+          "cash": 22.1084361,
+          "firms": 9,
+          "techDiscoveries": 75
+        }
+      ],
+      "final": {
+        "day": 360,
+        "pop": 96,
+        "births": 4,
+        "deaths": 0,
+        "incoming": 12,
+        "trades": 3224,
+        "rng": 623572986,
+        "food": 56.9742416,
+        "cash": 22.1084361,
+        "firms": 9,
+        "techDiscoveries": 75,
+        "saveBytes": 6779035,
+        "audit": {
+          "seed": 2026,
+          "events": 1145,
+          "errors": 0,
+          "issues": [],
+          "counts": {
+            "grain.accepted": 241,
+            "grain.funded": 241,
+            "grain.dispatched": 172,
+            "grain.delivered": 241,
+            "grain.settled": 241,
+            "industry.mine": 6,
+            "industry.smelt": 2,
+            "industry.produce": 1
+          },
+          "sums": {
+            "grainCash": 762.2999999999996,
+            "grainBought": 377,
+            "grainReceived": 377,
+            "output.carbon": 4,
+            "wages": 10.200000000000001,
+            "grainWages": 0,
+            "energy": 0,
+            "water": 0,
+            "wear": 1,
+            "output.iron": 12,
+            "input.carbon": 3,
+            "input.iron": 6,
+            "output.metal": 2,
+            "output.steel": 3
+          },
+          "checks": 2846,
+          "last": {
+            "day": 360,
+            "pop": 96,
+            "births": 4,
+            "deaths": 0,
+            "incoming": 12,
+            "town": 45,
+            "nation": 45,
+            "spatial": {
+              "day": 360,
+              "built": 39,
+              "metro": 0
+            }
+          },
+          "high": {
+            "world": {
+              "day": 341,
+              "n": 96,
+              "id": "all"
+            },
+            "town": {
+              "day": 287,
+              "n": 45,
+              "id": "1"
+            },
+            "built": {
+              "day": 300,
+              "n": 39,
+              "id": "1"
+            },
+            "nation": {
+              "day": 287,
+              "n": 45,
+              "id": "n1"
+            }
+          },
+          "streaks": {},
+          "months": 12,
+          "years": 1,
+          "randomCalls": 69200,
+          "inTransit": 0,
+          "pendingEscrow": 0,
+          "stream": {
+            "audit": {
+              "seed": 3406159041,
+              "calls": 12,
+              "last": 360
+            }
+          }
+        }
+      },
+      "comparison": {
+        "G": true,
+        "I": true
+      },
+      "validator": {
+        "original": {
+          "day": 360,
+          "retained": 400,
+          "total": 1145,
+          "escrow": 0,
+          "inTransit": {},
+          "grainInTransit": 0,
+          "reportedIssues": 0
+        },
+        "wrongTotal": {
+          "rejected": true,
+          "reason": "公粮在途: 0 != -1"
+        },
+        "example": {
+          "ref": "G1139",
+          "id": 1144,
+          "old": [
+            "food",
+            "load:l281",
+            "town:3",
+            1
+          ],
+          "town": 3
+        },
+        "wrongReceiver": {
+          "rejected": false
+        },
+        "wrongSettledPrice": {
+          "rejected": false
+        }
+      },
+      "pageErrors": []
+    },
+    {
+      "seed": 2027,
+      "initial": 80,
+      "size": 96,
+      "start": 0,
+      "windows": [
+        {
+          "first": 1,
+          "rows": 233,
+          "mealDays": 4800,
+          "personDays": 4800,
+          "shortMeals": 1,
+          "missing": 0.05341121650438774,
+          "required": 3630.0000000002938,
+          "eaten": 3629.9465887837896,
+          "other": {
+            "net": -37.30863240185972,
+            "abs": 41.08863240185976,
+            "n": 17,
+            "peak": 8,
+            "first": {
+              "day": 10,
+              "town": 1,
+              "x": -0.6500000000000004
+            },
+            "max": {
+              "day": 18,
+              "town": 3,
+              "x": -8
+            }
+          },
+          "grainUnclassified": {
+            "net": -6.583622536027178e-14,
+            "abs": 3.443356710874923e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 229,
+          "end": 60
+        },
+        {
+          "first": 61,
+          "rows": 240,
+          "mealDays": 4800,
+          "personDays": 4800,
+          "shortMeals": 3,
+          "missing": 1.7600265100847046,
+          "required": 3630.0000000002938,
+          "eaten": 3628.2399734902087,
+          "other": {
+            "net": -76.93673437597984,
+            "abs": 87.99673437597991,
+            "n": 44,
+            "peak": 12,
+            "first": {
+              "day": 64,
+              "town": 3,
+              "x": 0.6100000000000012
+            },
+            "max": {
+              "day": 109,
+              "town": 1,
+              "x": -12
+            }
+          },
+          "grainUnclassified": {
+            "net": -1.1501910535116622e-13,
+            "abs": 3.5130232056701516e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 120
+        },
+        {
+          "first": 121,
+          "rows": 240,
+          "mealDays": 4962,
+          "personDays": 4968,
+          "shortMeals": 0,
+          "missing": 0,
+          "required": 3746.1000000003223,
+          "eaten": 3746.1000000003223,
+          "other": {
+            "net": -35.06483007240974,
+            "abs": 107.8020044128406,
+            "n": 68,
+            "peak": 20.44704,
+            "first": {
+              "day": 122,
+              "town": 1,
+              "x": 0.5529599999999988
+            },
+            "max": {
+              "day": 161,
+              "town": 3,
+              "x": 20.44704
+            }
+          },
+          "grainUnclassified": {
+            "net": 2.0920765120280294e-15,
+            "abs": 4.0193889883077816e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 180
+        },
+        {
+          "first": 181,
+          "rows": 240,
+          "mealDays": 5160,
+          "personDays": 5160,
+          "shortMeals": 1,
+          "missing": 0.4152284051398516,
+          "required": 3888.000000000357,
+          "eaten": 3887.584771595217,
+          "other": {
+            "net": -46.88599999999993,
+            "abs": 65.57400000000014,
+            "n": 38,
+            "peak": 19.499999999999996,
+            "first": {
+              "day": 184,
+              "town": 3,
+              "x": 0.11399999999999944
+            },
+            "max": {
+              "day": 239,
+              "town": 1,
+              "x": -19.499999999999996
+            }
+          },
+          "grainUnclassified": {
+            "net": -6.548928066507642e-14,
+            "abs": 5.910688605226255e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 240
+        },
+        {
+          "first": 241,
+          "rows": 240,
+          "mealDays": 5225,
+          "personDays": 5232,
+          "shortMeals": 0,
+          "missing": 0,
+          "required": 3928.250000000369,
+          "eaten": 3928.250000000369,
+          "other": {
+            "net": -82.02235203677323,
+            "abs": 88.30635203677326,
+            "n": 63,
+            "peak": 14,
+            "first": {
+              "day": 241,
+              "town": 2,
+              "x": -8.999999999999998
+            },
+            "max": {
+              "day": 276,
+              "town": 1,
+              "x": -14
+            }
+          },
+          "grainUnclassified": {
+            "net": -2.732952752992901e-13,
+            "abs": 4.5084769251246826e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 300
+        },
+        {
+          "first": 301,
+          "rows": 240,
+          "mealDays": 5874,
+          "personDays": 5881,
+          "shortMeals": 18,
+          "missing": 9.65957254487352,
+          "required": 4331.200000000476,
+          "eaten": 4321.5404274555995,
+          "other": {
+            "net": -46.94389471874471,
+            "abs": 57.13989471874476,
+            "n": 58,
+            "peak": 13.767999999999999,
+            "first": {
+              "day": 301,
+              "town": 1,
+              "x": -0.8499999999999992
+            },
+            "max": {
+              "day": 339,
+              "town": 3,
+              "x": -13.767999999999999
+            }
+          },
+          "grainUnclassified": {
+            "net": -4.577935253102794e-15,
+            "abs": 1.04563926961454e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 360
+        }
+      ],
+      "samples": [
+        {
+          "day": 60,
+          "pop": 80,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 0,
+          "trades": 236,
+          "rng": 3078749421,
+          "food": 55.2812192,
+          "cash": 15.6274122,
+          "firms": 6,
+          "techDiscoveries": 15
+        },
+        {
+          "day": 120,
+          "pop": 80,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 0,
+          "trades": 649,
+          "rng": 2342210467,
+          "food": 41.1195867,
+          "cash": 13.1328755,
+          "firms": 13,
+          "techDiscoveries": 35
+        },
+        {
+          "day": 180,
+          "pop": 86,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 6,
+          "trades": 1228,
+          "rng": 1332034950,
+          "food": 53.1795821,
+          "cash": 18.868243,
+          "firms": 15,
+          "techDiscoveries": 42
+        },
+        {
+          "day": 240,
+          "pop": 86,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 6,
+          "trades": 1776,
+          "rng": 3065602269,
+          "food": 74.8981603,
+          "cash": 34.2949575,
+          "firms": 12,
+          "techDiscoveries": 47
+        },
+        {
+          "day": 300,
+          "pop": 93,
+          "births": 4,
+          "deaths": 0,
+          "incoming": 9,
+          "trades": 2288,
+          "rng": 2884497607,
+          "food": 43.2926349,
+          "cash": 17.9642988,
+          "firms": 13,
+          "techDiscoveries": 59
+        },
+        {
+          "day": 360,
+          "pop": 100,
+          "births": 8,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 2786,
+          "rng": 1274291804,
+          "food": 5.6023792,
+          "cash": 21.2444295,
+          "firms": 19,
+          "techDiscoveries": 65
+        }
+      ],
+      "final": {
+        "day": 360,
+        "pop": 100,
+        "births": 8,
+        "deaths": 0,
+        "incoming": 12,
+        "trades": 2786,
+        "rng": 1274291804,
+        "food": 5.6023792,
+        "cash": 21.2444295,
+        "firms": 19,
+        "techDiscoveries": 65,
+        "saveBytes": 6880093,
+        "audit": {
+          "seed": 2027,
+          "events": 1166,
+          "errors": 0,
+          "issues": [],
+          "counts": {
+            "grain.accepted": 236,
+            "grain.funded": 236,
+            "grain.dispatched": 189,
+            "grain.delivered": 236,
+            "grain.settled": 236,
+            "industry.mine": 18,
+            "industry.smelt": 6,
+            "industry.produce": 4,
+            "material.accepted": 1,
+            "material.funded": 1,
+            "material.dispatched": 1,
+            "material.delivered": 1,
+            "material.settled": 1
+          },
+          "sums": {
+            "grainCash": 823.5600000000003,
+            "grainBought": 391,
+            "grainReceived": 391,
+            "output.carbon": 12,
+            "wages": 31.999999999999993,
+            "grainWages": 0,
+            "energy": 0,
+            "water": 0,
+            "wear": 4,
+            "output.iron": 22,
+            "input.carbon": 10,
+            "input.iron": 20,
+            "output.metal": 6,
+            "output.steel": 12,
+            "output.copper": 5,
+            "escrowIn": 1.56,
+            "sent.carbon": 1,
+            "materialPaid": 1.56,
+            "received.carbon": 1
+          },
+          "checks": 3200,
+          "last": {
+            "day": 360,
+            "pop": 100,
+            "births": 8,
+            "deaths": 0,
+            "incoming": 12,
+            "town": 35,
+            "nation": 0,
+            "spatial": {
+              "day": 360,
+              "built": 36,
+              "metro": 0
+            }
+          },
+          "high": {
+            "world": {
+              "day": 336,
+              "n": 100,
+              "id": "all"
+            },
+            "town": {
+              "day": 318,
+              "n": 35,
+              "id": "1"
+            },
+            "built": {
+              "day": 330,
+              "n": 36,
+              "id": "1"
+            }
+          },
+          "streaks": {},
+          "months": 12,
+          "years": 1,
+          "randomCalls": 68639,
+          "inTransit": 0,
+          "pendingEscrow": 0,
+          "stream": {
+            "audit": {
+              "seed": 2549415406,
+              "calls": 12,
+              "last": 360
+            }
+          }
+        }
+      },
+      "comparison": {
+        "G": true,
+        "I": true
+      },
+      "validator": {
+        "original": {
+          "day": 360,
+          "retained": 400,
+          "total": 1166,
+          "escrow": 0,
+          "inTransit": {},
+          "grainInTransit": 0,
+          "reportedIssues": 0
+        },
+        "wrongTotal": {
+          "rejected": true,
+          "reason": "公粮在途: 0 != -1"
+        },
+        "example": {
+          "ref": "G1162",
+          "id": 1165,
+          "old": [
+            "food",
+            "load:l362",
+            "town:1",
+            1
+          ],
+          "town": 1
+        },
+        "wrongReceiver": {
+          "rejected": false
+        },
+        "wrongSettledPrice": {
+          "rejected": false
+        }
+      },
+      "pageErrors": []
+    },
+    {
+      "seed": 2031,
+      "initial": 120,
+      "size": 144,
+      "start": 0,
+      "windows": [
+        {
+          "first": 1,
+          "rows": 236,
+          "mealDays": 7200,
+          "personDays": 7200,
+          "shortMeals": 0,
+          "missing": 0,
+          "required": 5505.000000000736,
+          "eaten": 5505.000000000736,
+          "other": {
+            "net": -64.40983697422126,
+            "abs": 68.40983697422129,
+            "n": 25,
+            "peak": 8.000000000000002,
+            "first": {
+              "day": 8,
+              "town": 3,
+              "x": -0.22061532293750002
+            },
+            "max": {
+              "day": 59,
+              "town": 2,
+              "x": -8.000000000000002
+            }
+          },
+          "grainUnclassified": {
+            "net": 2.040034807748725e-15,
+            "abs": 4.846817391879199e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 232,
+          "end": 60
+        },
+        {
+          "first": 61,
+          "rows": 240,
+          "mealDays": 7200,
+          "personDays": 7200,
+          "shortMeals": 2,
+          "missing": 1.3577572778666223,
+          "required": 5505.000000000736,
+          "eaten": 5503.642242722869,
+          "other": {
+            "net": -112.8425890296914,
+            "abs": 112.84258902969151,
+            "n": 53,
+            "peak": 16.5,
+            "first": {
+              "day": 61,
+              "town": 1,
+              "x": -0.65
+            },
+            "max": {
+              "day": 109,
+              "town": 2,
+              "x": -16.5
+            }
+          },
+          "grainUnclassified": {
+            "net": -5.878075803877891e-13,
+            "abs": 9.408029910673577e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 120
+        },
+        {
+          "first": 121,
+          "rows": 240,
+          "mealDays": 7380,
+          "personDays": 7386,
+          "shortMeals": 1,
+          "missing": 0.6355502912501223,
+          "required": 5634.0000000007685,
+          "eaten": 5633.364449709518,
+          "other": {
+            "net": -129.57041697252018,
+            "abs": 152.01041697252023,
+            "n": 84,
+            "peak": 16.5,
+            "first": {
+              "day": 121,
+              "town": 1,
+              "x": -0.8499999999999996
+            },
+            "max": {
+              "day": 140,
+              "town": 4,
+              "x": -16.5
+            }
+          },
+          "grainUnclassified": {
+            "net": -4.2577052994374753e-13,
+            "abs": 8.396616735240059e-13,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 180
+        },
+        {
+          "first": 181,
+          "rows": 240,
+          "mealDays": 7725,
+          "personDays": 7731,
+          "shortMeals": 1,
+          "missing": 0.8000000000000016,
+          "required": 5896.250000000831,
+          "eaten": 5895.450000000831,
+          "other": {
+            "net": -109.37999999999995,
+            "abs": 135.51999999999998,
+            "n": 71,
+            "peak": 13.88,
+            "first": {
+              "day": 181,
+              "town": 3,
+              "x": -9
+            },
+            "max": {
+              "day": 230,
+              "town": 4,
+              "x": -13.88
+            }
+          },
+          "grainUnclassified": {
+            "net": -1.87033721843477e-12,
+            "abs": 2.8414492980743944e-12,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 240
+        },
+        {
+          "first": 241,
+          "rows": 240,
+          "mealDays": 8112,
+          "personDays": 8121,
+          "shortMeals": 18,
+          "missing": 6.773180708542452,
+          "required": 6168.1000000009,
+          "eaten": 6161.326819292355,
+          "other": {
+            "net": -92.08066531848192,
+            "abs": 126.56066531848197,
+            "n": 80,
+            "peak": 14.000000000000002,
+            "first": {
+              "day": 241,
+              "town": 2,
+              "x": 14.000000000000002
+            },
+            "max": {
+              "day": 241,
+              "town": 2,
+              "x": 14.000000000000002
+            }
+          },
+          "grainUnclassified": {
+            "net": 7.135542157143959e-13,
+            "abs": 2.7580299155616217e-12,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 300
+        },
+        {
+          "first": 301,
+          "rows": 240,
+          "mealDays": 8889,
+          "personDays": 8902,
+          "shortMeals": 50,
+          "missing": 20.00668210955426,
+          "required": 6668.950000001035,
+          "eaten": 6648.943317891474,
+          "other": {
+            "net": -67.78400535799854,
+            "abs": 82.90000535799857,
+            "n": 65,
+            "peak": 15.5,
+            "first": {
+              "day": 301,
+              "town": 4,
+              "x": -1.300000000000002
+            },
+            "max": {
+              "day": 359,
+              "town": 2,
+              "x": -15.5
+            }
+          },
+          "grainUnclassified": {
+            "net": -1.1618483952702263e-13,
+            "abs": 1.416478045968006e-12,
+            "n": 0,
+            "peak": 0
+          },
+          "postCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "postFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preCash": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "preFood": {
+            "net": 0,
+            "abs": 0,
+            "n": 0,
+            "peak": 0
+          },
+          "adjacent": 240,
+          "end": 360
+        }
+      ],
+      "samples": [
+        {
+          "day": 60,
+          "pop": 120,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 0,
+          "trades": 325,
+          "rng": 2249016064,
+          "food": 82.7545738,
+          "cash": 30.401687,
+          "firms": 6,
+          "techDiscoveries": 13
+        },
+        {
+          "day": 120,
+          "pop": 120,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 0,
+          "trades": 1146,
+          "rng": 3491321418,
+          "food": 86.7317644,
+          "cash": 29.0357068,
+          "firms": 10,
+          "techDiscoveries": 39
+        },
+        {
+          "day": 180,
+          "pop": 126,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 6,
+          "trades": 2150,
+          "rng": 791397955,
+          "food": 96.0437515,
+          "cash": 28.939226,
+          "firms": 11,
+          "techDiscoveries": 49
+        },
+        {
+          "day": 240,
+          "pop": 132,
+          "births": 0,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 2959,
+          "rng": 3962344547,
+          "food": 182.3318357,
+          "cash": 13.4702273,
+          "firms": 10,
+          "techDiscoveries": 62
+        },
+        {
+          "day": 300,
+          "pop": 141,
+          "births": 3,
+          "deaths": 0,
+          "incoming": 18,
+          "trades": 3968,
+          "rng": 1593172856,
+          "food": 223.047782,
+          "cash": 23.4487046,
+          "firms": 12,
+          "techDiscoveries": 73
+        },
+        {
+          "day": 360,
+          "pop": 154,
+          "births": 10,
+          "deaths": 0,
+          "incoming": 24,
+          "trades": 4862,
+          "rng": 1486920260,
+          "food": 50.7713599,
+          "cash": 11.7520977,
+          "firms": 15,
+          "techDiscoveries": 76
+        }
+      ],
+      "final": {
+        "day": 360,
+        "pop": 154,
+        "births": 10,
+        "deaths": 0,
+        "incoming": 24,
+        "trades": 4862,
+        "rng": 1486920260,
+        "food": 50.7713599,
+        "cash": 11.7520977,
+        "firms": 15,
+        "techDiscoveries": 76,
+        "saveBytes": 9398868,
+        "audit": {
+          "seed": 2031,
+          "events": 1146,
+          "errors": 0,
+          "issues": [],
+          "counts": {
+            "grain.accepted": 216,
+            "grain.funded": 216,
+            "grain.dispatched": 216,
+            "grain.delivered": 216,
+            "grain.settled": 216,
+            "industry.mine": 41,
+            "industry.smelt": 2,
+            "industry.produce": 14,
+            "industry.preparation": 4,
+            "material.accepted": 1,
+            "material.funded": 1,
+            "material.dispatched": 1,
+            "material.delivered": 1,
+            "material.settled": 1
+          },
+          "sums": {
+            "grainCash": 683.635,
+            "grainBought": 354,
+            "grainReceived": 354,
+            "output.carbon": 50,
+            "wages": 64.59999999999998,
+            "grainWages": 2.6,
+            "energy": 0,
+            "water": 0,
+            "wear": 14,
+            "output.iron": 24,
+            "input.carbon": 10,
+            "input.iron": 20,
+            "output.metal": 2,
+            "output.steel": 24,
+            "output.copper": 6,
+            "input.copper": 3,
+            "output.wire": 9,
+            "output.rare": 7,
+            "input.steel": 3,
+            "input.rare": 3,
+            "output.part": 3,
+            "input.wood": 1.5,
+            "escrowIn": 1.58,
+            "sent.carbon": 1,
+            "materialPaid": 1.58,
+            "received.carbon": 1
+          },
+          "checks": 3709,
+          "last": {
+            "day": 360,
+            "pop": 154,
+            "births": 10,
+            "deaths": 0,
+            "incoming": 24,
+            "town": 44,
+            "nation": 0,
+            "spatial": {
+              "day": 360,
+              "built": 34,
+              "metro": 0
+            }
+          },
+          "high": {
+            "world": {
+              "day": 357,
+              "n": 154,
+              "id": "all"
+            },
+            "town": {
+              "day": 341,
+              "n": 44,
+              "id": "4"
+            },
+            "built": {
+              "day": 240,
+              "n": 34,
+              "id": "4"
+            }
+          },
+          "streaks": {},
+          "months": 12,
+          "years": 1,
+          "randomCalls": 121411,
+          "inTransit": 0,
+          "pendingEscrow": 0,
+          "stream": {
+            "audit": {
+              "seed": 2186113279,
+              "calls": 11,
+              "last": 360
+            }
+          }
+        }
+      },
+      "comparison": {
+        "G": true,
+        "I": true
+      },
+      "validator": {
+        "original": {
+          "day": 360,
+          "retained": 400,
+          "total": 1146,
+          "escrow": 0,
+          "inTransit": {},
+          "grainInTransit": 0,
+          "reportedIssues": 0
+        },
+        "wrongTotal": {
+          "rejected": true,
+          "reason": "公粮在途: 0 != -1"
+        },
+        "example": {
+          "ref": "G1135",
+          "id": 1138,
+          "old": [
+            "food",
+            "load:l654",
+            "town:1",
+            1
+          ],
+          "town": 1
+        },
+        "wrongReceiver": {
+          "rejected": false
+        },
+        "wrongSettledPrice": {
+          "rejected": false
+        }
+      },
+      "pageErrors": []
+    }
+  ],
+  "controls": {
+    "continuation": {
+      "from": 60,
+      "to": 75,
+      "backend": "localStorage",
+      "identical": true,
+      "diff": [],
+      "sameRandom": true,
+      "errors": 0,
+      "isolatedStreams": true
+    },
+    "replay": {
+      "baselineReplay": {
+        "routes": {
+          "openEdges": 1,
+          "firstPairLegal": false
+        },
+        "oneAffordable": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "oneNeeded": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "noSaleableInventory": true,
+        "noCash": true,
+        "empty": true,
+        "unreachable": true,
+        "alternate": {
+          "n": 1,
+          "price": 1.4,
+          "purpose": "build:wafer",
+          "source": "public:2",
+          "goods": "steel"
+        },
+        "fullReversalBeforeTravel": true,
+        "stockAfterCancelReplay": 4,
+        "receipt": {
+          "ledger": [
+            {
+              "day": 72,
+              "id": 1,
+              "from": 2,
+              "to": 1,
+              "goods": "steel",
+              "n": 1,
+              "price": 1.4,
+              "action": "签收"
+            },
+            {
+              "day": 71,
+              "id": 1,
+              "from": 2,
+              "to": 1,
+              "goods": "steel",
+              "n": 1,
+              "price": 1.4,
+              "action": "发货"
+            }
+          ],
+          "n": 1,
+          "sourceBefore": 4,
+          "sourceAfter": 3,
+          "buyerBefore": 0,
+          "buyerAfter": 1,
+          "sellerGain": 1.3999999999999986,
+          "duplicatePrevented": true
+        },
+        "afterRepeat": 1,
+        "replayedLedger": 2,
+        "boundary": "Paid steel received; no claim that this small fixture has a commissioned electric source or a plant site."
+      },
+      "stale": {
+        "duplicateCopy": true,
+        "refundOnce": true,
+        "stock": 4
+      }
+    },
+    "boundaries": {
+      "maxDetails": 400,
+      "total": 699,
+      "duplicate": true,
+      "illegal": true,
+      "closedOnce": true,
+      "middaySaveBlocked": true
+    },
+    "G": {
+      "routes": {
+        "openEdges": 1,
+        "firstPairLegal": false
+      },
+      "oneAffordable": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "oneNeeded": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "noSaleableInventory": true,
+      "noCash": true,
+      "empty": true,
+      "unreachable": true,
+      "alternate": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "fullReversalBeforeTravel": true,
+      "stockAfterCancelReplay": 4,
+      "receipt": {
+        "ledger": [
+          {
+            "day": 72,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "签收"
+          },
+          {
+            "day": 71,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "发货"
+          }
+        ],
+        "n": 1,
+        "sourceBefore": 4,
+        "sourceAfter": 3,
+        "buyerBefore": 0,
+        "buyerAfter": 1,
+        "sellerGain": 1.3999999999999986,
+        "duplicatePrevented": true
+      },
+      "afterRepeat": 2,
+      "replayedLedger": 3,
+      "boundary": "Paid steel received; no claim that this small fixture has a commissioned electric source or a plant site."
+    },
+    "Hrail": {
+      "checks": [
+        "physical receipts and dates resolver loaded on top of G",
+        "empty physical demand rejected",
+        "large single receipt rejected",
+        "3 receipts all same day rejected",
+        "three dates with insufficient tonnage rejected",
+        "past trains cannot self-justify a second new line",
+        "eligible history creates only a financeable proposal condition, not a rail or paid job"
+      ],
+      "guard": "Synthetic receipts only in a local object. No track, sales, worker or rail volume credited."
+    },
+    "H": {
+      "routes": {
+        "openEdges": 1,
+        "firstPairLegal": false
+      },
+      "oneAffordable": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "oneNeeded": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "noSaleableInventory": true,
+      "noCash": true,
+      "empty": true,
+      "unreachable": true,
+      "alternate": {
+        "n": 1,
+        "price": 1.4,
+        "purpose": "build:wafer",
+        "source": "public:2",
+        "goods": "steel"
+      },
+      "fullReversalBeforeTravel": true,
+      "stockAfterCancelReplay": 4,
+      "receipt": {
+        "ledger": [
+          {
+            "day": 72,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "签收"
+          },
+          {
+            "day": 71,
+            "id": 1,
+            "from": 2,
+            "to": 1,
+            "goods": "steel",
+            "n": 1,
+            "price": 1.4,
+            "action": "发货"
+          }
+        ],
+        "n": 1,
+        "sourceBefore": 4,
+        "sourceAfter": 3,
+        "buyerBefore": 0,
+        "buyerAfter": 1,
+        "sellerGain": 1.3999999999999986,
+        "duplicatePrevented": true
+      },
+      "afterRepeat": 2,
+      "replayedLedger": 3,
+      "boundary": "Paid steel received; no claim that this small fixture has a commissioned electric source or a plant site."
+    }
+  },
+  "after": {
+    "G": {
+      "manifest": 106,
+      "files": 116,
+      "bundle": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+      "traceFiles": 98
+    },
+    "H": {
+      "manifest": 106,
+      "files": 116,
+      "bundle": "a34efa04dc0936308e314f6399492d00c5485e166dc75d4c6f9c1d7833259ccc",
+      "traceFiles": 98
+    },
+    "I": {
+      "manifest": 121,
+      "files": 121,
+      "bundle": "301db6cab0e69af51ef34864e58eccc6b09ffeae0b05d01eaebd0962a46bcecc",
+      "traceFiles": 101
+    },
+    "G_to_H": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "index.html"
+      ]
+    },
+    "G_to_I": {
+      "added": [
+        "accountsI.css",
+        "accountsI.js",
+        "kernelI.js",
+        "ledgerI.js",
+        "productionI.js"
+      ],
+      "removed": [],
+      "changed": [
+        "civilization.js",
+        "commerce16.js",
+        "index.html",
+        "industry16.js",
+        "storage.js",
+        "transport.js",
+        "valleyLife.js"
+      ]
+    },
+    "archive": "39b729dac00499f15861a41ea5a42c6d47f341542b8bea8caee25b4ca3dcd10e",
+    "root_to_G": [
+      "civilClock169.js",
+      "civilization.js",
+      "commerce16.js",
+      "continuity28.js",
+      "educationExam166.js",
+      "educationProgress145.js",
+      "evolution14.js",
+      "index.html",
+      "institutions.js",
+      "lineageWorld.js",
+      "metropolis17.js",
+      "networks16.js",
+      "origins11.js",
+      "politicalAccession25.js",
+      "publicTransit10.js",
+      "runtime16.js",
+      "society.js",
+      "streets12.js",
+      "transport.js",
+      "urbanUtilities10.js",
+      "valleyLife.js",
+      "voluntaryAccession25.js"
+    ]
+  }
+}

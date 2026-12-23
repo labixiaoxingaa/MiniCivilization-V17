@@ -1,0 +1,981 @@
+{
+  "bundle": "a34efa04dc0936308e314f6399492d00c5485e166dc75d4c6f9c1d7833259ccc",
+  "source": "系统审计-20261222\\万人自然阶梯\\G-s2026-w192-i120\\最近世界.json.gz",
+  "sha256": "75123a4f5be4710a90ecf13ff240251441aa27d6729e517a7e5ee15a4d002cc6",
+  "start": 3270,
+  "end": 3366,
+  "sixDayFreight": [
+    {
+      "day": 3270,
+      "rail": 0,
+      "towns": []
+    },
+    {
+      "day": 3276,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 2,
+          "lastProposal": null,
+          "pending": {
+            "type": "fieldCable215",
+            "p": "funding",
+            "used": 3,
+            "needed": 5
+          },
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 2,
+          "lastProposal": null,
+          "pending": {
+            "type": "repair10",
+            "p": "funding",
+            "used": 0,
+            "needed": 3
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 1,
+          "lastProposal": null,
+          "pending": {
+            "type": "waste",
+            "p": "funding",
+            "used": 0,
+            "needed": 5
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3282,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 4,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 0
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 4,
+          "lastProposal": null,
+          "pending": {
+            "type": "fieldCable215",
+            "p": "funding",
+            "used": 3,
+            "needed": 5
+          },
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 8,
+          "lastProposal": null,
+          "pending": {
+            "type": "repair10",
+            "p": "funding",
+            "used": 0,
+            "needed": 3
+          },
+          "plans": 20
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 1,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3288,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 5,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 0
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 6,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 18
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 13,
+          "lastProposal": null,
+          "pending": {
+            "type": "repair10",
+            "p": "funding",
+            "used": 0,
+            "needed": 3
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 1,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3294,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 6,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 28
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 9,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 30
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 18,
+          "lastProposal": null,
+          "pending": {
+            "type": "repair10",
+            "p": "funding",
+            "used": 0,
+            "needed": 3
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 1,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "debate",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3300,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 7,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 36
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 11,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 50
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 24,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 1,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3306,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 8,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 40
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 11,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 50
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 25,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3312,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 8,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 40
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 13,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 68
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 33,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "debate",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 78
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3318,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 11,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 56
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 16,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 74
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 39,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3324,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 13,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 62
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 19,
+          "lastProposal": 3321,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 0,
+            "needed": 10
+          },
+          "plans": 86
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 46,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3330,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 16,
+          "lastProposal": null,
+          "pending": {
+            "type": "transit10",
+            "p": "funding",
+            "used": 0,
+            "needed": 6
+          },
+          "plans": 70
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 22,
+          "lastProposal": 3321,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 0,
+            "needed": 10
+          },
+          "plans": 100
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 53,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3336,
+      "rail": 0,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 16,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 70
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 25,
+          "lastProposal": 3321,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "funding",
+            "used": 3,
+            "needed": 10
+          },
+          "plans": 112
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 58,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3342,
+      "rail": 2,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 17,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 78
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 29,
+          "lastProposal": 3321,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 6,
+            "needed": 10
+          },
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 64,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "funding",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 156
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3348,
+      "rail": 3,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 18,
+          "lastProposal": 3343,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 2,
+            "needed": 16
+          },
+          "plans": 0
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 32,
+          "lastProposal": 3321,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 7,
+            "needed": 10
+          },
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 68,
+          "lastProposal": null,
+          "pending": {
+            "type": "maintenance",
+            "p": "work",
+            "used": 0,
+            "needed": 2
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "funding",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3354,
+      "rail": 4,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 22,
+          "lastProposal": 3343,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 4,
+            "needed": 16
+          },
+          "plans": 0
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 35,
+          "lastProposal": 3321,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "funding",
+            "used": 8,
+            "needed": 10
+          },
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 75,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3360,
+      "rail": 9,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 29,
+          "lastProposal": 3343,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 7,
+            "needed": 16
+          },
+          "plans": 0
+        },
+        {
+          "town": 3,
+          "loads": 0,
+          "qty": 0,
+          "links": 1,
+          "signed": 38,
+          "lastProposal": 3321,
+          "pending": null,
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 77,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": null,
+          "plans": 0
+        }
+      ]
+    },
+    {
+      "day": 3366,
+      "rail": 10,
+      "towns": [
+        {
+          "town": 1,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 31,
+          "lastProposal": 3343,
+          "pending": {
+            "type": "fieldRail216",
+            "p": "work",
+            "used": 8,
+            "needed": 16
+          },
+          "plans": 0
+        },
+        {
+          "town": 3,
+          "loads": 5,
+          "qty": 14,
+          "links": 1,
+          "signed": 43,
+          "lastProposal": 3321,
+          "pending": null,
+          "plans": 0
+        },
+        {
+          "town": 4,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 82,
+          "lastProposal": null,
+          "pending": {
+            "type": "repair10",
+            "p": "debate",
+            "used": 0,
+            "needed": 3
+          },
+          "plans": 0
+        },
+        {
+          "town": 5,
+          "loads": 0,
+          "qty": 0,
+          "links": 0,
+          "signed": 3,
+          "lastProposal": null,
+          "pending": {
+            "type": "roadWiden",
+            "p": "debate",
+            "used": 0,
+            "needed": 4
+          },
+          "plans": 0
+        }
+      ]
+    }
+  ],
+  "passenger": {
+    "boardings": 22,
+    "completed": 21,
+    "passengerTrainTrips": 0,
+    "strongestMunicipalFinanceSurvey": 0
+  }
+}

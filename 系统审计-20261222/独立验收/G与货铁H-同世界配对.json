@@ -1,0 +1,2245 @@
+{
+  "bundle": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "addon": "9ab0ff0ab1fa03a9532782c26c160445d7f617e2f4f2a83bbe46db2cea3342e0",
+  "sourceSnapshot": "世界-D0002190-84c3a791d.json.gz",
+  "checkpointSHA256": "84c3a791d1387543359312db4e2272e298c6a68f73520af0a5ad634a4a3f30cb",
+  "startDay": 2190,
+  "endDay": 2310,
+  "mode": "两臂独立从同一D原档迁入完整G；H仅插入一个已签挿件。非G原生连续轨迹，不改玩家存档，也不将企业向本国库调拨当销售。",
+  "arms": {
+    "G": {
+      "errors": [],
+      "snapshots": [
+        {
+          "day": 2190,
+          "pop": 418,
+          "births": 145,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.8678985234342753
+            ],
+            [
+              2,
+              14.39848582068467
+            ],
+            [
+              3,
+              2.1559290080238154
+            ],
+            [
+              4,
+              0.6044809445428149
+            ],
+            [
+              5,
+              1.9482819774440552
+            ]
+          ],
+          "rail": 0,
+          "rng": 1748676593,
+          "mov": {
+            "byMode": {},
+            "domestic": {},
+            "matched": {},
+            "trains": [],
+            "externalSales": 0,
+            "total": 0
+          },
+          "freight": {
+            "built": 1,
+            "available": 0,
+            "inUse": 1,
+            "returning": 0,
+            "availableCapacity": 0,
+            "activeDemand": 4,
+            "workshops": 0,
+            "truckTrips": 19,
+            "truckUnits": 38,
+            "relayTrips": 19,
+            "relayUnits": 38,
+            "cartTrips": 3875,
+            "cartUnits": 17250.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 6.655692110318646
+            },
+            {
+              "id": 2,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 99.7423077831239
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 14.431101680328748
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 2.4225215544499568
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            }
+          ]
+        },
+        {
+          "day": 2205,
+          "pop": 418,
+          "births": 145,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.5758355511335999
+            ],
+            [
+              2,
+              14.089110069414405
+            ],
+            [
+              3,
+              2.0297499318980368
+            ],
+            [
+              4,
+              1.2157933684417515
+            ],
+            [
+              5,
+              1.9482819774440552
+            ]
+          ],
+          "rail": 0,
+          "rng": 1630472796,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 35,
+                "units": 216,
+                "unitDays": 586
+              },
+              "truck": {
+                "tickets": 3,
+                "units": 6,
+                "unitDays": 18
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 32,
+                "units": 212,
+                "unitDays": 576
+              },
+              "truck": {
+                "tickets": 3,
+                "units": 6,
+                "unitDays": 18
+              }
+            },
+            "matched": {},
+            "trains": [],
+            "externalSales": 0,
+            "total": 38
+          },
+          "freight": {
+            "built": 1,
+            "available": 0,
+            "inUse": 0,
+            "returning": 1,
+            "availableCapacity": 0,
+            "activeDemand": 3,
+            "workshops": 0,
+            "truckTrips": 22,
+            "truckUnits": 44,
+            "relayTrips": 22,
+            "relayUnits": 44,
+            "cartTrips": 3910,
+            "cartUnits": 17466.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 9.508754602445224
+            },
+            {
+              "id": 2,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "utility10",
+              "completed": [],
+              "tax30": 121.903503738028
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 14.063299686096308
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 2.3794245124739426
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            }
+          ]
+        },
+        {
+          "day": 2235,
+          "pop": 420,
+          "births": 147,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              1.838721045111245
+            ],
+            [
+              2,
+              14.157410475725127
+            ],
+            [
+              3,
+              1.9589427781644666
+            ],
+            [
+              4,
+              0.9248879085621013
+            ],
+            [
+              5,
+              1.9482819774440552
+            ],
+            [
+              6,
+              0.41454011935427765
+            ]
+          ],
+          "rail": 0,
+          "rng": 885263362,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 87,
+                "units": 477,
+                "unitDays": 1175
+              },
+              "truck": {
+                "tickets": 6,
+                "units": 12,
+                "unitDays": 36
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 82,
+                "units": 470,
+                "unitDays": 1150
+              },
+              "truck": {
+                "tickets": 6,
+                "units": 12,
+                "unitDays": 36
+              }
+            },
+            "matched": {},
+            "trains": [],
+            "externalSales": 0,
+            "total": 93
+          },
+          "freight": {
+            "built": 1,
+            "available": 1,
+            "inUse": 0,
+            "returning": 0,
+            "availableCapacity": 24,
+            "activeDemand": 4,
+            "workshops": 0,
+            "truckTrips": 25,
+            "truckUnits": 50,
+            "relayTrips": 25,
+            "relayUnits": 50,
+            "cartTrips": 3962,
+            "cartUnits": 17727.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 10.07185899533608
+            },
+            {
+              "id": 2,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 99.01788651262211
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 15.676618265049324
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 3.00909454012035
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            },
+            {
+              "id": 6,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "roadLink",
+              "completed": [],
+              "tax30": 0.41454011935427754
+            }
+          ]
+        },
+        {
+          "day": 2280,
+          "pop": 428,
+          "births": 152,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.08373215167821949
+            ],
+            [
+              2,
+              12.094764296349666
+            ],
+            [
+              3,
+              1.714783468517379
+            ],
+            [
+              4,
+              0.5941876285172231
+            ],
+            [
+              5,
+              1.9482819774440552
+            ],
+            [
+              6,
+              0.37293452440007313
+            ]
+          ],
+          "rail": 0,
+          "rng": 1043942214,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 165,
+                "units": 871,
+                "unitDays": 2089
+              },
+              "truck": {
+                "tickets": 11,
+                "units": 22,
+                "unitDays": 56
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 157,
+                "units": 856,
+                "unitDays": 2004
+              },
+              "truck": {
+                "tickets": 11,
+                "units": 22,
+                "unitDays": 56
+              }
+            },
+            "matched": {
+              "cart": {
+                "tickets": 16,
+                "units": 94,
+                "unitDays": 310
+              },
+              "truck": {
+                "tickets": 3,
+                "units": 6,
+                "unitDays": 12
+              }
+            },
+            "trains": [],
+            "externalSales": 0,
+            "total": 176
+          },
+          "freight": {
+            "built": 1,
+            "available": 1,
+            "inUse": 0,
+            "returning": 0,
+            "availableCapacity": 24,
+            "activeDemand": 3,
+            "workshops": 0,
+            "truckTrips": 30,
+            "truckUnits": 60,
+            "relayTrips": 30,
+            "relayUnits": 60,
+            "cartTrips": 4040,
+            "cartUnits": 18121.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 4.206884473181681
+            },
+            {
+              "id": 2,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 89.19999063192232
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 21.7969769588731
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 0.38910146417438196
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            },
+            {
+              "id": 6,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0.5988407124077316
+            }
+          ]
+        },
+        {
+          "day": 2310,
+          "pop": 435,
+          "births": 156,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.9292921708833901
+            ],
+            [
+              2,
+              11.651003610856067
+            ],
+            [
+              3,
+              0.2431286705497762
+            ],
+            [
+              4,
+              1.5865807186692513
+            ],
+            [
+              5,
+              1.9482819774440552
+            ],
+            [
+              6,
+              0.5803354704885592
+            ]
+          ],
+          "rail": 0,
+          "rng": 687667698,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 221,
+                "units": 1167,
+                "unitDays": 2753
+              },
+              "truck": {
+                "tickets": 15,
+                "units": 30,
+                "unitDays": 74
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 211,
+                "units": 1148,
+                "unitDays": 2624
+              },
+              "truck": {
+                "tickets": 15,
+                "units": 30,
+                "unitDays": 74
+              }
+            },
+            "matched": {
+              "cart": {
+                "tickets": 33,
+                "units": 224,
+                "unitDays": 712
+              },
+              "truck": {
+                "tickets": 7,
+                "units": 14,
+                "unitDays": 30
+              }
+            },
+            "trains": [],
+            "externalSales": 0,
+            "total": 236
+          },
+          "freight": {
+            "built": 1,
+            "available": 1,
+            "inUse": 0,
+            "returning": 0,
+            "availableCapacity": 24,
+            "activeDemand": 3,
+            "workshops": 0,
+            "truckTrips": 34,
+            "truckUnits": 68,
+            "relayTrips": 34,
+            "relayUnits": 68,
+            "cartTrips": 4096,
+            "cartUnits": 18417.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 7.145560019205171
+            },
+            {
+              "id": 2,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "utility10",
+              "completed": [],
+              "tax30": 75.73131260225324
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 21.19637390466734
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 0.03239309015202816
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            },
+            {
+              "id": 6,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0.42740094608848567
+            }
+          ]
+        }
+      ]
+    },
+    "G+H": {
+      "errors": [],
+      "snapshots": [
+        {
+          "day": 2190,
+          "pop": 418,
+          "births": 145,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.8678985234342753
+            ],
+            [
+              2,
+              14.39848582068467
+            ],
+            [
+              3,
+              2.1559290080238154
+            ],
+            [
+              4,
+              0.6044809445428149
+            ],
+            [
+              5,
+              1.9482819774440552
+            ]
+          ],
+          "rail": 0,
+          "rng": 1748676593,
+          "mov": {
+            "byMode": {},
+            "domestic": {},
+            "matched": {},
+            "trains": [],
+            "externalSales": 0,
+            "total": 0
+          },
+          "freight": {
+            "built": 1,
+            "available": 0,
+            "inUse": 1,
+            "returning": 0,
+            "availableCapacity": 0,
+            "activeDemand": 4,
+            "workshops": 0,
+            "truckTrips": 19,
+            "truckUnits": 38,
+            "relayTrips": 19,
+            "relayUnits": 38,
+            "cartTrips": 3875,
+            "cartUnits": 17250.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 6.655692110318646
+            },
+            {
+              "id": 2,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 99.7423077831239
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 14.431101680328748
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 2.4225215544499568
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            }
+          ]
+        },
+        {
+          "day": 2205,
+          "pop": 418,
+          "births": 145,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.5758355511335999
+            ],
+            [
+              2,
+              14.089110069414405
+            ],
+            [
+              3,
+              2.0297499318980368
+            ],
+            [
+              4,
+              1.2157933684417515
+            ],
+            [
+              5,
+              1.9482819774440552
+            ]
+          ],
+          "rail": 0,
+          "rng": 1630472796,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 35,
+                "units": 216,
+                "unitDays": 586
+              },
+              "truck": {
+                "tickets": 3,
+                "units": 6,
+                "unitDays": 18
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 32,
+                "units": 212,
+                "unitDays": 576
+              },
+              "truck": {
+                "tickets": 3,
+                "units": 6,
+                "unitDays": 18
+              }
+            },
+            "matched": {},
+            "trains": [],
+            "externalSales": 0,
+            "total": 38
+          },
+          "freight": {
+            "built": 1,
+            "available": 0,
+            "inUse": 0,
+            "returning": 1,
+            "availableCapacity": 0,
+            "activeDemand": 3,
+            "workshops": 0,
+            "truckTrips": 22,
+            "truckUnits": 44,
+            "relayTrips": 22,
+            "relayUnits": 44,
+            "cartTrips": 3910,
+            "cartUnits": 17466.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 4,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 9.508754602445224
+            },
+            {
+              "id": 2,
+              "receipts": 14,
+              "proposal": null,
+              "activeKind": "utility10",
+              "completed": [],
+              "tax30": 121.903503738028
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 14.063299686096308
+            },
+            {
+              "id": 4,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 2.3794245124739426
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            }
+          ]
+        },
+        {
+          "day": 2235,
+          "pop": 420,
+          "births": 147,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.9519544240654721
+            ],
+            [
+              2,
+              16.92565815100581
+            ],
+            [
+              3,
+              1.1470248099661866
+            ],
+            [
+              4,
+              0.6935682714138234
+            ],
+            [
+              5,
+              1.9482819774440552
+            ],
+            [
+              6,
+              0.4314845938320973
+            ]
+          ],
+          "rail": 1,
+          "rng": 1237632289,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 90,
+                "units": 487,
+                "unitDays": 1213
+              },
+              "truck": {
+                "tickets": 6,
+                "units": 12,
+                "unitDays": 36
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 85,
+                "units": 480,
+                "unitDays": 1188
+              },
+              "truck": {
+                "tickets": 6,
+                "units": 12,
+                "unitDays": 36
+              }
+            },
+            "matched": {},
+            "trains": [],
+            "externalSales": 0,
+            "total": 96
+          },
+          "freight": {
+            "built": 1,
+            "available": 0,
+            "inUse": 0,
+            "returning": 1,
+            "availableCapacity": 0,
+            "activeDemand": 4,
+            "workshops": 0,
+            "truckTrips": 25,
+            "truckUnits": 50,
+            "relayTrips": 25,
+            "relayUnits": 50,
+            "cartTrips": 3965,
+            "cartUnits": 17737.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 0,
+            "trainUnits": 0
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 12,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 10.97611887293187
+            },
+            {
+              "id": 2,
+              "receipts": 40,
+              "proposal": 2222,
+              "activeKind": "utility10",
+              "completed": [],
+              "tax30": 98.74850156037856
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 12.764218833639406
+            },
+            {
+              "id": 4,
+              "receipts": 2,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 2.7777749029720717
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            },
+            {
+              "id": 6,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "roadLink",
+              "completed": [],
+              "tax30": 0.4314845938320972
+            }
+          ]
+        },
+        {
+          "day": 2280,
+          "pop": 434,
+          "births": 152,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              1.0419600849001989
+            ],
+            [
+              2,
+              16.702214316667074
+            ],
+            [
+              3,
+              2.877762495347517
+            ],
+            [
+              4,
+              0.1740153089430239
+            ],
+            [
+              5,
+              1.9482819774440552
+            ],
+            [
+              6,
+              0.5538260270635352
+            ]
+          ],
+          "rail": 9,
+          "rng": 592163923,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 152,
+                "units": 718,
+                "unitDays": 1716
+              },
+              "truck": {
+                "tickets": 8,
+                "units": 16,
+                "unitDays": 46
+              },
+              "train": {
+                "tickets": 12,
+                "units": 78,
+                "unitDays": 78
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 144,
+                "units": 706,
+                "unitDays": 1630
+              },
+              "truck": {
+                "tickets": 8,
+                "units": 16,
+                "unitDays": 46
+              },
+              "train": {
+                "tickets": 12,
+                "units": 78,
+                "unitDays": 78
+              }
+            },
+            "matched": {
+              "train": {
+                "tickets": 12,
+                "units": 78,
+                "unitDays": 78
+              }
+            },
+            "trains": [
+              {
+                "id": "l4068",
+                "day": 2251,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4071",
+                "day": 2253,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4079",
+                "day": 2261,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4083",
+                "day": 2262,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4085",
+                "day": 2263,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4090",
+                "day": 2266,
+                "qty": 8,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4094",
+                "day": 2267,
+                "qty": 12,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4095",
+                "day": 2268,
+                "qty": 12,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4098",
+                "day": 2269,
+                "qty": 10,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4100",
+                "day": 2270,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4101",
+                "day": 2271,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4106",
+                "day": 2274,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              }
+            ],
+            "externalSales": 0,
+            "total": 172
+          },
+          "freight": {
+            "built": 1,
+            "available": 1,
+            "inUse": 0,
+            "returning": 0,
+            "availableCapacity": 24,
+            "activeDemand": 4,
+            "workshops": 0,
+            "truckTrips": 27,
+            "truckUnits": 54,
+            "relayTrips": 27,
+            "relayUnits": 54,
+            "cartTrips": 4027,
+            "cartUnits": 17968.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 12,
+            "trainUnits": 78
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 29,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 6.739002798707596
+            },
+            {
+              "id": 2,
+              "receipts": 60,
+              "proposal": 2222,
+              "activeKind": null,
+              "completed": [
+                {
+                  "id": 645,
+                  "from": 11260,
+                  "to": 11247,
+                  "opened": 2250,
+                  "tiles": 9,
+                  "pads": [
+                    "curb:2:11259:645",
+                    "curb:2:11637:645"
+                  ],
+                  "work": 13,
+                  "paidWages": 10.4,
+                  "metal": 6.5,
+                  "wood": 13,
+                  "wires": 0,
+                  "funds": 10.4,
+                  "loads": 12,
+                  "units": 78,
+                  "arrivals": [
+                    {
+                      "id": "l4068",
+                      "day": 2251,
+                      "n": 6,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2251,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2251,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4071",
+                      "day": 2253,
+                      "n": 2,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2253,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2253,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4079",
+                      "day": 2261,
+                      "n": 6,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2261,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2261,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4083",
+                      "day": 2262,
+                      "n": 6,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2262,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2262,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4085",
+                      "day": 2263,
+                      "n": 6,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2263,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2263,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4090",
+                      "day": 2266,
+                      "n": 8,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2266,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2266,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4094",
+                      "day": 2267,
+                      "n": 12,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2267,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2267,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4095",
+                      "day": 2268,
+                      "n": 12,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2268,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2268,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4098",
+                      "day": 2269,
+                      "n": 10,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2269,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2269,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4100",
+                      "day": 2270,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2270,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2270,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4101",
+                      "day": 2271,
+                      "n": 2,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2271,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2271,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4106",
+                      "day": 2274,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2274,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2274,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    }
+                  ]
+                }
+              ],
+              "tax30": 89.63489614014799
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 19.47406684391324
+            },
+            {
+              "id": 4,
+              "receipts": 7,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 0.5893405276426733
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            },
+            {
+              "id": 6,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0.6340570102337905
+            }
+          ]
+        },
+        {
+          "day": 2310,
+          "pop": 453,
+          "births": 156,
+          "deaths": 0,
+          "cash": [
+            [
+              1,
+              0.7662657739342745
+            ],
+            [
+              2,
+              11.321533707381125
+            ],
+            [
+              3,
+              2.669504867765852
+            ],
+            [
+              4,
+              0.9797142917861766
+            ],
+            [
+              5,
+              1.9482819774440552
+            ],
+            [
+              6,
+              0.484733485141129
+            ]
+          ],
+          "rail": 9,
+          "rng": 1039097756,
+          "mov": {
+            "byMode": {
+              "cart": {
+                "tickets": 206,
+                "units": 932,
+                "unitDays": 2066
+              },
+              "truck": {
+                "tickets": 8,
+                "units": 16,
+                "unitDays": 46
+              },
+              "train": {
+                "tickets": 23,
+                "units": 128,
+                "unitDays": 128
+              }
+            },
+            "domestic": {
+              "cart": {
+                "tickets": 193,
+                "units": 910,
+                "unitDays": 1918
+              },
+              "truck": {
+                "tickets": 8,
+                "units": 16,
+                "unitDays": 46
+              },
+              "train": {
+                "tickets": 23,
+                "units": 128,
+                "unitDays": 128
+              }
+            },
+            "matched": {
+              "train": {
+                "tickets": 23,
+                "units": 128,
+                "unitDays": 128
+              }
+            },
+            "trains": [
+              {
+                "id": "l4068",
+                "day": 2251,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4071",
+                "day": 2253,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4079",
+                "day": 2261,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4083",
+                "day": 2262,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4085",
+                "day": 2263,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4090",
+                "day": 2266,
+                "qty": 8,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4094",
+                "day": 2267,
+                "qty": 12,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4095",
+                "day": 2268,
+                "qty": 12,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4098",
+                "day": 2269,
+                "qty": 10,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4100",
+                "day": 2270,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4101",
+                "day": 2271,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4106",
+                "day": 2274,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4122",
+                "day": 2283,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4126",
+                "day": 2284,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4141",
+                "day": 2291,
+                "qty": 12,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4144",
+                "day": 2292,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4145",
+                "day": 2293,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4155",
+                "day": 2298,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4159",
+                "day": 2299,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4163",
+                "day": 2300,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4167",
+                "day": 2302,
+                "qty": 6,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4175",
+                "day": 2307,
+                "qty": 2,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              },
+              {
+                "id": "l4177",
+                "day": 2308,
+                "qty": 4,
+                "from": 11260,
+                "to": 11247,
+                "local": true,
+                "resource": "food"
+              }
+            ],
+            "externalSales": 0,
+            "total": 237
+          },
+          "freight": {
+            "built": 1,
+            "available": 1,
+            "inUse": 0,
+            "returning": 0,
+            "availableCapacity": 24,
+            "activeDemand": 4,
+            "workshops": 0,
+            "truckTrips": 27,
+            "truckUnits": 54,
+            "relayTrips": 27,
+            "relayUnits": 54,
+            "cartTrips": 4081,
+            "cartUnits": 18182.568369206478,
+            "porterTrips": 21,
+            "porterUnits": 45.85199999999999,
+            "trainTrips": 23,
+            "trainUnits": 128
+          },
+          "towns": [
+            {
+              "id": 1,
+              "receipts": 37,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 6.220305689034075
+            },
+            {
+              "id": 2,
+              "receipts": 71,
+              "proposal": 2222,
+              "activeKind": "utility10",
+              "completed": [
+                {
+                  "id": 645,
+                  "from": 11260,
+                  "to": 11247,
+                  "opened": 2250,
+                  "tiles": 9,
+                  "pads": [
+                    "curb:2:11259:645",
+                    "curb:2:11637:645"
+                  ],
+                  "work": 13,
+                  "paidWages": 10.4,
+                  "metal": 6.5,
+                  "wood": 13,
+                  "wires": 0,
+                  "funds": 10.4,
+                  "loads": 23,
+                  "units": 128,
+                  "arrivals": [
+                    {
+                      "id": "l4090",
+                      "day": 2266,
+                      "n": 8,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2266,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2266,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4094",
+                      "day": 2267,
+                      "n": 12,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2267,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2267,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4095",
+                      "day": 2268,
+                      "n": 12,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2268,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2268,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4098",
+                      "day": 2269,
+                      "n": 10,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2269,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2269,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4100",
+                      "day": 2270,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2270,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2270,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4101",
+                      "day": 2271,
+                      "n": 2,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2271,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2271,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4106",
+                      "day": 2274,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2274,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2274,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4122",
+                      "day": 2283,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2283,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2283,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4126",
+                      "day": 2284,
+                      "n": 2,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2284,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2284,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4141",
+                      "day": 2291,
+                      "n": 12,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2291,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2291,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4144",
+                      "day": 2292,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2292,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2292,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4145",
+                      "day": 2293,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2293,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2293,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4155",
+                      "day": 2298,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2298,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2298,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4159",
+                      "day": 2299,
+                      "n": 2,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2299,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2299,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4163",
+                      "day": 2300,
+                      "n": 6,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2300,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2300,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4167",
+                      "day": 2302,
+                      "n": 6,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2302,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2302,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4175",
+                      "day": 2307,
+                      "n": 2,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2307,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2307,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    },
+                    {
+                      "id": "l4177",
+                      "day": 2308,
+                      "n": 4,
+                      "from": 11259,
+                      "to": 11637,
+                      "load": {
+                        "day": 2308,
+                        "pad": "curb:2:11259:645",
+                        "start": 0,
+                        "end": 3
+                      },
+                      "unload": {
+                        "day": 2308,
+                        "pad": "curb:2:11637:645",
+                        "start": 20,
+                        "end": 23
+                      }
+                    }
+                  ]
+                }
+              ],
+              "tax30": 82.65905650137685
+            },
+            {
+              "id": 3,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": "transit10",
+              "completed": [],
+              "tax30": 30.59972293390433
+            },
+            {
+              "id": 4,
+              "receipts": 15,
+              "proposal": null,
+              "activeKind": "maintenance",
+              "completed": [],
+              "tax30": 0.055698982843152875
+            },
+            {
+              "id": 5,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0
+            },
+            {
+              "id": 6,
+              "receipts": 0,
+              "proposal": null,
+              "activeKind": null,
+              "completed": [],
+              "tax30": 0.23090745807759394
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "complete": true
+}

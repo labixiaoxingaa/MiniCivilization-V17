@@ -1,0 +1,485 @@
+{
+  "scope": "已否决并撤回的水费扩围实验，不是现行规则或现行验收结果。仅财政两文件A/B。真实本地入口；固定其他源码快照，基线回放该两文件备份，旧版无水费减免明细，不得把旧列0当旧版全部缴费。终点余额及出生规模不可作单调改善证明。",
+  "fixture": {
+    "recordedHouseholdDays": 7,
+    "nominal": 4.2,
+    "paid": 0.78,
+    "waived": 3.42,
+    "unclassifiedCashDelta": 0,
+    "checks": "全额、部分、贫困/有贷款/未成年/缺粮豁免、无送水/非城市不计费、同户同日一次、现金转移、存款不动、面板呈现"
+  },
+  "runs": [
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "day": 30,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        10.34,
+        2.01,
+        4.2,
+        3.19
+      ],
+      "water": 0,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 0,
+        "services": 0,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 73,
+        "townDays": 110,
+        "treasurySum": 215.019
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "day": 120,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        4.44,
+        1.68,
+        1,
+        0.27
+      ],
+      "water": 984.4000000000024,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 25.9,
+        "services": 121,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 191,
+        "townDays": 470,
+        "treasurySum": 1869.065
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "day": 360,
+      "people": 109,
+      "births": 8,
+      "deaths": 0,
+      "incoming": 21,
+      "treasury": [
+        2.76,
+        0.88,
+        10.37,
+        1.03
+      ],
+      "water": 2330.200000000006,
+      "waste": 10,
+      "sewage": 0,
+      "track": {
+        "fees": 106.615,
+        "services": 419.1,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 756,
+        "townDays": 1430,
+        "treasurySum": 5339.839
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "baseline",
+      "day": 600,
+      "people": 135,
+      "births": 16,
+      "deaths": 0,
+      "incoming": 39,
+      "treasury": [
+        0.39,
+        2,
+        6.99,
+        0.39
+      ],
+      "water": 3350.300000000009,
+      "waste": 10,
+      "sewage": 0,
+      "track": {
+        "fees": 165.175,
+        "services": 944.9,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 1363,
+        "townDays": 2390,
+        "treasurySum": 8099.376
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "repaired",
+      "day": 30,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        10.34,
+        2.01,
+        4.2,
+        3.19
+      ],
+      "water": 0,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 0,
+        "services": 0,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 73,
+        "townDays": 110,
+        "treasurySum": 215.019
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "repaired",
+      "day": 120,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        13.61,
+        5.64,
+        4.32,
+        1.25
+      ],
+      "water": 1026.4000000000026,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 33.36,
+        "services": 125.4,
+        "nominal": 33.36,
+        "waived": 0,
+        "metered": 81,
+        "below": 186,
+        "townDays": 470,
+        "treasurySum": 1958.141
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "repaired",
+      "day": 360,
+      "people": 100,
+      "births": 8,
+      "deaths": 0,
+      "incoming": 12,
+      "treasury": [
+        0.67,
+        5.53,
+        0.12,
+        2.08
+      ],
+      "water": 2822.050000000005,
+      "waste": 10,
+      "sewage": 0,
+      "track": {
+        "fees": 163.175,
+        "services": 410.3,
+        "nominal": 168.69,
+        "waived": 5.515,
+        "metered": 415,
+        "below": 683,
+        "townDays": 1430,
+        "treasurySum": 5444.998
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "repaired",
+      "day": 600,
+      "people": 121,
+      "births": 14,
+      "deaths": 0,
+      "incoming": 27,
+      "treasury": [
+        3.43,
+        3.48,
+        1.27,
+        0.01
+      ],
+      "water": 4879.300000000003,
+      "waste": 10,
+      "sewage": 0,
+      "track": {
+        "fees": 348.562,
+        "services": 871.2,
+        "nominal": 374.05,
+        "waived": 25.488,
+        "metered": 891,
+        "below": 1468,
+        "townDays": 2390,
+        "treasurySum": 7949.914
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "baseline",
+      "day": 30,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        4.2,
+        0,
+        2.95,
+        0.01
+      ],
+      "water": 0,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 0,
+        "services": 0,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 86,
+        "townDays": 110,
+        "treasurySum": 161.082
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "baseline",
+      "day": 120,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        12.44,
+        4.81,
+        6.43,
+        3.72
+      ],
+      "water": 423.29999999999995,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 1.03,
+        "services": 53.9,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 208,
+        "townDays": 470,
+        "treasurySum": 1868.226
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "baseline",
+      "day": 360,
+      "people": 100,
+      "births": 5,
+      "deaths": 0,
+      "incoming": 15,
+      "treasury": [
+        0.73,
+        2.08,
+        0.82,
+        5.34
+      ],
+      "water": 1792.6000000000004,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 82.24,
+        "services": 253,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 591,
+        "townDays": 1430,
+        "treasurySum": 6444.749
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "baseline",
+      "day": 600,
+      "people": 133,
+      "births": 11,
+      "deaths": 0,
+      "incoming": 42,
+      "treasury": [
+        2.12,
+        3.59,
+        11.43,
+        2.7
+      ],
+      "water": 3873.149999999975,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 199.47,
+        "services": 540.1,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 1323,
+        "townDays": 2390,
+        "treasurySum": 10551.017
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "repaired",
+      "day": 30,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        4.2,
+        0,
+        2.95,
+        0.01
+      ],
+      "water": 0,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 0,
+        "services": 0,
+        "nominal": 0,
+        "waived": 0,
+        "metered": 0,
+        "below": 86,
+        "townDays": 110,
+        "treasurySum": 161.082
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "repaired",
+      "day": 120,
+      "people": 80,
+      "births": 0,
+      "deaths": 0,
+      "incoming": 0,
+      "treasury": [
+        12.44,
+        4.81,
+        6.43,
+        3.72
+      ],
+      "water": 423.29999999999995,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 1.03,
+        "services": 53.9,
+        "nominal": 1.03,
+        "waived": 0,
+        "metered": 3,
+        "below": 208,
+        "townDays": 470,
+        "treasurySum": 1868.228
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "repaired",
+      "day": 360,
+      "people": 97,
+      "births": 5,
+      "deaths": 0,
+      "incoming": 12,
+      "treasury": [
+        6.72,
+        1.44,
+        4.76,
+        9.89
+      ],
+      "water": 2127.8000000000047,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 144.639,
+        "services": 311.3,
+        "nominal": 146.36,
+        "waived": 1.721,
+        "metered": 429,
+        "below": 666,
+        "townDays": 1430,
+        "treasurySum": 6272.722
+      }
+    },
+    {
+      "seed": 2027,
+      "variant": "repaired",
+      "day": 600,
+      "people": 126,
+      "births": 7,
+      "deaths": 0,
+      "incoming": 39,
+      "treasury": [
+        7.24,
+        2,
+        6.18,
+        3.12
+      ],
+      "water": 4536.549999999985,
+      "waste": 0,
+      "sewage": 0,
+      "track": {
+        "fees": 374.254,
+        "services": 710.6,
+        "nominal": 386.575,
+        "waived": 12.321,
+        "metered": 1036,
+        "below": 1370,
+        "townDays": 2390,
+        "treasurySum": 10085.598
+      }
+    }
+  ],
+  "beforeFixExploratory": {
+    "method": "独立在真实入口临时加载探针，种子2026、80人、96地图。购粮按首次失败门计数；routeOrPrice 是路线或到岸报价综合原因。非同一源码快照的长跑不得与 A/B 数值直接混算。未夸大成普遍或唯一病因。",
+    "day": 1500,
+    "publicGrainQueries": {
+      "cashAtFloor": 1839,
+      "cashBelowOne": 1101,
+      "noEligibleVendor": 144,
+      "routeOrPrice": 172,
+      "offered": 267,
+      "inTransit": 1398,
+      "noNeed": 1070
+    },
+    "municipal": {
+      "wellShifts": 1136,
+      "wasteShifts": 28,
+      "zeroActualDelivery": 0,
+      "payBelowOrdinaryReserve": 994
+    },
+    "day600WaterMisses": {
+      "deliveries": 1045,
+      "withProtectedDiscretionaryCashButHardGateRejectedAtLeast": 314,
+      "estimatedCollectible": 118.82918675121881
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "checkpoint_sha256": "4beaaec12896a43a4ed6f2b5cc4791a05bbec163998c7bd975763d598cd954f9",
+  "startDay": 110,
+  "source": "冻结D/192地图/120人自然测试检查点",
+  "runUTC": "2026-12-22T16:29:13.689694+00:00",
+  "errors": [],
+  "candidateSources": {
+    "transport.js": "99a7368232481bf59a80de1061e881d65b6adb1a0a6d5e3351e3d1a45c7f65cf",
+    "civilization.js": "3638f7d8f4b55106e5d3578762505da380ee575700242880eaad069d4795c055",
+    "runtime16.js": "24a6b712b63bbeceadd569b3bf43637f53866167ab081e3c1edf97ccd4af300c",
+    "metricsWorker16.js": "85a738e5ffdcf2badcde231c669b1a10f116802471755ca4223e28df45e1ac68"
+  },
+  "testSeed": 2028,
+  "midContinuation": {
+    "v": 1,
+    "archive": "20261222162933329-5il0pj0y",
+    "day": 125,
+    "w": 96,
+    "h": 64,
+    "graph": "2056491622:416249687:41934",
+    "routes": 50,
+    "orders": 0,
+    "cool": 0
+  },
+  "midDay": 125,
+  "immediateMeasured": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "immediateState": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "firstStep": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "endDay": 140,
+  "endMeasured": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "endState": {
+    "different_top_keys": [],
+    "examples": []
+  },
+  "daily": [
+    {
+      "day": 126,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 127,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 128,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 129,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 130,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 131,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 132,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 133,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 134,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 135,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 136,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 137,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 138,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 139,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    },
+    {
+      "day": 140,
+      "rng_equal": true,
+      "economic_differences": [],
+      "population": [
+        80,
+        80
+      ]
+    }
+  ],
+  "identicalAllEconomicObservables": true,
+  "identicalNativeStateExceptLogs": true
+}

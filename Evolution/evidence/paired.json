@@ -1,0 +1,893 @@
+{
+  "mode": "同种子自然开局，60 日同日观察，未修改资源或政策",
+  "profiles": {
+    "I": [
+      {
+        "profile": "I",
+        "seed": 2026,
+        "initial": 80,
+        "map": 96,
+        "days": 360,
+        "seconds": 41.8,
+        "samples": [
+          {
+            "day": 60,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 371,
+            "rng": 2798420620,
+            "food": 47.1599178,
+            "cash": 15.806552,
+            "firms": 6,
+            "techDiscoveries": 17
+          },
+          {
+            "day": 120,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 1097,
+            "rng": 2964515789,
+            "food": 47.514007,
+            "cash": 16.7029756,
+            "firms": 11,
+            "techDiscoveries": 28
+          },
+          {
+            "day": 180,
+            "pop": 83,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 3,
+            "trades": 1781,
+            "rng": 1377592849,
+            "food": 36.0759702,
+            "cash": 24.2806239,
+            "firms": 7,
+            "techDiscoveries": 41
+          },
+          {
+            "day": 240,
+            "pop": 89,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 9,
+            "trades": 2230,
+            "rng": 160388950,
+            "food": 28.648445,
+            "cash": 13.1489811,
+            "firms": 12,
+            "techDiscoveries": 63
+          },
+          {
+            "day": 300,
+            "pop": 94,
+            "births": 2,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 2740,
+            "rng": 209319380,
+            "food": 13.908683,
+            "cash": 27.6133115,
+            "firms": 12,
+            "techDiscoveries": 70
+          },
+          {
+            "day": 360,
+            "pop": 96,
+            "births": 4,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 3224,
+            "rng": 623572986,
+            "food": 56.9742416,
+            "cash": 22.1084361,
+            "firms": 9,
+            "techDiscoveries": 75
+          }
+        ],
+        "final": {
+          "day": 360,
+          "pop": 96,
+          "births": 4,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 3224,
+          "rng": 623572986,
+          "food": 56.9742416,
+          "cash": 22.1084361,
+          "firms": 9,
+          "techDiscoveries": 75,
+          "saveBytes": 6779017,
+          "audit": {
+            "seed": 2026,
+            "events": 1145,
+            "errors": 0,
+            "issues": [],
+            "counts": {
+              "grain.accepted": 241,
+              "grain.funded": 241,
+              "grain.dispatched": 172,
+              "grain.delivered": 241,
+              "grain.settled": 241,
+              "industry.mine": 6,
+              "industry.smelt": 2,
+              "industry.produce": 1
+            },
+            "sums": {
+              "grainCash": 762.2999999999996,
+              "grainBought": 377,
+              "grainReceived": 377,
+              "output.carbon": 4,
+              "wages": 10.200000000000001,
+              "grainWages": 0,
+              "energy": 0,
+              "water": 0,
+              "wear": 1,
+              "output.iron": 12,
+              "input.carbon": 3,
+              "input.iron": 6,
+              "output.metal": 2,
+              "output.steel": 3
+            },
+            "checks": 2846,
+            "last": {
+              "day": 360,
+              "pop": 96,
+              "births": 4,
+              "deaths": 0,
+              "incoming": 12,
+              "town": 45,
+              "nation": 45,
+              "spatial": {
+                "day": 360,
+                "built": 39,
+                "metro": 0
+              }
+            },
+            "high": {
+              "world": {
+                "day": 341,
+                "n": 96,
+                "id": "all"
+              },
+              "town": {
+                "day": 287,
+                "n": 45,
+                "id": "1"
+              },
+              "built": {
+                "day": 300,
+                "n": 39,
+                "id": "1"
+              },
+              "nation": {
+                "day": 287,
+                "n": 45,
+                "id": "n1"
+              }
+            },
+            "streaks": {},
+            "months": 12,
+            "years": 1,
+            "randomCalls": 69200,
+            "inTransit": 0,
+            "pendingEscrow": 0,
+            "stream": {
+              "audit": {
+                "seed": 3406159041,
+                "calls": 12,
+                "last": 360
+              }
+            }
+          }
+        }
+      },
+      {
+        "profile": "I",
+        "seed": 2027,
+        "initial": 80,
+        "map": 96,
+        "days": 360,
+        "seconds": 51.0,
+        "samples": [
+          {
+            "day": 60,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 236,
+            "rng": 3078749421,
+            "food": 55.2812192,
+            "cash": 15.6274122,
+            "firms": 6,
+            "techDiscoveries": 15
+          },
+          {
+            "day": 120,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 649,
+            "rng": 2342210467,
+            "food": 41.1195867,
+            "cash": 13.1328755,
+            "firms": 13,
+            "techDiscoveries": 35
+          },
+          {
+            "day": 180,
+            "pop": 86,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 6,
+            "trades": 1228,
+            "rng": 1332034950,
+            "food": 53.1795821,
+            "cash": 18.868243,
+            "firms": 15,
+            "techDiscoveries": 42
+          },
+          {
+            "day": 240,
+            "pop": 86,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 6,
+            "trades": 1776,
+            "rng": 3065602269,
+            "food": 74.8981603,
+            "cash": 34.2949575,
+            "firms": 12,
+            "techDiscoveries": 47
+          },
+          {
+            "day": 300,
+            "pop": 93,
+            "births": 4,
+            "deaths": 0,
+            "incoming": 9,
+            "trades": 2288,
+            "rng": 2884497607,
+            "food": 43.2926349,
+            "cash": 17.9642988,
+            "firms": 13,
+            "techDiscoveries": 59
+          },
+          {
+            "day": 360,
+            "pop": 100,
+            "births": 8,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 2786,
+            "rng": 1274291804,
+            "food": 5.6023792,
+            "cash": 21.2444295,
+            "firms": 19,
+            "techDiscoveries": 65
+          }
+        ],
+        "final": {
+          "day": 360,
+          "pop": 100,
+          "births": 8,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 2786,
+          "rng": 1274291804,
+          "food": 5.6023792,
+          "cash": 21.2444295,
+          "firms": 19,
+          "techDiscoveries": 65,
+          "saveBytes": 6880075,
+          "audit": {
+            "seed": 2027,
+            "events": 1166,
+            "errors": 0,
+            "issues": [],
+            "counts": {
+              "grain.accepted": 236,
+              "grain.funded": 236,
+              "grain.dispatched": 189,
+              "grain.delivered": 236,
+              "grain.settled": 236,
+              "industry.mine": 18,
+              "industry.smelt": 6,
+              "industry.produce": 4,
+              "material.accepted": 1,
+              "material.funded": 1,
+              "material.dispatched": 1,
+              "material.delivered": 1,
+              "material.settled": 1
+            },
+            "sums": {
+              "grainCash": 823.5600000000003,
+              "grainBought": 391,
+              "grainReceived": 391,
+              "output.carbon": 12,
+              "wages": 31.999999999999993,
+              "grainWages": 0,
+              "energy": 0,
+              "water": 0,
+              "wear": 4,
+              "output.iron": 22,
+              "input.carbon": 10,
+              "input.iron": 20,
+              "output.metal": 6,
+              "output.steel": 12,
+              "output.copper": 5,
+              "escrowIn": 1.56,
+              "sent.carbon": 1,
+              "materialPaid": 1.56,
+              "received.carbon": 1
+            },
+            "checks": 3200,
+            "last": {
+              "day": 360,
+              "pop": 100,
+              "births": 8,
+              "deaths": 0,
+              "incoming": 12,
+              "town": 35,
+              "nation": 0,
+              "spatial": {
+                "day": 360,
+                "built": 36,
+                "metro": 0
+              }
+            },
+            "high": {
+              "world": {
+                "day": 336,
+                "n": 100,
+                "id": "all"
+              },
+              "town": {
+                "day": 318,
+                "n": 35,
+                "id": "1"
+              },
+              "built": {
+                "day": 330,
+                "n": 36,
+                "id": "1"
+              }
+            },
+            "streaks": {},
+            "months": 12,
+            "years": 1,
+            "randomCalls": 68639,
+            "inTransit": 0,
+            "pendingEscrow": 0,
+            "stream": {
+              "audit": {
+                "seed": 2549415406,
+                "calls": 12,
+                "last": 360
+              }
+            }
+          }
+        }
+      },
+      {
+        "profile": "I",
+        "seed": 2031,
+        "initial": 120,
+        "map": 144,
+        "days": 360,
+        "seconds": 116.23,
+        "samples": [
+          {
+            "day": 60,
+            "pop": 120,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 325,
+            "rng": 2249016064,
+            "food": 82.7545738,
+            "cash": 30.401687,
+            "firms": 6,
+            "techDiscoveries": 13
+          },
+          {
+            "day": 120,
+            "pop": 120,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 1146,
+            "rng": 3491321418,
+            "food": 86.7317644,
+            "cash": 29.0357068,
+            "firms": 10,
+            "techDiscoveries": 39
+          },
+          {
+            "day": 180,
+            "pop": 126,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 6,
+            "trades": 2150,
+            "rng": 791397955,
+            "food": 96.0437515,
+            "cash": 28.939226,
+            "firms": 11,
+            "techDiscoveries": 49
+          },
+          {
+            "day": 240,
+            "pop": 132,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 2959,
+            "rng": 3962344547,
+            "food": 182.3318357,
+            "cash": 13.4702273,
+            "firms": 10,
+            "techDiscoveries": 62
+          },
+          {
+            "day": 300,
+            "pop": 141,
+            "births": 3,
+            "deaths": 0,
+            "incoming": 18,
+            "trades": 3968,
+            "rng": 1593172856,
+            "food": 223.047782,
+            "cash": 23.4487046,
+            "firms": 12,
+            "techDiscoveries": 73
+          },
+          {
+            "day": 360,
+            "pop": 154,
+            "births": 10,
+            "deaths": 0,
+            "incoming": 24,
+            "trades": 4862,
+            "rng": 1486920260,
+            "food": 50.7713599,
+            "cash": 11.7520977,
+            "firms": 15,
+            "techDiscoveries": 76
+          }
+        ],
+        "final": {
+          "day": 360,
+          "pop": 154,
+          "births": 10,
+          "deaths": 0,
+          "incoming": 24,
+          "trades": 4862,
+          "rng": 1486920260,
+          "food": 50.7713599,
+          "cash": 11.7520977,
+          "firms": 15,
+          "techDiscoveries": 76,
+          "saveBytes": 9398850,
+          "audit": {
+            "seed": 2031,
+            "events": 1146,
+            "errors": 0,
+            "issues": [],
+            "counts": {
+              "grain.accepted": 216,
+              "grain.funded": 216,
+              "grain.dispatched": 216,
+              "grain.delivered": 216,
+              "grain.settled": 216,
+              "industry.mine": 41,
+              "industry.smelt": 2,
+              "industry.produce": 14,
+              "industry.preparation": 4,
+              "material.accepted": 1,
+              "material.funded": 1,
+              "material.dispatched": 1,
+              "material.delivered": 1,
+              "material.settled": 1
+            },
+            "sums": {
+              "grainCash": 683.635,
+              "grainBought": 354,
+              "grainReceived": 354,
+              "output.carbon": 50,
+              "wages": 64.59999999999998,
+              "grainWages": 2.6,
+              "energy": 0,
+              "water": 0,
+              "wear": 14,
+              "output.iron": 24,
+              "input.carbon": 10,
+              "input.iron": 20,
+              "output.metal": 2,
+              "output.steel": 24,
+              "output.copper": 6,
+              "input.copper": 3,
+              "output.wire": 9,
+              "output.rare": 7,
+              "input.steel": 3,
+              "input.rare": 3,
+              "output.part": 3,
+              "input.wood": 1.5,
+              "escrowIn": 1.58,
+              "sent.carbon": 1,
+              "materialPaid": 1.58,
+              "received.carbon": 1
+            },
+            "checks": 3709,
+            "last": {
+              "day": 360,
+              "pop": 154,
+              "births": 10,
+              "deaths": 0,
+              "incoming": 24,
+              "town": 44,
+              "nation": 0,
+              "spatial": {
+                "day": 360,
+                "built": 34,
+                "metro": 0
+              }
+            },
+            "high": {
+              "world": {
+                "day": 357,
+                "n": 154,
+                "id": "all"
+              },
+              "town": {
+                "day": 341,
+                "n": 44,
+                "id": "4"
+              },
+              "built": {
+                "day": 240,
+                "n": 34,
+                "id": "4"
+              }
+            },
+            "streaks": {},
+            "months": 12,
+            "years": 1,
+            "randomCalls": 121411,
+            "inTransit": 0,
+            "pendingEscrow": 0,
+            "stream": {
+              "audit": {
+                "seed": 2186113279,
+                "calls": 11,
+                "last": 360
+              }
+            }
+          }
+        }
+      }
+    ],
+    "G": [
+      {
+        "profile": "G",
+        "seed": 2026,
+        "initial": 80,
+        "map": 96,
+        "days": 360,
+        "seconds": 63.45,
+        "samples": [
+          {
+            "day": 60,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 371,
+            "rng": 2798420620,
+            "food": 47.1599178,
+            "cash": 15.806552,
+            "firms": 6,
+            "techDiscoveries": 17
+          },
+          {
+            "day": 120,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 1097,
+            "rng": 2964515789,
+            "food": 47.514007,
+            "cash": 16.7029756,
+            "firms": 11,
+            "techDiscoveries": 28
+          },
+          {
+            "day": 180,
+            "pop": 83,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 3,
+            "trades": 1781,
+            "rng": 1377592849,
+            "food": 36.0759702,
+            "cash": 24.2806239,
+            "firms": 7,
+            "techDiscoveries": 41
+          },
+          {
+            "day": 240,
+            "pop": 89,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 9,
+            "trades": 2230,
+            "rng": 160388950,
+            "food": 28.648445,
+            "cash": 13.1489811,
+            "firms": 12,
+            "techDiscoveries": 63
+          },
+          {
+            "day": 300,
+            "pop": 94,
+            "births": 2,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 2740,
+            "rng": 209319380,
+            "food": 13.908683,
+            "cash": 27.6133115,
+            "firms": 12,
+            "techDiscoveries": 70
+          },
+          {
+            "day": 360,
+            "pop": 96,
+            "births": 4,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 3224,
+            "rng": 623572986,
+            "food": 56.9742416,
+            "cash": 22.1084361,
+            "firms": 9,
+            "techDiscoveries": 75
+          }
+        ],
+        "final": {
+          "day": 360,
+          "pop": 96,
+          "births": 4,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 3224,
+          "rng": 623572986,
+          "food": 56.9742416,
+          "cash": 22.1084361,
+          "firms": 9,
+          "techDiscoveries": 75,
+          "saveBytes": 6677806,
+          "audit": null
+        }
+      },
+      {
+        "profile": "G",
+        "seed": 2027,
+        "initial": 80,
+        "map": 96,
+        "days": 360,
+        "seconds": 71.69,
+        "samples": [
+          {
+            "day": 60,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 236,
+            "rng": 3078749421,
+            "food": 55.2812192,
+            "cash": 15.6274122,
+            "firms": 6,
+            "techDiscoveries": 15
+          },
+          {
+            "day": 120,
+            "pop": 80,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 649,
+            "rng": 2342210467,
+            "food": 41.1195867,
+            "cash": 13.1328755,
+            "firms": 13,
+            "techDiscoveries": 35
+          },
+          {
+            "day": 180,
+            "pop": 86,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 6,
+            "trades": 1228,
+            "rng": 1332034950,
+            "food": 53.1795821,
+            "cash": 18.868243,
+            "firms": 15,
+            "techDiscoveries": 42
+          },
+          {
+            "day": 240,
+            "pop": 86,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 6,
+            "trades": 1776,
+            "rng": 3065602269,
+            "food": 74.8981603,
+            "cash": 34.2949575,
+            "firms": 12,
+            "techDiscoveries": 47
+          },
+          {
+            "day": 300,
+            "pop": 93,
+            "births": 4,
+            "deaths": 0,
+            "incoming": 9,
+            "trades": 2288,
+            "rng": 2884497607,
+            "food": 43.2926349,
+            "cash": 17.9642988,
+            "firms": 13,
+            "techDiscoveries": 59
+          },
+          {
+            "day": 360,
+            "pop": 100,
+            "births": 8,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 2786,
+            "rng": 1274291804,
+            "food": 5.6023792,
+            "cash": 21.2444295,
+            "firms": 19,
+            "techDiscoveries": 65
+          }
+        ],
+        "final": {
+          "day": 360,
+          "pop": 100,
+          "births": 8,
+          "deaths": 0,
+          "incoming": 12,
+          "trades": 2786,
+          "rng": 1274291804,
+          "food": 5.6023792,
+          "cash": 21.2444295,
+          "firms": 19,
+          "techDiscoveries": 65,
+          "saveBytes": 6770647,
+          "audit": null
+        }
+      },
+      {
+        "profile": "G",
+        "seed": 2031,
+        "initial": 120,
+        "map": 144,
+        "days": 360,
+        "seconds": 117.89,
+        "samples": [
+          {
+            "day": 60,
+            "pop": 120,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 325,
+            "rng": 2249016064,
+            "food": 82.7545738,
+            "cash": 30.401687,
+            "firms": 6,
+            "techDiscoveries": 13
+          },
+          {
+            "day": 120,
+            "pop": 120,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 0,
+            "trades": 1146,
+            "rng": 3491321418,
+            "food": 86.7317644,
+            "cash": 29.0357068,
+            "firms": 10,
+            "techDiscoveries": 39
+          },
+          {
+            "day": 180,
+            "pop": 126,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 6,
+            "trades": 2150,
+            "rng": 791397955,
+            "food": 96.0437515,
+            "cash": 28.939226,
+            "firms": 11,
+            "techDiscoveries": 49
+          },
+          {
+            "day": 240,
+            "pop": 132,
+            "births": 0,
+            "deaths": 0,
+            "incoming": 12,
+            "trades": 2959,
+            "rng": 3962344547,
+            "food": 182.3318357,
+            "cash": 13.4702273,
+            "firms": 10,
+            "techDiscoveries": 62
+          },
+          {
+            "day": 300,
+            "pop": 141,
+            "births": 3,
+            "deaths": 0,
+            "incoming": 18,
+            "trades": 3968,
+            "rng": 1593172856,
+            "food": 223.047782,
+            "cash": 23.4487046,
+            "firms": 12,
+            "techDiscoveries": 73
+          },
+          {
+            "day": 360,
+            "pop": 154,
+            "births": 10,
+            "deaths": 0,
+            "incoming": 24,
+            "trades": 4862,
+            "rng": 1486920260,
+            "food": 50.7713599,
+            "cash": 11.7520977,
+            "firms": 15,
+            "techDiscoveries": 76
+          }
+        ],
+        "final": {
+          "day": 360,
+          "pop": 154,
+          "births": 10,
+          "deaths": 0,
+          "incoming": 24,
+          "trades": 4862,
+          "rng": 1486920260,
+          "food": 50.7713599,
+          "cash": 11.7520977,
+          "firms": 15,
+          "techDiscoveries": 76,
+          "saveBytes": 9281911,
+          "audit": null
+        }
+      }
+    ]
+  },
+  "sameSamples": [
+    true,
+    true,
+    true
+  ]
+}

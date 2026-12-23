@@ -1,0 +1,16 @@
+{
+  "title": "V17.0.0 · 微型文明 · 自主演化",
+  "day": 3,
+  "pop": 80,
+  "calendar": 360,
+  "grid": "function",
+  "industry": "object",
+  "city": "function",
+  "constitution": "function",
+  "farm": "object",
+  "profile": "G",
+  "frozenBundle": "744de7fcc8aedb97034d4cb2694befd864c03891e552e8653d744c7f5e6be520",
+  "stableUserPort": 49273,
+  "playerOriginalUntouched": true,
+  "smokeStorage": "disposable"
+}

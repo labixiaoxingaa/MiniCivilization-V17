@@ -1,0 +1,306 @@
+{
+  "seed": 2026,
+  "target": 600,
+  "initial": 80,
+  "arms": {
+    "open": {
+      "snaps": [
+        {
+          "day": 0,
+          "population": 80,
+          "births": 0,
+          "deaths": 0,
+          "immigrants": 0,
+          "natural": 0,
+          "locallyRegistered": 0,
+          "locallyAlive": 0,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 0,
+              "dependentMeals": 0,
+              "reserve": 0
+            },
+            "single": 14,
+            "ageMismatch": 14,
+            "separate": 0,
+            "interval": 0,
+            "limit": 0,
+            "beds": 9,
+            "needs": 0,
+            "ready": 0,
+            "waiting": 0,
+            "due": 0,
+            "overdue": 0
+          }
+        },
+        {
+          "day": 250,
+          "population": 89,
+          "births": 0,
+          "deaths": 0,
+          "immigrants": 9,
+          "natural": 0,
+          "locallyRegistered": 0,
+          "locallyAlive": 0,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 0,
+              "dependentMeals": 0,
+              "reserve": 0
+            },
+            "single": 1,
+            "ageMismatch": 17,
+            "separate": 1,
+            "interval": 0,
+            "limit": 0,
+            "beds": 0,
+            "needs": 0,
+            "ready": 6,
+            "waiting": 11,
+            "due": 0,
+            "overdue": 0
+          }
+        },
+        {
+          "day": 500,
+          "population": 115,
+          "births": 11,
+          "deaths": 0,
+          "immigrants": 24,
+          "natural": 11,
+          "locallyRegistered": 11,
+          "locallyAlive": 11,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 1,
+              "dependentMeals": 0,
+              "reserve": 2
+            },
+            "single": 1,
+            "ageMismatch": 18,
+            "separate": 0,
+            "interval": 10,
+            "limit": 0,
+            "beds": 0,
+            "needs": 3,
+            "ready": 4,
+            "waiting": 5,
+            "due": 0,
+            "overdue": 0
+          }
+        },
+        {
+          "day": 600,
+          "population": 124,
+          "births": 11,
+          "deaths": 0,
+          "immigrants": 33,
+          "natural": 11,
+          "locallyRegistered": 11,
+          "locallyAlive": 11,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 1,
+              "dependentMeals": 0,
+              "reserve": 0
+            },
+            "single": 1,
+            "ageMismatch": 19,
+            "separate": 1,
+            "interval": 9,
+            "limit": 0,
+            "beds": 0,
+            "needs": 1,
+            "ready": 3,
+            "waiting": 10,
+            "due": 0,
+            "overdue": 0
+          }
+        }
+      ],
+      "errors": []
+    },
+    "closed": {
+      "snaps": [
+        {
+          "day": 0,
+          "population": 80,
+          "births": 0,
+          "deaths": 0,
+          "immigrants": 0,
+          "natural": 0,
+          "locallyRegistered": 0,
+          "locallyAlive": 0,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 0,
+              "dependentMeals": 0,
+              "reserve": 0
+            },
+            "single": 14,
+            "ageMismatch": 14,
+            "separate": 0,
+            "interval": 0,
+            "limit": 0,
+            "beds": 9,
+            "needs": 0,
+            "ready": 0,
+            "waiting": 0,
+            "due": 0,
+            "overdue": 0
+          }
+        },
+        {
+          "day": 250,
+          "population": 80,
+          "births": 0,
+          "deaths": 0,
+          "immigrants": 0,
+          "natural": 0,
+          "locallyRegistered": 0,
+          "locallyAlive": 0,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 0,
+              "dependentMeals": 0,
+              "reserve": 1
+            },
+            "single": 1,
+            "ageMismatch": 17,
+            "separate": 0,
+            "interval": 0,
+            "limit": 0,
+            "beds": 0,
+            "needs": 1,
+            "ready": 3,
+            "waiting": 11,
+            "due": 0,
+            "overdue": 0
+          }
+        },
+        {
+          "day": 500,
+          "population": 91,
+          "births": 11,
+          "deaths": 0,
+          "immigrants": 0,
+          "natural": 11,
+          "locallyRegistered": 11,
+          "locallyAlive": 11,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 0,
+              "dependentMeals": 0,
+              "reserve": 0
+            },
+            "single": 1,
+            "ageMismatch": 18,
+            "separate": 0,
+            "interval": 10,
+            "limit": 0,
+            "beds": 0,
+            "needs": 0,
+            "ready": 1,
+            "waiting": 3,
+            "due": 0,
+            "overdue": 0
+          }
+        },
+        {
+          "day": 600,
+          "population": 92,
+          "births": 12,
+          "deaths": 0,
+          "immigrants": 0,
+          "natural": 12,
+          "locallyRegistered": 12,
+          "locallyAlive": 12,
+          "locallyWorkingAge": 0,
+          "locallyParentAge": 0,
+          "everLocalParents": 0,
+          "first": null,
+          "family": {
+            "needReasons": {
+              "nutrition": 0,
+              "health": 0,
+              "travel": 0,
+              "duty": 0,
+              "pantryAccess": 0,
+              "dependentMeals": 0,
+              "reserve": 0
+            },
+            "single": 1,
+            "ageMismatch": 18,
+            "separate": 0,
+            "interval": 10,
+            "limit": 0,
+            "beds": 0,
+            "needs": 0,
+            "ready": 0,
+            "waiting": 4,
+            "due": 0,
+            "overdue": 0
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "sourceSHA256": "8b0eacc5bc3dcce7b6ba3860a2fe62e1d6c91473bb67c7da8cc91e7105ef7c8e"
+}

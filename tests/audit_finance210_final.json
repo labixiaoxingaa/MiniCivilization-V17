@@ -1,0 +1,444 @@
+{
+  "title": "MiniCivilization V17 经济财政实证",
+  "measuredAt": "2026-12-22 +08:00",
+  "overview": "原版财政流量和购粮门诊断、被否决的水费政策、正式版记账与补单。各段为不同代码快照，不得跨表直接比较。",
+  "original2300": {
+    "source": "在项目运行时临时添加观测探针，真实页面、自主规则、seed=2026、初始80、地图96、2300天。阶段归因按首次失败；routeOrPrice合并路线与到岸报价。",
+    "day": 2300,
+    "auditUtil": {
+      "well": {
+        "shifts": 1535,
+        "wages": 1688.49999999996,
+        "below": 1357,
+        "zero": 0,
+        "zeroBelow": 0,
+        "served": 15724.450000000023,
+        "preurban": 111,
+        "wood": 0
+      },
+      "waste": {
+        "shifts": 51,
+        "wages": 56.100000000000044,
+        "below": 51,
+        "zero": 0,
+        "zeroBelow": 0,
+        "served": 510,
+        "preurban": 0,
+        "wood": 0
+      },
+      "sewage": {
+        "shifts": 5,
+        "wages": 5.5,
+        "below": 5,
+        "zero": 0,
+        "zeroBelow": 0,
+        "served": 70,
+        "preurban": 0,
+        "wood": 0
+      }
+    },
+    "procurement": {
+      "cashAtFloor": 2640,
+      "noEligibleVendor": 144,
+      "cashBelowOne": 1481,
+      "offered": 337,
+      "routeOrPrice": 204,
+      "inTransit": 2582,
+      "noNeed": 1803
+    },
+    "people": 340,
+    "bank": [
+      1.76530881077898,
+      3.7505517031731657,
+      3.591874846790571,
+      3.5556
+    ],
+    "pageErrors": []
+  },
+  "oldInTransitShadow600": {
+    "note": "新询价函数只在旧版因在途拒绝时计算影子报价，不成交；一条轨迹发生分支后不能把累计报价当因果收益。",
+    "seed": 2026,
+    "day": 600,
+    "inTransitDenied": 306,
+    "actionable": 23,
+    "shadowQuantity": 30
+  },
+  "waterExperiment": {
+    "status": "否决，默认收费恢复原资格/金额。实验文件与结果在 _backup-before-causal-audit-20261222/rejected-water210/；tests/audit_water_fiscal210_report.json 仅记录曾经的实验。",
+    "oldVsRestoredSeed2026D120": {
+      "people": [
+        80,
+        80
+      ],
+      "water": [
+        984.4,
+        984.4
+      ],
+      "fees": [
+        25.9,
+        25.9
+      ],
+      "wages": [
+        121,
+        121
+      ],
+      "belowOrdinaryReserveTownDays": [
+        191,
+        191
+      ],
+      "townDays": 470,
+      "cashOld": [
+        4.44,
+        1.68,
+        1,
+        0.27
+      ],
+      "cashRestored": [
+        4.44,
+        1.68,
+        1,
+        0.27
+      ],
+      "nominal": 31.8,
+      "notCollected": 5.9
+    },
+    "fixtureRestored": {
+      "homes": 7,
+      "nominal": 4.2,
+      "paid": 0.6,
+      "notCollected": 3.6,
+      "unclassifiedCash": 0
+    }
+  },
+  "grainAcceptance": {
+    "scenario": "两种子各600天；读取入口/JavaScript到同一进程快照，A/B只替换publicGrainOffer；无玩家存档，无外部模型；每个种子是独立轨迹。",
+    "files": [
+      "valleyLife.js:publicGrainOffer",
+      "tests/accept_grain_pipeline210.py"
+    ],
+    "interpretation": "accepted 是下单，receipts 是运输签收入仓，publicGrainDirect 是真正同址交割，后三者不等；不能用下单数代替粮食产量或救灾效果。",
+    "fixture": {
+      "target": 25,
+      "partialInTransit": 23.4,
+      "bought": 1,
+      "price": 1.86,
+      "oldShipmentReceived": 0,
+      "nominalDemandNotCredited": true
+    },
+    "runs": [
+      {
+        "seed": 2026,
+        "variant": "old",
+        "day": 100,
+        "pop": 80,
+        "births": 0,
+        "deaths": 0,
+        "migration": 0,
+        "q": {
+          "requests": 391,
+          "accepted": 74,
+          "acceptedWithInTransit": 0,
+          "cost": 329.23,
+          "receipts": 149,
+          "publicGrainDirect": 29,
+          "below": 163,
+          "townDays": 390,
+          "treasurySum": 1573.864
+        },
+        "cash": [
+          9.49,
+          12.96,
+          5.15,
+          0.85
+        ]
+      },
+      {
+        "seed": 2026,
+        "variant": "old",
+        "day": 360,
+        "pop": 109,
+        "births": 8,
+        "deaths": 0,
+        "migration": 21,
+        "q": {
+          "requests": 1431,
+          "accepted": 155,
+          "acceptedWithInTransit": 0,
+          "cost": 596.24,
+          "receipts": 240,
+          "publicGrainDirect": 60,
+          "below": 756,
+          "townDays": 1430,
+          "treasurySum": 5339.839
+        },
+        "cash": [
+          2.76,
+          0.88,
+          10.37,
+          1.03
+        ]
+      },
+      {
+        "seed": 2026,
+        "variant": "old",
+        "day": 600,
+        "pop": 135,
+        "births": 16,
+        "deaths": 0,
+        "migration": 39,
+        "q": {
+          "requests": 2391,
+          "accepted": 202,
+          "acceptedWithInTransit": 0,
+          "cost": 722.295,
+          "receipts": 304,
+          "publicGrainDirect": 60,
+          "below": 1363,
+          "townDays": 2390,
+          "treasurySum": 8099.376
+        },
+        "cash": [
+          0.39,
+          2,
+          6.99,
+          0.39
+        ]
+      },
+      {
+        "seed": 2026,
+        "variant": "pipeline",
+        "day": 100,
+        "pop": 80,
+        "births": 0,
+        "deaths": 0,
+        "migration": 0,
+        "q": {
+          "requests": 391,
+          "accepted": 81,
+          "acceptedWithInTransit": 10,
+          "cost": 284.45,
+          "receipts": 136,
+          "publicGrainDirect": 23,
+          "below": 181,
+          "townDays": 390,
+          "treasurySum": 1632.344
+        },
+        "cash": [
+          7.29,
+          4.37,
+          3.59,
+          1.18
+        ]
+      },
+      {
+        "seed": 2026,
+        "variant": "pipeline",
+        "day": 360,
+        "pop": 102,
+        "births": 7,
+        "deaths": 0,
+        "migration": 15,
+        "q": {
+          "requests": 1431,
+          "accepted": 155,
+          "acceptedWithInTransit": 20,
+          "cost": 489.03,
+          "receipts": 206,
+          "publicGrainDirect": 46,
+          "below": 748,
+          "townDays": 1430,
+          "treasurySum": 5125.482
+        },
+        "cash": [
+          0.43,
+          6.69,
+          0.9,
+          2.45
+        ]
+      },
+      {
+        "seed": 2026,
+        "variant": "pipeline",
+        "day": 600,
+        "pop": 124,
+        "births": 11,
+        "deaths": 0,
+        "migration": 33,
+        "q": {
+          "requests": 2391,
+          "accepted": 256,
+          "acceptedWithInTransit": 32,
+          "cost": 747.51,
+          "receipts": 340,
+          "publicGrainDirect": 46,
+          "below": 1406,
+          "townDays": 2390,
+          "treasurySum": 7862.852
+        },
+        "cash": [
+          1.93,
+          6.02,
+          0.8,
+          1.29
+        ]
+      },
+      {
+        "seed": 2027,
+        "variant": "old",
+        "day": 100,
+        "pop": 80,
+        "births": 0,
+        "deaths": 0,
+        "migration": 0,
+        "q": {
+          "requests": 391,
+          "accepted": 73,
+          "acceptedWithInTransit": 0,
+          "cost": 230.19,
+          "receipts": 116,
+          "publicGrainDirect": 0,
+          "below": 195,
+          "townDays": 390,
+          "treasurySum": 1271.333
+        },
+        "cash": [
+          8.53,
+          10.4,
+          5.86,
+          3.43
+        ]
+      },
+      {
+        "seed": 2027,
+        "variant": "old",
+        "day": 360,
+        "pop": 100,
+        "births": 5,
+        "deaths": 0,
+        "migration": 15,
+        "q": {
+          "requests": 1431,
+          "accepted": 184,
+          "acceptedWithInTransit": 0,
+          "cost": 658.11,
+          "receipts": 287,
+          "publicGrainDirect": 0,
+          "below": 591,
+          "townDays": 1430,
+          "treasurySum": 6444.749
+        },
+        "cash": [
+          0.73,
+          2.08,
+          0.82,
+          5.34
+        ]
+      },
+      {
+        "seed": 2027,
+        "variant": "old",
+        "day": 600,
+        "pop": 133,
+        "births": 11,
+        "deaths": 0,
+        "migration": 42,
+        "q": {
+          "requests": 2391,
+          "accepted": 261,
+          "acceptedWithInTransit": 0,
+          "cost": 926.455,
+          "receipts": 428,
+          "publicGrainDirect": 0,
+          "below": 1323,
+          "townDays": 2390,
+          "treasurySum": 10551.017
+        },
+        "cash": [
+          2.12,
+          3.59,
+          11.43,
+          2.7
+        ]
+      },
+      {
+        "seed": 2027,
+        "variant": "pipeline",
+        "day": 100,
+        "pop": 80,
+        "births": 0,
+        "deaths": 0,
+        "migration": 0,
+        "q": {
+          "requests": 391,
+          "accepted": 87,
+          "acceptedWithInTransit": 37,
+          "cost": 232.695,
+          "receipts": 130,
+          "publicGrainDirect": 0,
+          "below": 200,
+          "townDays": 390,
+          "treasurySum": 1292.239
+        },
+        "cash": [
+          5.36,
+          5.46,
+          1.88,
+          2.63
+        ]
+      },
+      {
+        "seed": 2027,
+        "variant": "pipeline",
+        "day": 360,
+        "pop": 101,
+        "births": 3,
+        "deaths": 0,
+        "migration": 18,
+        "q": {
+          "requests": 1431,
+          "accepted": 202,
+          "acceptedWithInTransit": 50,
+          "cost": 596.54,
+          "receipts": 290,
+          "publicGrainDirect": 0,
+          "below": 753,
+          "townDays": 1430,
+          "treasurySum": 6526.332
+        },
+        "cash": [
+          2.46,
+          4.45,
+          1.61,
+          4.28
+        ]
+      },
+      {
+        "seed": 2027,
+        "variant": "pipeline",
+        "day": 600,
+        "pop": 139,
+        "births": 14,
+        "deaths": 0,
+        "migration": 45,
+        "q": {
+          "requests": 2391,
+          "accepted": 280,
+          "acceptedWithInTransit": 66,
+          "cost": 784.49,
+          "receipts": 384,
+          "publicGrainDirect": 0,
+          "below": 1530,
+          "townDays": 2390,
+          "treasurySum": 10449.043
+        },
+        "cash": [
+          4.54,
+          2.91,
+          0.66,
+          2.48
+        ]
+      }
+    ],
+    "status": "两对真实入口长跑各退出0，无页面错误。守恒/防重/真正在途的边界通过。实际签收量和人口变化分化，两组低储备镇日均增加，不宣称财政自我维持或普遍人口繁荣。"
+  }
+}

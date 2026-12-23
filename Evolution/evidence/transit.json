@@ -1,0 +1,26 @@
+{
+  "naturalOrder": {
+    "day": 15,
+    "id": "l1",
+    "ref": "G1",
+    "n": 1,
+    "town": 1
+  },
+  "pythonCheck": {
+    "day": 15,
+    "retained": 3,
+    "total": 3,
+    "escrow": 0,
+    "inTransit": {},
+    "grainInTransit": 1,
+    "reportedIssues": 0
+  },
+  "saveAndReplay": {
+    "day": 16,
+    "before": 7.164691591389795,
+    "after": 7.164691591389795,
+    "received": 1,
+    "ledgerErrors": 0,
+    "duplicateIgnored": true
+  }
+}

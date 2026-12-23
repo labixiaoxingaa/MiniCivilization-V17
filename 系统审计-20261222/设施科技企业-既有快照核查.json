@@ -1,0 +1,150 @@
+[
+  {
+    "input": "C_2026_after.json",
+    "day": 600,
+    "snapshot_sha256": "d4c7a6fd872d54cd52234d79dcd3c6291ecf021f7e3bbe4dde395c43928aaf20",
+    "tech_count": 93,
+    "towns": 4,
+    "buildings": {
+      "farm": 17,
+      "workshop": 3,
+      "academy": 5,
+      "clinic": 0,
+      "school": 0
+    },
+    "tech_rail_towns": 1,
+    "workshops_with_machinery_and_power": 3,
+    "industrial": {
+      "shifts": 56,
+      "steel": 9,
+      "wire": 0,
+      "industrialValue": 18,
+      "rides17": 2
+    },
+    "simple_implement_work": 34,
+    "simple_extra_grain": 366,
+    "power_rigs": 0,
+    "power_rig_extra_grain": 0,
+    "power_delivered": 68.889744,
+    "utility_wages": 637.4000000000069,
+    "firms_by_sector": {
+      "food": 7,
+      "wood": 3,
+      "tools": 3
+    },
+    "last_profit_by_sector": {
+      "food": 13.650420246502739,
+      "wood": -0.05966044425329134,
+      "tools": 0
+    },
+    "agricultural_tools_jobs": [],
+    "lessons": 1244,
+    "patients": 0
+  },
+  {
+    "input": "C_2027_after.json",
+    "day": 627,
+    "snapshot_sha256": "ab80bfa3bbbd14b67c18a5e6d464ea2811f8c51daea2153e016a6be14fafce89",
+    "tech_count": 108,
+    "towns": 4,
+    "buildings": {
+      "farm": 20,
+      "workshop": 4,
+      "academy": 5,
+      "clinic": 1,
+      "school": 1
+    },
+    "tech_rail_towns": 3,
+    "workshops_with_machinery_and_power": 4,
+    "industrial": {
+      "shifts": 125,
+      "steel": 21,
+      "wire": 9,
+      "industrialValue": 60,
+      "rides17": 1
+    },
+    "simple_implement_work": 44,
+    "simple_extra_grain": 301,
+    "power_rigs": 0,
+    "power_rig_extra_grain": 0,
+    "power_delivered": 134.75,
+    "utility_wages": 733.2000000000087,
+    "firms_by_sector": {
+      "food": 5,
+      "wood": 4,
+      "tools": 3
+    },
+    "last_profit_by_sector": {
+      "food": -0.8610605670863016,
+      "wood": 1.46,
+      "tools": -0.05936636589867564
+    },
+    "agricultural_tools_jobs": [
+      {
+        "key": "tools",
+        "use": "农具",
+        "starts": 1,
+        "shifts": 2,
+        "output": 2,
+        "wages": 5.150593445378151,
+        "name": "农具供货 · 制器工",
+        "active": 0
+      }
+    ],
+    "lessons": 2294,
+    "patients": 0
+  },
+  {
+    "input": "B_2027_after.json",
+    "day": 2300,
+    "snapshot_sha256": "dd38ec330ea103f881e58c3b9af6da05096f44cdc8f4ef1b5d7986745546cdde",
+    "tech_count": 206,
+    "towns": 5,
+    "buildings": {
+      "farm": 46,
+      "workshop": 6,
+      "academy": 7,
+      "clinic": 0,
+      "school": 4
+    },
+    "tech_rail_towns": 5,
+    "workshops_with_machinery_and_power": 6,
+    "industrial": {
+      "shifts": 580,
+      "steel": 102,
+      "wire": 54,
+      "industrialValue": 392,
+      "rides17": 13
+    },
+    "simple_implement_work": 299,
+    "simple_extra_grain": 2414,
+    "power_rigs": 0,
+    "power_rig_extra_grain": 0,
+    "power_delivered": 5650.014061304405,
+    "utility_wages": 6020.8000000004,
+    "firms_by_sector": {
+      "food": 5,
+      "wood": 2,
+      "tools": 5
+    },
+    "last_profit_by_sector": {
+      "food": 25.931599934158097,
+      "wood": 0,
+      "tools": -0.0529845221468562
+    },
+    "agricultural_tools_jobs": [
+      {
+        "key": "tools",
+        "use": "农具",
+        "starts": 4,
+        "shifts": 5,
+        "output": 5,
+        "wages": 15.155265964316069,
+        "name": "农具供货 · 制器工",
+        "active": 0
+      }
+    ],
+    "lessons": 29457,
+    "patients": 0
+  }
+]

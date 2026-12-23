@@ -1,0 +1,15 @@
+.tabs12{display:flex;gap:6px;flex-wrap:wrap}
+#lifePanel .tabs12 .selected12{background:#a8debc;color:#102d2c;border-color:#d9f3d2}
+.choice12{padding:9px 0;border-bottom:1px solid #355558}
+.choice12 small{display:block;margin-top:4px}
+.woodFlow12{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.woodFlow12 div{padding:13px 8px;background:#183b3c;text-align:center;border:1px solid #426968;border-radius:10px}
+.woodFlow12 strong{display:block;color:#f0d19b;font-size:22px}
+.laneRow12{display:grid;grid-template-columns:158px 1fr 44px;align-items:center;gap:10px;margin:10px 0}
+.slots12{display:grid;grid-template-columns:repeat(32,1fr);height:16px;gap:1px}
+.slots12 i{background:#2d484b}.slots12 .used{background:#518f8a}.slots12 .start{background:#ffd082}
+body[data-observer=yes] :is([onclick^="v10AtlasZone("],[onclick^="v10AtlasRoadRule("],[onclick^="v10AtlasProject("],[onclick^="v9DeskProject("],[onclick^="setStudy("],[onclick^="requestBuilding("],[onclick^="setDirective("],[onclick^="selectBranch("]){display:none!important}
+@media(max-width:700px){.woodFlow12{grid-template-columns:repeat(3,1fr)}.laneRow12{grid-template-columns:1fr;gap:2px}.slots12{height:12px}}
+
+.life148-dashboard progress{width:min(450px,100%);height:10px;accent-color:#72b59e}
+.life148-dashboard h3{margin-top:1.1em}.life148-dashboard p{margin:.4em 0}.life148-dashboard small{display:block;max-width:70ch;line-height:1.5}.life148-dashboard svg{max-width:100%;height:auto}

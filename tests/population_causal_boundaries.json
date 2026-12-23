@@ -1,0 +1,11 @@
+{
+  "seed": 2026,
+  "target": 0,
+  "snaps": [],
+  "errors": [],
+  "boundary": {
+    "checks": 90,
+    "calendarBirthEligibility": 2880,
+    "earliestCompletedParenthood": 3150
+  }
+}

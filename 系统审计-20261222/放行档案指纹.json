@@ -1,0 +1,57 @@
+{
+  "civilClock169.js": {
+    "original": "d4dd17ca37d9fad52d15e907d1f2aae778d3e5684d0158559aedd3f5a1aec25d",
+    "C": "411d7492aa88046d041d3c17d9f9acff0555164989bf69e6c537af08737e19c2",
+    "safe": "edc0be16903b10d9a2478dcca3d367680d9b3ce7f20c5178ed67d33b5cf3f235"
+  },
+  "continuity28.js": {
+    "original": "7fca25b537aa2f1c5a691126259c47eb2caa114bd70aec724d68723322122451",
+    "C": "6da390d946d36cf52bf139d01a372d86e35f0039b35d72620a3c40a1eb54816b",
+    "safe": "6b64dba1594a9fa2bd9756a3f1e7f2b89a8768f9b179b3dd5035354636720110"
+  },
+  "educationExam166.js": {
+    "original": "450e33abd6e2a6649556af2fd13d77860426ee1146c8a1cfdc616f87a55df6a1",
+    "C": "2b6b7b8049dcfaf8fbaa5068c25646c5276812897b11f42bd6ec3fe618aece42",
+    "safe": "450e33abd6e2a6649556af2fd13d77860426ee1146c8a1cfdc616f87a55df6a1"
+  },
+  "educationProgress145.js": {
+    "original": "ec43ff573ba489ad4bfcd415a06c47488b7c467c13c948c32bade76acd1deb0c",
+    "C": "6e3f024ac1bb469d72ff8bc094e4acf77a4d69a1ec6b54ee2aaf87d85627a117",
+    "safe": "ec43ff573ba489ad4bfcd415a06c47488b7c467c13c948c32bade76acd1deb0c"
+  },
+  "fiscal161.js": {
+    "original": "c24aefa359576308dc0c5aa6773309cabedfcac8bfd3f7681010791a08d6ab62",
+    "C": "37d252ae221822a7d53e4fc1c52fac6cf2ae2d64426e2e6c0c4d977338855e84",
+    "safe": "37d252ae221822a7d53e4fc1c52fac6cf2ae2d64426e2e6c0c4d977338855e84"
+  },
+  "index.html": {
+    "original": "81daf0240c554f8756d3044696561d1aba9a6f8dc6312a99779e1c6faf5d41a1",
+    "C": "a6eaa0155aaa866b3ac3b4ce84d70a5d64b445716cfce9d81a92a625fd008fb1",
+    "safe": "81daf0240c554f8756d3044696561d1aba9a6f8dc6312a99779e1c6faf5d41a1"
+  },
+  "institutions.js": {
+    "original": "e3a14c9035b801a4236a0eb188bacac65bcc2c38eef9f1855f5cac8a7b3b01ec",
+    "C": "5f444c9438f3a40253dead7e2c4af83b0b013c0a299fe918efd77712b113e26f",
+    "safe": "e3a14c9035b801a4236a0eb188bacac65bcc2c38eef9f1855f5cac8a7b3b01ec"
+  },
+  "lineageWorld.js": {
+    "original": "0ce7b45ba1ceeb21bc168dd99246a1c49598b1c0e6a969ef656b3d56c5403fa6",
+    "C": "e01d7703793c88abe1470ac269d4ac6cd07223d0522257977c33ced4fc469694",
+    "safe": "84897f95be737e7a96efab3c8510fadb04d0333e9e5ab9a78d56460d4e97470e"
+  },
+  "origins11.js": {
+    "original": "d20a8a47c85f35e321ed6d6d76ee7df522049d84517c725ab0333b7ec539fdca",
+    "C": "c25dea52e125429c9eea032e957f23cdd284a134ddba5fe87a5aeeaeab7edf2b",
+    "safe": "d20a8a47c85f35e321ed6d6d76ee7df522049d84517c725ab0333b7ec539fdca"
+  },
+  "urbanUtilities10.js": {
+    "original": "16d27e2a3c263863b32adb9bdfbd38d554b4a72dc3411d233d49001f19c269cf",
+    "C": "5de6b0a146a61649284da1a5d9750550d06e47ef38e822c0eb8b840b9f23ccb4",
+    "safe": "5de6b0a146a61649284da1a5d9750550d06e47ef38e822c0eb8b840b9f23ccb4"
+  },
+  "valleyLife.js": {
+    "original": "52bd859db134da754986052d54105782e80701411588fb59e2ea779db22e8b4c",
+    "C": "c42136bb65a72f3f25a10d7d91778dd654f95a4661393e1f5a62099ba1b22aaa",
+    "safe": "52bd859db134da754986052d54105782e80701411588fb59e2ea779db22e8b4c"
+  }
+}

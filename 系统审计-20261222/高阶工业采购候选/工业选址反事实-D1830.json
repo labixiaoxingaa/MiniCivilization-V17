@@ -1,0 +1,68 @@
+{
+  "checkpoint": "系统审计-20261222\\高阶工业采购候选\\审计取样世界.json.gz",
+  "candidate_sha256": "e3a9b54e2a0c1dd939f2c0b92c55376ff983a3d8932f1f69494c575d4a37f71d",
+  "original_sha256": "23fe402c07c87928ad30646f9cbe65093e83febbf81b5777a45e3b718adedabc",
+  "world_sha256": "52ce998f1759626027ac20eaa1dc766d57f0e8c72aaf635d8dd05d2b22e36aae",
+  "note": "Read-only natural checkpoint, isolated physical counterfactual placement; no new funded construction and no real world time. No claim of generation or payroll.",
+  "script_manifest_sha256": "a851936ea84dfb26e6b7170838c89ee413b1ab85d8a57d19d79407497deb9bfa",
+  "baseline": {
+    "day": 1830,
+    "results": [
+      {
+        "town": 1,
+        "original": 109,
+        "primary": 42,
+        "stations": [
+          74
+        ],
+        "gens": [
+          55
+        ],
+        "sourceConnected": [
+          74
+        ],
+        "staffed": [],
+        "packable": 40,
+        "reachableSiteCandidates": 40,
+        "fromAnySourceConnectedStation": 0,
+        "fromStaffedSourceConnectedStation": 0,
+        "best": null
+      },
+      {
+        "town": 2,
+        "original": 225,
+        "primary": 40,
+        "stations": [
+          223
+        ],
+        "gens": [
+          142
+        ],
+        "sourceConnected": [
+          223
+        ],
+        "staffed": [
+          223
+        ],
+        "packable": 50,
+        "reachableSiteCandidates": 50,
+        "fromAnySourceConnectedStation": 22,
+        "fromStaffedSourceConnectedStation": 22,
+        "best": {
+          "x": 133,
+          "y": 52,
+          "type": "plant16_wafer",
+          "road": 15,
+          "station": 223,
+          "present": true,
+          "distance": 5.0990195135927845
+        },
+        "afterPhysicalPlacement": {
+          "oldRoute": null,
+          "newRoute": 15,
+          "stillSourceConnected": true
+        }
+      }
+    ]
+  }
+}

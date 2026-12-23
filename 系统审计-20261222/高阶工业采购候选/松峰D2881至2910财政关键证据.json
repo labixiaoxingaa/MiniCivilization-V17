@@ -1,0 +1,1728 @@
+{
+  "scope": "Actual D2881-2910 fiscal bridge (30 daily cash entries) and D2910 operating snapshot; company daily fields are not 30-day tax histories. No world replay.",
+  "world_sha256": "f5f09e1c801730789c9293b9a2fc57e2a8e339f6c4d67b99dad91eaa18e88077",
+  "town": "松峰国",
+  "opening": 8.362976939803247,
+  "closing": 3.4982331851655992,
+  "category": {
+    "personal": 19.276058076417925,
+    "corporate": 53.43469758598116,
+    "aid": 0,
+    "material": 0,
+    "wages": 0,
+    "other": -12.479999999999979
+  },
+  "flows": {
+    "应急代购": -11.86,
+    "市政值班": -37.40000000000002,
+    "企业采购农林机械": 6,
+    "官员津贴": -7.5600000000000005,
+    "养老与失业津贴": -0.7,
+    "客运班薪": -25.0,
+    "居民供水实收": 3.48,
+    "工程合资": 3.8670901142132497,
+    "治安罚金": 1.7958104687499992,
+    "公共客运票款": 0.7,
+    "演出摊位租金": 1.5,
+    "演出经营税": 0.0816
+  },
+  "taxReceived": 72.7107556623991,
+  "rows": [
+    {
+      "day": 2881,
+      "opening": 8.362976939803247,
+      "closing": 10.410247845618763,
+      "personal": 0.24047090581551467,
+      "corporate": 9.9768,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "应急代购": -6.22,
+        "市政值班": -1.1
+      },
+      "other": -0.8499999999999996,
+      "grainOpening": 397.69124045801374,
+      "grainClosing": 326.495668048473,
+      "grainFlows": {
+        "配电站到岗口粮": -0.7212472124809426,
+        "财政常规救济": -71.46371972503182
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2882,
+      "opening": 10.410247845618763,
+      "closing": 9.540547845618768,
+      "personal": 0.0115,
+      "corporate": 1.4688,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "企业采购农林机械": 2,
+        "市政值班": -2.2,
+        "官员津贴": -0.6,
+        "养老与失业津贴": -0.7
+      },
+      "other": -0.8499999999999948,
+      "grainOpening": 326.495668048473,
+      "grainClosing": 252.33228359864682,
+      "grainFlows": {
+        "财政常规救济": -75.09416565421351
+      },
+      "meteredWater210": {
+        "homes": 2,
+        "nominal": 1.14,
+        "paid": 0
+      }
+    },
+    {
+      "day": 2883,
+      "opening": 9.540547845618768,
+      "closing": 11.76764165148458,
+      "personal": 0.2882938058658122,
+      "corporate": 4.7387999999999995,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -2.2,
+        "官员津贴": -0.6
+      },
+      "other": -4.440892098500626e-16,
+      "grainOpening": 252.33228359864682,
+      "grainClosing": 183.11874419278115,
+      "grainFlows": {
+        "财政常规救济": -70.44654275100223
+      },
+      "meteredWater210": {
+        "homes": 2,
+        "nominal": 1.0899999999999999,
+        "paid": 0
+      }
+    },
+    {
+      "day": 2884,
+      "opening": 11.76764165148458,
+      "closing": 10.819664474818667,
+      "personal": 0.25537974003807495,
+      "corporate": 1.3466430832960092,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "官员津贴": -0.6
+      },
+      "other": -0.8499999999999961,
+      "grainOpening": 183.11874419278115,
+      "grainClosing": 137.49999999999906,
+      "grainFlows": {
+        "财政常规救济": -46.96500119680105
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2885,
+      "opening": 10.819664474818667,
+      "closing": 13.559813691367333,
+      "personal": 0.3588712702130791,
+      "corporate": 6.181277946335587,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -1.25,
+        "官员津贴": -0.6
+      },
+      "other": -0.8500000000000005,
+      "grainOpening": 137.49999999999906,
+      "grainClosing": 137.49999999999977,
+      "grainFlows": {
+        "财政常规救济": -1.2965277964440247
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2886,
+      "opening": 13.559813691367333,
+      "closing": 12.089388696074993,
+      "personal": 0.6695750047076525,
+      "corporate": 0.8099999999999999,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -1.25,
+        "官员津贴": -0.6
+      },
+      "other": 7.105427357601002e-15,
+      "grainOpening": 137.49999999999977,
+      "grainClosing": 137.4999999999998,
+      "grainFlows": {
+        "财政常规救济": -1.8525289678782713
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2887,
+      "opening": 12.089388696074993,
+      "closing": 11.638861597120748,
+      "personal": 0.7102729010457525,
+      "corporate": 0.2592,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -2.2,
+        "居民供水实收": 1.14,
+        "官员津贴": -0.36
+      },
+      "other": 2.9976021664879227e-15,
+      "grainOpening": 137.4999999999998,
+      "grainClosing": 137.4999999999998,
+      "grainFlows": {
+        "财政常规救济": -1.8550763614971402
+      },
+      "meteredWater210": {
+        "homes": 2,
+        "nominal": 1.14,
+        "paid": 1.14
+      }
+    },
+    {
+      "day": 2888,
+      "opening": 11.638861597120748,
+      "closing": 10.76953174114006,
+      "personal": 0.5976331311831882,
+      "corporate": 2.0930370128361226,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -1.25,
+        "官员津贴": -0.36
+      },
+      "other": -0.8499999999999988,
+      "grainOpening": 137.4999999999998,
+      "grainClosing": 137.4999999999998,
+      "grainFlows": {
+        "财政常规救济": -1.6927855665628329
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2889,
+      "opening": 10.76953174114006,
+      "closing": 10.645212972944023,
+      "personal": 0.677936703879626,
+      "corporate": 0.6177445279243351,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -2.2,
+        "居民供水实收": 1.14,
+        "官员津贴": -0.36
+      },
+      "other": 2.220446049250313e-15,
+      "grainOpening": 137.4999999999998,
+      "grainClosing": 137.4999999999998,
+      "grainFlows": {
+        "财政常规救济": -2.02749298493751
+      },
+      "meteredWater210": {
+        "homes": 2,
+        "nominal": 1.14,
+        "paid": 1.14
+      }
+    },
+    {
+      "day": 2890,
+      "opening": 10.645212972944023,
+      "closing": 10.163420418197152,
+      "personal": 0.11510109410005873,
+      "corporate": 2.253106351153072,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -2.2,
+        "客运班薪": -1.25,
+        "居民供水实收": 0.6,
+        "官员津贴": -0.6
+      },
+      "other": 0.5999999999999988,
+      "grainOpening": 137.4999999999998,
+      "grainClosing": 136.6999999999998,
+      "grainFlows": {
+        "财政常规救济": -1.7763042260384907,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {
+        "homes": 2,
+        "nominal": 1.04,
+        "paid": 0.6
+      }
+    },
+    {
+      "day": 2891,
+      "opening": 10.163420418197152,
+      "closing": 10.27003433539018,
+      "personal": 0.5019918877972727,
+      "corporate": 2.2846220293957558,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -2.2,
+        "官员津贴": -0.48
+      },
+      "other": 4.440892098500626e-16,
+      "grainOpening": 136.6999999999998,
+      "grainClosing": 138.0499999999998,
+      "grainFlows": {
+        "财政常规救济": -0.4731876414848841
+      },
+      "meteredWater210": {
+        "homes": 1,
+        "nominal": 0.5,
+        "paid": 0
+      }
+    },
+    {
+      "day": 2892,
+      "opening": 10.27003433539018,
+      "closing": 8.61297912790383,
+      "personal": 0.705288692956696,
+      "corporate": 1.5676560995569537,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "客运班薪": -1.25,
+        "市政值班": -2.2,
+        "官员津贴": -0.48
+      },
+      "other": 8.881784197001252e-16,
+      "grainOpening": 138.0499999999998,
+      "grainClosing": 138.0499999999998,
+      "grainFlows": {
+        "配电站到岗口粮": -0.5106256812460561,
+        "财政常规救济": -0.8624440090000007
+      },
+      "meteredWater210": {
+        "homes": 1,
+        "nominal": 0.5,
+        "paid": 0
+      }
+    },
+    {
+      "day": 2893,
+      "opening": 8.61297912790383,
+      "closing": 6.299572738637645,
+      "personal": 0.45587359263058563,
+      "corporate": 0.1807200181032295,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -1.25,
+        "官员津贴": -0.6
+      },
+      "other": -8.881784197001252e-16,
+      "grainOpening": 138.0499999999998,
+      "grainClosing": 138.0499999999998,
+      "grainFlows": {
+        "财政常规救济": -1.7147130041103082
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2894,
+      "opening": 6.299572738637645,
+      "closing": 7.13290988578675,
+      "personal": 0.580471231573884,
+      "corporate": 1.952865915575221,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "官员津贴": -0.6
+      },
+      "other": 8.881784197001252e-16,
+      "grainOpening": 138.0499999999998,
+      "grainClosing": 138.0499999999998,
+      "grainFlows": {
+        "财政常规救济": -2.5542778361765386
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2895,
+      "opening": 7.13290988578675,
+      "closing": 4.161994834455822,
+      "personal": 0.3507948344558222,
+      "corporate": 3.1211999999999995,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "工程合资": 3.8670901142132497,
+        "市政值班": -1.1,
+        "治安罚金": 1.04,
+        "客运班薪": -1.25
+      },
+      "other": -9,
+      "grainOpening": 138.0499999999998,
+      "grainClosing": 138.0499999999998,
+      "grainFlows": {
+        "财政常规救济": -2.7015431338141696
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2896,
+      "opening": 4.161994834455822,
+      "closing": 3.487374909968193,
+      "personal": 0.3476361923362454,
+      "corporate": 2.577743883176126,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "客运班薪": -2.5,
+        "市政值班": -1.1
+      },
+      "other": 4.440892098500626e-16,
+      "grainOpening": 138.0499999999998,
+      "grainClosing": 138.59999999999982,
+      "grainFlows": {
+        "财政常规救济": -1.589469403493382
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2897,
+      "opening": 3.487374909968193,
+      "closing": 3.482850747217504,
+      "personal": 0.8470758372493112,
+      "corporate": 0.6084,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "官员津贴": -0.36
+      },
+      "other": -6.661338147750939e-16,
+      "grainOpening": 138.59999999999982,
+      "grainClosing": 137.7999999999998,
+      "grainFlows": {
+        "财政常规救济": -2.159544175917091,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2898,
+      "opening": 3.482850747217504,
+      "closing": 2.671187783819667,
+      "personal": 0.5411370366021636,
+      "corporate": 0.9972,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -1.25
+      },
+      "other": -2.220446049250313e-16,
+      "grainOpening": 137.7999999999998,
+      "grainClosing": 137.7999999999998,
+      "grainFlows": {
+        "财政常规救济": -1.1406452507617644,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2899,
+      "opening": 2.671187783819667,
+      "closing": 3.086081669434631,
+      "personal": 0.6004938856149639,
+      "corporate": 1.8144,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "客运班薪": -1.25,
+        "市政值班": -1.1,
+        "公共客运票款": 0.35
+      },
+      "other": 0,
+      "grainOpening": 137.7999999999998,
+      "grainClosing": 138.59999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 4,
+        "财政常规救济": -5.396801839373097
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2900,
+      "opening": 3.086081669434631,
+      "closing": 3.9496430870500303,
+      "personal": 0.7123670743775985,
+      "corporate": 0.8611943432378019,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "企业采购农林机械": 2,
+        "客运班薪": -1.25,
+        "市政值班": -1.1,
+        "官员津贴": -0.36
+      },
+      "other": -7.771561172376096e-16,
+      "grainOpening": 138.59999999999982,
+      "grainClosing": 138.59999999999982,
+      "grainFlows": {
+        "配电站到岗口粮": -0.2286372080000001,
+        "财政常规救济": -2.2630314299474605
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2901,
+      "opening": 3.9496430870500303,
+      "closing": 1.4305192354428449,
+      "personal": 0.9668761483928147,
+      "corporate": 0.11400000000000013,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -2.5
+      },
+      "other": 0,
+      "grainOpening": 138.59999999999982,
+      "grainClosing": 137.7999999999998,
+      "grainFlows": {
+        "其他物流粮食实际收货": 6,
+        "财政常规救济": -8.302423125508511,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2902,
+      "opening": 1.4305192354428449,
+      "closing": 4.540245501548155,
+      "personal": 0.5425262661053095,
+      "corporate": 2.3172,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "客运班薪": -1.25,
+        "演出摊位租金": 1.5
+      },
+      "other": 0,
+      "grainOpening": 137.7999999999998,
+      "grainClosing": 137.7999999999998,
+      "grainFlows": {
+        "其他物流粮食实际收货": 6,
+        "财政常规救济": -7.309328146974849,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2903,
+      "opening": 4.540245501548155,
+      "closing": 1.8625881103560251,
+      "personal": 0.8955426088078701,
+      "corporate": 0.22680000000000028,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "应急代购": -3.8
+      },
+      "other": 0,
+      "grainOpening": 137.7999999999998,
+      "grainClosing": 138.59999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 4,
+        "财政常规救济": -5.722103633510187
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2904,
+      "opening": 1.8625881103560251,
+      "closing": 2.339669209902488,
+      "personal": 0.8701226612603313,
+      "corporate": 0.8161584382861312,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "客运班薪": -1.25,
+        "演出经营税": 0.0408
+      },
+      "other": 4.440892098500626e-16,
+      "grainOpening": 138.59999999999982,
+      "grainClosing": 137.7999999999998,
+      "grainFlows": {
+        "财政常规救济": -2.852675906589269,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2905,
+      "opening": 2.339669209902488,
+      "closing": 2.265632268933874,
+      "personal": 0.8835630590313861,
+      "corporate": 0.6924000000000001,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "应急代购": -1.84,
+        "治安罚金": 0.18999999999999995
+      },
+      "other": -2.220446049250313e-16,
+      "grainOpening": 137.7999999999998,
+      "grainClosing": 138.84999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 6,
+        "财政常规救济": -7.368308800068405
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2906,
+      "opening": 2.265632268933874,
+      "closing": 3.306639190003021,
+      "personal": 1.2546069210691468,
+      "corporate": 0.7163999999999999,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1
+      },
+      "other": 0.17000000000000037,
+      "grainOpening": 138.84999999999982,
+      "grainClosing": 138.84999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 14,
+        "财政常规救济": -16.51959861503977
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2907,
+      "opening": 3.306639190003021,
+      "closing": 2.3862249928587733,
+      "personal": 1.2800494894538266,
+      "corporate": 0.29953631340192577,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -2.2,
+        "居民供水实收": 0.6,
+        "客运班薪": -1.25,
+        "公共客运票款": 0.35
+      },
+      "other": 0,
+      "grainOpening": 138.84999999999982,
+      "grainClosing": 138.84999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 16,
+        "财政常规救济": -18.437836689716704
+      },
+      "meteredWater210": {
+        "homes": 2,
+        "nominal": 1.14,
+        "paid": 0.6
+      }
+    },
+    {
+      "day": 2908,
+      "opening": 2.3862249928587733,
+      "closing": 1.6618589117790905,
+      "personal": 1.059823450170318,
+      "corporate": 0,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1,
+        "客运班薪": -1.25,
+        "治安罚金": 0.5658104687499992
+      },
+      "other": 0,
+      "grainOpening": 138.84999999999982,
+      "grainClosing": 138.84999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 6,
+        "财政常规救济": -8.36809873893148
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2909,
+      "opening": 1.6618589117790905,
+      "closing": 2.529572180242371,
+      "personal": 1.1445132684632802,
+      "corporate": 0.8232000000000004,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "市政值班": -1.1
+      },
+      "other": 2.220446049250313e-16,
+      "grainOpening": 138.84999999999982,
+      "grainClosing": 138.84999999999982,
+      "grainFlows": {
+        "其他物流粮食实际收货": 14,
+        "财政常规救济": -15.937115337756154
+      },
+      "meteredWater210": {}
+    },
+    {
+      "day": 2910,
+      "opening": 2.529572180242371,
+      "closing": 3.4982331851655992,
+      "personal": 0.8102693812203392,
+      "corporate": 1.7175916237028888,
+      "aid": 0,
+      "material": 0,
+      "wages": 0,
+      "flows": {
+        "企业采购农林机械": 2,
+        "客运班薪": -2.5,
+        "市政值班": -1.1,
+        "演出经营税": 0.0408
+      },
+      "other": 4.440892098500626e-16,
+      "grainOpening": 138.84999999999982,
+      "grainClosing": 138.0499999999998,
+      "grainFlows": {
+        "其他物流粮食实际收货": 8,
+        "财政常规救济": -9.877632511809821,
+        "饥饿应急发粮": -0.8
+      },
+      "meteredWater210": {}
+    }
+  ],
+  "firmsAtEnd": [
+    {
+      "id": 91,
+      "tribe": 2,
+      "sector": "food",
+      "name": "松峰国粮社",
+      "money": 396.7201202971203,
+      "stock": 205.42022039604205,
+      "inputs": 0,
+      "wage": 3.67,
+      "sales": 12.700000000000001,
+      "cost": 8.906736469142594,
+      "output": 19.762279377410046,
+      "profit": 3.7932635308574074,
+      "shifts": 2,
+      "posts": 30,
+      "salesAvg": 16.73052109454539,
+      "cashTrend11": 0.08332760297261582,
+      "loss11": 35.79164158553588,
+      "distress11": true,
+      "powerDelivered10": 0,
+      "gridInvestment163": 557.2999999999998
+    },
+    {
+      "id": 337,
+      "tribe": 2,
+      "sector": "food",
+      "name": "松峰国粮社",
+      "money": 349.62230583364874,
+      "stock": 197.47220133274928,
+      "inputs": 0,
+      "wage": 2.42,
+      "sales": 17.36,
+      "cost": 6.84,
+      "output": 0,
+      "profit": 10.52,
+      "shifts": 2,
+      "posts": 18,
+      "salesAvg": 10.271142915643674,
+      "cashTrend11": 2.531628399895386,
+      "loss11": 3.0672204387113755,
+      "distress11": false,
+      "powerDelivered10": 0.75,
+      "gridInvestment163": 30.999999999999993
+    },
+    {
+      "id": 602,
+      "tribe": 2,
+      "sector": "wood",
+      "name": "松峰国林业社",
+      "money": 40.662426433330694,
+      "stock": 0.7518016657502073,
+      "inputs": 0,
+      "wage": 2.32,
+      "sales": 0,
+      "cost": 0,
+      "output": 0,
+      "profit": 0,
+      "shifts": 0,
+      "posts": 17,
+      "salesAvg": 0.059498955111134316,
+      "cashTrend11": 0.11534853553565773,
+      "loss11": 0,
+      "distress11": false,
+      "powerDelivered10": 0
+    },
+    {
+      "id": 639,
+      "tribe": 2,
+      "sector": "tools",
+      "name": "松峰国器械厂",
+      "money": 5.43,
+      "stock": 0,
+      "inputs": 0,
+      "wage": 2.79,
+      "sales": 0,
+      "cost": 0,
+      "output": 0,
+      "profit": 0,
+      "shifts": 0,
+      "posts": 1,
+      "salesAvg": 0,
+      "cashTrend11": 0,
+      "loss11": 0,
+      "distress11": false,
+      "powerDelivered10": 0
+    }
+  ],
+  "localTransitAtEnd": [
+    {
+      "id": "pt1",
+      "town": 2,
+      "mode": "coach",
+      "rate": 8,
+      "capacity": 4,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 11631,
+      "target": 10668,
+      "from": "松峰部落 pt1线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 35,
+      "status": "低需求停班，等待复核",
+      "trips": 4,
+      "boarded": 2,
+      "completed": 1,
+      "wages": 8,
+      "fares": 0.4,
+      "wood": 1,
+      "maintenance": 3,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11631,
+      "review143": {
+        "day": 2909,
+        "covered": 7,
+        "willing": 0,
+        "unaffordable": 2,
+        "notFaster": 3,
+        "needsFood": 2,
+        "drivers": 8,
+        "budget": true
+      },
+      "standby17": {
+        "id": 41,
+        "day": 2601
+      },
+      "congested": false,
+      "approach17": 1876,
+      "assignedDriver141": 74,
+      "lastDuty141": 2211,
+      "clock12": {
+        "day": 2211,
+        "n": 0,
+        "end": 31,
+        "delay": 0,
+        "lane": "road:11630>11631"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11630,
+      "lastBoard143": 2209,
+      "lastMove143": 2211,
+      "relief143": {
+        "person": 385,
+        "day": 2209,
+        "for": null
+      },
+      "priorPrimary143": {
+        "person": 74,
+        "since": 2211,
+        "until": 2270,
+        "missed": 0,
+        "lastDuty": 2211
+      },
+      "dormant143": true
+    },
+    {
+      "id": "pt4",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 9,
+      "at": 11438,
+      "target": 11631,
+      "from": "松峰部落 pt4线",
+      "to": "东西往返",
+      "driver": 327,
+      "dutyDay": 2910,
+      "depart": 173,
+      "status": "前车排队",
+      "trips": 91,
+      "boarded": 19,
+      "completed": 9,
+      "wages": 281.25,
+      "fares": 6.649999999999998,
+      "wood": 44,
+      "maintenance": 5,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11438,
+      "review143": {
+        "day": 2909,
+        "covered": 6,
+        "willing": 1,
+        "unaffordable": 3,
+        "notFaster": 0,
+        "needsFood": 2,
+        "drivers": 8,
+        "budget": true
+      },
+      "standby17": {
+        "id": 174,
+        "day": 2897
+      },
+      "assignedDriver141": 327,
+      "lastDuty141": 2910,
+      "relief143": {
+        "person": 327,
+        "day": 2910,
+        "for": 65
+      },
+      "clock12": {
+        "day": 2900,
+        "n": 0,
+        "end": 4,
+        "delay": 0,
+        "lane": "road:11246>11438"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11246,
+      "congested": true,
+      "v10WaitReason": "前车排队",
+      "trafficWaitDays": 49,
+      "lastBoard143": 2899,
+      "lastMove143": 2900,
+      "approach17": 2895,
+      "priorPrimary143": {
+        "person": 101,
+        "since": 2707,
+        "until": 2766,
+        "missed": 3,
+        "lastDuty": 2707,
+        "check": 2759
+      },
+      "primary143": {
+        "person": 65,
+        "since": 2885,
+        "until": 2944,
+        "missed": 3,
+        "lastDuty": 2885,
+        "check": 2910
+      },
+      "trafficQueue": {
+        "id": "f:pt4",
+        "key": "passenger:11438>11630",
+        "since": 2900,
+        "serial": 666
+      },
+      "crew17": {
+        "id": 327,
+        "day": 2910
+      }
+    },
+    {
+      "id": "pt9",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 11631,
+      "target": 9725,
+      "from": "松峰国 pt9线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 725,
+      "status": "低需求停班，等待复核",
+      "trips": 210,
+      "boarded": 14,
+      "completed": 3,
+      "wages": 512.5,
+      "fares": 4.8999999999999995,
+      "wood": 81,
+      "maintenance": 5,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11631,
+      "review143": {
+        "day": 2909,
+        "covered": 3,
+        "willing": 0,
+        "unaffordable": 2,
+        "notFaster": 0,
+        "needsFood": 1,
+        "drivers": 8,
+        "budget": true
+      },
+      "standby17": {
+        "id": 164,
+        "day": 2811
+      },
+      "assignedDriver141": 119,
+      "lastDuty141": 2802,
+      "relief143": {
+        "person": 119,
+        "day": 2802,
+        "for": 178
+      },
+      "approach17": 2809,
+      "clock12": {
+        "day": 2802,
+        "n": 0,
+        "end": 8,
+        "delay": 0,
+        "lane": "road:11632>11631"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11632,
+      "congested": false,
+      "v10WaitReason": "车道占用",
+      "trafficWaitDays": 157,
+      "lastMove143": 2802,
+      "priorPrimary143": {
+        "person": 178,
+        "since": 2797,
+        "until": 2856,
+        "missed": 3,
+        "lastDuty": 2797,
+        "check": 2837
+      },
+      "lastBoard143": 2798,
+      "dormant143": true
+    },
+    {
+      "id": "pt10",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 11631,
+      "target": 12413,
+      "from": "松峰国 pt10线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 761,
+      "status": "待真实候车需求与值班驾驶员",
+      "trips": 147,
+      "boarded": 23,
+      "completed": 7,
+      "wages": 402.5,
+      "fares": 8.049999999999997,
+      "wood": 64,
+      "maintenance": 2,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11631,
+      "review143": {
+        "day": 2909,
+        "covered": 6,
+        "willing": 1,
+        "unaffordable": 1,
+        "notFaster": 1,
+        "needsFood": 3,
+        "drivers": 8,
+        "budget": true
+      },
+      "standby17": {
+        "id": 340,
+        "day": 2894
+      },
+      "assignedDriver141": 116,
+      "lastDuty141": 2834,
+      "relief143": {
+        "person": 142,
+        "day": 2828,
+        "for": 116
+      },
+      "clock12": {
+        "day": 2834,
+        "n": 0,
+        "end": 8,
+        "delay": 0,
+        "lane": "road:11632>11631"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11632,
+      "congested": false,
+      "v10WaitReason": "车道占用",
+      "trafficWaitDays": 98,
+      "lastMove143": 2834,
+      "priorPrimary143": {
+        "person": 116,
+        "since": 2802,
+        "until": 2861,
+        "missed": 3,
+        "lastDuty": 2834,
+        "check": 2861
+      },
+      "approach17": 2892,
+      "lastBoard143": 2825,
+      "crew17": {
+        "id": 56,
+        "day": 2910
+      }
+    },
+    {
+      "id": "pt11",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 16,
+      "at": 11438,
+      "target": 11631,
+      "from": "松峰国 pt11线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 950,
+      "status": "待真实候车需求与值班驾驶员",
+      "trips": 139,
+      "boarded": 14,
+      "completed": 2,
+      "wages": 418.75,
+      "fares": 4.8999999999999995,
+      "wood": 66,
+      "maintenance": 5,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11438,
+      "review143": {
+        "day": 2906,
+        "covered": 9,
+        "willing": 2,
+        "unaffordable": 1,
+        "notFaster": 0,
+        "needsFood": 6,
+        "drivers": 9,
+        "budget": true
+      },
+      "assignedDriver141": 327,
+      "lastDuty141": 2904,
+      "relief143": {
+        "person": 327,
+        "day": 2904,
+        "for": 250
+      },
+      "clock12": {
+        "day": 2888,
+        "n": 0,
+        "end": 31,
+        "delay": 0,
+        "lane": "road:11437>11438"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11437,
+      "congested": true,
+      "v10WaitReason": "车道占用",
+      "trafficWaitDays": 93,
+      "lastMove143": 2888,
+      "standby17": {
+        "id": 170,
+        "day": 2798
+      },
+      "approach17": 2890,
+      "priorPrimary143": {
+        "person": 246,
+        "since": 2786,
+        "until": 2845,
+        "missed": 3,
+        "lastDuty": 2786,
+        "check": 2822
+      },
+      "lastBoard143": 2746,
+      "primary143": {
+        "person": 250,
+        "since": 2888,
+        "until": 2947,
+        "missed": 3,
+        "lastDuty": 2893,
+        "check": 2910
+      },
+      "trafficQueue": {
+        "id": "f:pt11",
+        "key": "passenger:11438>11630",
+        "since": 2888,
+        "serial": 663
+      }
+    },
+    {
+      "id": "pt13",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 12986,
+      "target": 10665,
+      "from": "松峰国 pt13线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 1603,
+      "status": "低需求停班，等待复核",
+      "trips": 28,
+      "boarded": 3,
+      "completed": 1,
+      "wages": 73.75,
+      "fares": 1.0499999999999998,
+      "wood": 11,
+      "maintenance": 4,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 12986,
+      "review143": {
+        "day": 2905,
+        "covered": 0,
+        "willing": 0,
+        "unaffordable": 0,
+        "notFaster": 0,
+        "needsFood": 0,
+        "drivers": 4,
+        "budget": false
+      },
+      "standby17": {
+        "id": 104,
+        "day": 2118
+      },
+      "approach17": 2118,
+      "assignedDriver141": 3,
+      "lastDuty141": 2049,
+      "relief143": {
+        "person": 3,
+        "day": 2049,
+        "for": 196
+      },
+      "clock12": {
+        "day": 2049,
+        "n": 0,
+        "end": 20,
+        "delay": 0,
+        "lane": "road:12794>12986"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 12794,
+      "congested": false,
+      "v10WaitReason": "车道占用",
+      "trafficWaitDays": 21,
+      "lastBoard143": 2027,
+      "lastMove143": 2049,
+      "priorPrimary143": {
+        "person": 196,
+        "since": 2035,
+        "until": 2094,
+        "missed": 3,
+        "lastDuty": 2035,
+        "check": 2083
+      },
+      "dormant143": true
+    },
+    {
+      "id": "pt14",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 11067,
+      "target": 10673,
+      "from": "松峰国 pt14线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 1922,
+      "status": "待真实候车需求与值班驾驶员",
+      "trips": 9,
+      "boarded": 1,
+      "completed": 1,
+      "wages": 20,
+      "fares": 0.35,
+      "wood": 3,
+      "maintenance": 1,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11067,
+      "review143": {
+        "day": 2906,
+        "covered": 6,
+        "willing": 1,
+        "unaffordable": 1,
+        "notFaster": 2,
+        "needsFood": 2,
+        "drivers": 9,
+        "budget": true
+      },
+      "standby17": {
+        "id": 236,
+        "day": 2898
+      },
+      "approach17": 2710,
+      "congested": false,
+      "assignedDriver141": 18,
+      "lastDuty141": 2283,
+      "relief143": {
+        "person": 164,
+        "day": 2282,
+        "for": 18
+      },
+      "clock12": {
+        "day": 2283,
+        "n": 0,
+        "end": 8,
+        "delay": 0,
+        "lane": "road:11259>11067"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11259,
+      "v10WaitReason": "车道占用",
+      "trafficWaitDays": 6,
+      "lastBoard143": 1995,
+      "lastMove143": 2283,
+      "priorPrimary143": {
+        "person": 18,
+        "since": 2281,
+        "until": 2340,
+        "missed": 3,
+        "lastDuty": 2283,
+        "check": 2288
+      }
+    },
+    {
+      "id": "pt15",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 10862,
+      "target": 12986,
+      "from": "松峰国 pt15线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 2002,
+      "status": "低需求停班，等待复核",
+      "trips": 0,
+      "boarded": 0,
+      "completed": 0,
+      "wages": 0,
+      "fares": 0,
+      "wood": 0,
+      "maintenance": 0,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 10862,
+      "review143": {
+        "day": 2908,
+        "covered": 0,
+        "willing": 0,
+        "unaffordable": 0,
+        "notFaster": 0,
+        "needsFood": 0,
+        "drivers": 8,
+        "budget": true
+      },
+      "standby17": {
+        "id": 178,
+        "day": 2181
+      },
+      "congested": false,
+      "approach17": 2102,
+      "dormant143": true
+    },
+    {
+      "id": "pt16",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 14,
+      "at": 11438,
+      "target": 11631,
+      "from": "松峰国 pt16线",
+      "to": "东西往返",
+      "driver": 340,
+      "dutyDay": 2910,
+      "depart": 2271,
+      "status": "前车排队",
+      "trips": 25,
+      "boarded": 4,
+      "completed": 1,
+      "wages": 73.75,
+      "fares": 1.4,
+      "wood": 11,
+      "maintenance": 4,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 11241,
+      "review143": {
+        "day": 2907,
+        "covered": 14,
+        "willing": 1,
+        "unaffordable": 4,
+        "notFaster": 2,
+        "needsFood": 7,
+        "drivers": 3,
+        "budget": true
+      },
+      "standby17": {
+        "id": 346,
+        "day": 2904
+      },
+      "approach17": 2902,
+      "assignedDriver141": 340,
+      "lastDuty141": 2910,
+      "relief143": {
+        "person": 340,
+        "day": 2910,
+        "for": 166
+      },
+      "clock12": {
+        "day": 2910,
+        "n": 0,
+        "end": 24,
+        "delay": 0,
+        "lane": "road:11437>11438"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 11437,
+      "congested": true,
+      "v10WaitReason": "前车排队",
+      "trafficWaitDays": 17,
+      "lastMove143": 2910,
+      "priorPrimary143": {
+        "person": 89,
+        "since": 2717,
+        "until": 2776,
+        "missed": 3,
+        "lastDuty": 2719,
+        "check": 2757
+      },
+      "lastBoard143": 2907,
+      "primary143": {
+        "person": 166,
+        "since": 2886,
+        "until": 2945,
+        "missed": 3,
+        "lastDuty": 2896,
+        "check": 2910
+      },
+      "crew17": {
+        "id": 340,
+        "day": 2910
+      },
+      "trafficQueue": {
+        "id": "f:pt16",
+        "key": "passenger:11438>11630",
+        "since": 2910,
+        "serial": 670
+      }
+    },
+    {
+      "id": "pt17",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 10095,
+      "target": 11067,
+      "from": "松峰国 pt17线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 2315,
+      "status": "待真实候车需求与值班驾驶员",
+      "trips": 7,
+      "boarded": 1,
+      "completed": 1,
+      "wages": 13.75,
+      "fares": 0.35,
+      "wood": 2,
+      "maintenance": 1,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 10095,
+      "review143": {
+        "day": 2909,
+        "covered": 6,
+        "willing": 3,
+        "unaffordable": 2,
+        "notFaster": 0,
+        "needsFood": 1,
+        "drivers": 3,
+        "budget": true
+      },
+      "standby17": {
+        "id": 406,
+        "day": 2811
+      },
+      "congested": false,
+      "approach17": 2754,
+      "assignedDriver141": 65,
+      "lastDuty141": 2789,
+      "relief143": {
+        "person": 65,
+        "day": 2789,
+        "for": 406
+      },
+      "clock12": {
+        "day": 2789,
+        "n": 0,
+        "end": 4,
+        "delay": 0,
+        "lane": "road:10287>10095"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 10287,
+      "v10WaitReason": "车道占用",
+      "trafficWaitDays": 5,
+      "lastBoard143": 2390,
+      "lastMove143": 2789,
+      "priorPrimary143": {
+        "person": 406,
+        "since": 2764,
+        "until": 2823,
+        "missed": 3,
+        "lastDuty": 2764,
+        "check": 2813
+      }
+    },
+    {
+      "id": "pt18",
+      "town": 2,
+      "mode": "bus",
+      "rate": 12,
+      "capacity": 8,
+      "v10Transit": true,
+      "active": true,
+      "index": 0,
+      "at": 10665,
+      "target": 11067,
+      "from": "松峰国 pt18线",
+      "to": "东西往返",
+      "driver": null,
+      "dutyDay": -1,
+      "depart": 2338,
+      "status": "待真实候车需求与值班驾驶员",
+      "trips": 17,
+      "boarded": 1,
+      "completed": 0,
+      "wages": 37.5,
+      "fares": 0.35,
+      "wood": 5,
+      "maintenance": 5,
+      "requests17": [],
+      "call17": false,
+      "waiting142": {},
+      "prevAt": 10665,
+      "review143": {
+        "day": 2908,
+        "covered": 2,
+        "willing": 1,
+        "unaffordable": 0,
+        "notFaster": 0,
+        "needsFood": 1,
+        "drivers": 9,
+        "budget": true
+      },
+      "standby17": {
+        "id": 386,
+        "day": 2739
+      },
+      "assignedDriver141": 245,
+      "lastDuty141": 2649,
+      "clock12": {
+        "day": 2535,
+        "n": 0,
+        "end": 11,
+        "delay": 0,
+        "lane": "road:10857>10665"
+      },
+      "lastRoadWait12": 0,
+      "v10PreviousTile": 10857,
+      "congested": false,
+      "v10WaitReason": "前车排队",
+      "trafficWaitDays": 14,
+      "lastMove143": 2535,
+      "relief143": {
+        "person": 245,
+        "day": 2649,
+        "for": null
+      },
+      "approach17": 2727,
+      "lastBoard143": 2457,
+      "priorPrimary143": {
+        "person": 253,
+        "since": 2531,
+        "until": 2590,
+        "missed": 3,
+        "lastDuty": 2544,
+        "check": 2590
+      }
+    }
+  ],
+  "ofTotalWorldTransit": {
+    "next": 20,
+    "boarded": 102,
+    "completed": 42,
+    "failed": 59,
+    "wages": 2017.25,
+    "fares": 35.250000000000064,
+    "duties": 758,
+    "wood": 313
+  },
+  "tIndustry": {
+    "power": 0.5,
+    "water": 8,
+    "era": 6,
+    "totals": {
+      "gathered": 193775.17589567864,
+      "sharing": 1634.046472260732,
+      "lessons17": 13282,
+      "carbon": 398,
+      "shifts": 679,
+      "iron": 92,
+      "metal": 1,
+      "waterFees17": 640.6800000000069,
+      "industrialSupply": 227.07509759999988,
+      "grants": 4.23704194235868,
+      "crops": 11594,
+      "rides17": 26,
+      "births": 84,
+      "processEmissions": 54.60000000000015,
+      "steel": 151,
+      "industrialValue": 610,
+      "grainPay": 120.89999999999986,
+      "grainLabor": 120.89999999999986,
+      "copper": 9,
+      "imports": 18.56,
+      "wire": 40,
+      "privateGridPay": 597.6999999999992,
+      "windKwh": 6052.817357628272,
+      "oil": 2,
+      "rare": 90,
+      "manualMachineShifts1604": 160,
+      "part": 108,
+      "rigOrders1604": 88,
+      "rigSales": 88,
+      "rigShifts": 1947,
+      "scrap": 52,
+      "lithium": 2,
+      "launches": 1,
+      "guests17": 21,
+      "tickets17": 27.510000000000005,
+      "importsKwh": 0.34144713543868793,
+      "sand": 2,
+      "turbineKwh": 4284,
+      "motor": 6
+    }
+  },
+  "utilitiesAtEnd": {
+    "waterDelivered": 35640.050000000054,
+    "wasteHandled": 1410,
+    "sewageHandled": 168.44171760358057,
+    "powerDelivered": 5813.0259617271095,
+    "wages": 7881.000000001012,
+    "materials": 1173,
+    "extinguished": 31,
+    "fireDamage": 160,
+    "closed182": 2910,
+    "burnedGrain": 372.4093007867605
+  },
+  "treasuryStock": {
+    "food": 138.0499999999998,
+    "wood": 1658.8549073666966,
+    "money": 3.4982331851655992,
+    "metal": 94,
+    "metalTools": 26
+  },
+  "reconcile": 0.0
+}
